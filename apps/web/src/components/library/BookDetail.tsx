@@ -113,12 +113,6 @@ export const SIRAH_CHAPTERS: ChapterEntry[] = [
   },
   {
     number: 9,
-    title: "Baḥīrā the Monk",
-    description: "At Buṣrā in Shām, the Christian monk Baḥīrā recognised the signs of prophethood and warned Abū Ṭālib to protect his nephew.",
-    minutes: 8,
-  },
-  {
-    number: 10,
     title: "Ḥilf al-Fuḍūl — The Pact of the Virtuous",
     description: "Before prophethood, the young Muḥammad ﷺ participated in a noble pact to defend the oppressed. He said later: I would not exchange it for the finest camels.",
     minutes: 8,
@@ -127,14 +121,14 @@ export const SIRAH_CHAPTERS: ChapterEntry[] = [
 
   // ── Marriage, Character & Trust (c. 595–610 CE) ─────────────────────────────
   {
-    number: 11,
+    number: 10,
     title: "Marriage to Khadījah ؓ",
     description: "The noblest of all marriages — how the greatest woman in the world recognised the greatest man, and what their union built for the coming revelation.",
     minutes: 12,
     pageIndex: 65,
   },
   {
-    number: 12,
+    number: 11,
     title: "Rebuilding of the Kaʿbah",
     description: "The Quraysh rebuild the House of Allāh. A dispute over the Black Stone. And Muḥammad ﷺ — before a single verse of Qurʾān — becomes the peacemaker.",
     minutes: 10,
@@ -142,37 +136,37 @@ export const SIRAH_CHAPTERS: ChapterEntry[] = [
 
   // ── Revelation & The Makkī Years (c. 610–622 CE) ────────────────────────────
   {
-    number: 13,
+    number: 12,
     title: "First Revelation — Iqraʾ",
     description: "The Cave of Ḥirāʾ. The angel Jibrīl ʿalayhi us-salām. The trembling. The embrace. The five verses that changed the world forever.",
     minutes: 12,
   },
   {
-    number: 14,
+    number: 13,
     title: "The First Believers",
     description: "Khadījah ؓ, ʿAlī ؓ, Abū Bakr ؓ, Zayd ibn Ḥārithah ؓ — the first hearts to say lā ilāha illallāh after the revelation.",
     minutes: 10,
   },
   {
-    number: 15,
+    number: 14,
     title: "The Open Call — and the First Persecution",
     description: "Allāh commands: Proclaim. The Quraysh respond with ridicule, torture, and the first martyrs of Islām.",
     minutes: 12,
   },
   {
-    number: 16,
+    number: 15,
     title: "The First Hijrah — to Abyssinia",
     description: "Fleeing persecution, the earliest Muslims sought asylum with Najāshī — the Christian king who judged justly. A remarkable chapter in the story of Islām.",
     minutes: 12,
   },
   {
-    number: 17,
+    number: 16,
     title: "The Year of Sorrow",
     description: "In a single year, Rasūlullāh ﷺ lost his uncle Abū Ṭālib and his beloved Khadījah ؓ. The city of Ṭāʾif. And Allāh's response from the heavens.",
     minutes: 12,
   },
   {
-    number: 18,
+    number: 17,
     title: "Isrāʾ and Miʿrāj — The Night Journey",
     description: "From Masjid al-Ḥarām to Masjid al-Aqṣā and then to the highest heavens — a miraculous journey, a gift of prayer, and an unshakeable faith.",
     minutes: 12,
@@ -180,43 +174,43 @@ export const SIRAH_CHAPTERS: ChapterEntry[] = [
 
   // ── The Madanī Years (622–632 CE) ───────────────────────────────────────────
   {
-    number: 19,
+    number: 18,
     title: "The Hijrah to Madīnah",
     description: "The cave of Thawr, the desert route, the arrival in Qubāʾ — and the city that waited with flowers and joy for its Prophet ﷺ.",
     minutes: 12,
   },
   {
-    number: 20,
+    number: 19,
     title: "Building a Community — The Madīnan Blueprint",
     description: "The Masjid, the Constitution of Madīnah, the brotherhood of Muhājirīn and Anṣār — how a prophet builds a civilisation from scratch.",
     minutes: 12,
   },
   {
-    number: 21,
+    number: 20,
     title: "The Battle of Badr",
     description: "Three hundred and thirteen against a thousand. The first great battle of Islām — and the day Allāh ﷻ sent His angels.",
     minutes: 12,
   },
   {
-    number: 22,
+    number: 21,
     title: "The Battle of Uḥud",
     description: "A painful lesson in obedience, the loss of Ḥamzah ؓ, and the steadfastness of a Prophet who never abandoned his people.",
     minutes: 12,
   },
   {
-    number: 23,
+    number: 22,
     title: "The Battle of the Trench — Khandaq",
     description: "A trench dug by ten thousand hands, a siege that lasted weeks, and an invisible army from Allāh that ended it all.",
     minutes: 12,
   },
   {
-    number: 24,
+    number: 23,
     title: "The Treaty of Ḥudaybiyyah",
     description: "What looked like defeat became the greatest opening. The treaty the Companions wept over — that Allāh called a manifest victory.",
     minutes: 10,
   },
   {
-    number: 25,
+    number: 24,
     title: "Letters to the Kings of the World",
     description: "The Prophet ﷺ wrote to Heraclius, Chosroes, the Negus, and others. The greatest man on earth reached out — and the world had to respond.",
     minutes: 10,
@@ -224,19 +218,19 @@ export const SIRAH_CHAPTERS: ChapterEntry[] = [
 
   // ── The Conquest & Final Years (628–632 CE) ──────────────────────────────────
   {
-    number: 26,
+    number: 25,
     title: "The Conquest of Makkah",
     description: "Ten thousand marching in silence. Sunrise on the Kaʿbah. The Prophet ﷺ granting amnesty to the people who had driven him out.",
     minutes: 12,
   },
   {
-    number: 27,
+    number: 26,
     title: "The Year of Delegations",
     description: "Tribes from across Arabia came to Madīnah. A tidal wave of hearts turning to Allāh — and the completion of Islām as a way of life.",
     minutes: 10,
   },
   {
-    number: 28,
+    number: 27,
     title: "The Farewell Pilgrimage",
     description: "One hundred and twenty-four thousand on the plain of ʿArafah. The last sermon. The final commandment. Allāh's declaration: Today I have perfected your religion.",
     minutes: 12,
@@ -244,13 +238,13 @@ export const SIRAH_CHAPTERS: ChapterEntry[] = [
 
   // ── The Passing & Legacy ─────────────────────────────────────────────────────
   {
-    number: 29,
+    number: 28,
     title: "The Passing of Rasūlullāh ﷺ",
     description: "The illness, the final days, the farewell to the Ummah, and the moment the heavens and earth fell silent. A death that became the greatest lesson in Islām.",
     minutes: 12,
   },
   {
-    number: 30,
+    number: 29,
     title: "Legacy — What He Left Behind",
     description: "The Qurʾān, the Sunnah, the Companions, and a light that has reached every corner of the world for fourteen centuries — and will not be extinguished.",
     minutes: 12,
