@@ -1,0 +1,3026 @@
+/**
+ * OUR LEGACY — Lesson Enrichment Data
+ *
+ * Phase 2: Deep Learning Layer — Lesson Companion
+ * Structured enrichment for each Sīrah lesson.
+ *
+ * Key convention: "<bookId>:<partNumber>"
+ *
+ * Lesson 6 is the permanent template for all future lessons.
+ * To add Lesson 7: create const lesson7 following this structure,
+ * then add "sirah_journey:7": lesson7 to lessonEnrichmentData.
+ */
+
+import type { LessonEnrichment, LessonEnrichmentMap } from "./lessonEnrichmentTypes";
+
+// ── Lesson 1 — The Meccan Period ──────────────────────────────────────────────
+
+const lesson1: LessonEnrichment = {
+  bookId: "sirah_journey",
+  partNumber: 1,
+  lessonTitle: "The Meccan Period",
+
+  // ── Meta ──────────────────────────────────────────────────────────────────
+
+  estimatedReadingTime: {
+    readingMinutes: 40,
+    studyMinutes: 25,
+  },
+
+  recommendedUse: ["family", "classroom", "madrasa"],
+
+  // ── Why This Matters Today ─────────────────────────────────────────────────
+
+  whyThisMattersToday:
+    "Every Muslim who performs Ḥajj walks between Ṣafā and Marwah because Hājar " +
+    "ran there first. Every Muslim who drinks Zamzam drinks from a well opened by " +
+    "divine intervention for a mother and her dying infant. This lesson gives " +
+    "families the origin story behind the rituals they know — and a framework for " +
+    "trusting Allāh through trials before the answer comes. The ancestry of " +
+    "Rasūlullāh ﷺ was not an accident of history. It was chosen, prepared, and " +
+    "preserved through obedience, migration, sacrifice, and divine protection — " +
+    "centuries before his birth.",
+
+  // ── Memory Gem ────────────────────────────────────────────────────────────
+
+  memoryGem:
+    "\"Our Lord, I have settled some of my descendants in a valley with no " +
+    "cultivation, near Your sacred House — so that they may establish prayer. " +
+    "So make hearts among the people incline towards them, and provide them " +
+    "with fruits, that they may be grateful.\" — Qurʾān 14:37",
+
+  // ── One-Minute Summary ────────────────────────────────────────────────────
+
+  oneMinuteSummary:
+    "Thousands of years before his birth, Allāh began preparing the world for " +
+    "Rasūlullāh ﷺ. Ibrāhīm ʿalayhis salām, by divine command, left his wife Hājar " +
+    "and infant Ismāʿīl in a barren valley in Ḥijāz. Hājar's seven runs between " +
+    "Ṣafā and Marwah — and the miracle of Zamzam — established the sacred geography " +
+    "of Ḥajj. The tribe of Jurhum settled the valley; Ismāʿīl married among them and " +
+    "established the Arabic lineage. Makkah grew over centuries. Quṣayy ibn Kilāb, a " +
+    "descendant of Ismāʿīl, unified Quraysh and reclaimed leadership of the city. " +
+    "Hāshim — great-grandfather of Rasūlullāh ﷺ — gave the clan its name by crushing " +
+    "bread to feed pilgrims. His grandson ʿAbd al-Muṭṭalib rediscovered Zamzam through " +
+    "a divine dream. ʿAbd al-Muṭṭalib later made a pledge, and his son ʿAbdullāh was " +
+    "ransomed with one hundred camels — becoming the father of Rasūlullāh ﷺ.",
+
+  // ── Key Facts ─────────────────────────────────────────────────────────────
+
+  keyFacts: [
+    {
+      topic: "Why did Ibrāhīm ʿalayhis salām leave Hājar and Ismāʿīl in an empty valley?",
+      information:
+        "By direct command of Allāh ﷻ. When Hājar asked whether Allāh had " +
+        "commanded this, Ibrāhīm confirmed: yes. Her response was immediate: " +
+        "'Then Allāh will not abandon us.' Allāh was establishing the sacred " +
+        "geography of Ḥajj and the Arabic lineage through which Rasūlullāh ﷺ " +
+        "would come. The suffering of Hājar was purposeful — Allāh does not " +
+        "waste the trials of those who trust in Him.",
+    },
+    {
+      topic: "The saʿy between Ṣafā and Marwah",
+      information:
+        "The saʿy is the rite of walking between the hills of Ṣafā and Marwah " +
+        "seven times during Ḥajj and ʿUmrah. Hājar ran between these hills seven " +
+        "times searching for water while Ismāʿīl was dying of thirst. When Zamzam " +
+        "appeared, Allāh preserved her action as a permanent rite of worship for " +
+        "every Muslim until the Day of Judgement. The Prophet ﷺ explicitly said: " +
+        "'That is why we go between Ṣafā and Marwah.' (Ṣaḥīḥ al-Bukhārī)",
+    },
+    {
+      topic: "How Makkah came to be inhabited after Zamzam appeared",
+      information:
+        "Birds began circling above the valley — a sign of water in the desert. " +
+        "The tribe of Jurhum, travelling through Ḥijāz, sent scouts and found " +
+        "water. They requested permission from Hājar to settle. She agreed on " +
+        "the condition that water rights remained hers. Ismāʿīl grew up among " +
+        "Jurhum, learned Arabic, and married a woman from the tribe — establishing " +
+        "the Arabic lineage of Rasūlullāh ﷺ in Makkah.",
+    },
+    {
+      topic: "Who was Hāshim and how did he earn that name?",
+      information:
+        "Hāshim was the great-grandfather of Rasūlullāh ﷺ. His real name was ʿAmr. " +
+        "He held the honour of providing food to pilgrims during Ḥajj. He introduced " +
+        "the practice of crushing bread (hashm) into broth to give pilgrims a fuller " +
+        "meal. The people nicknamed him Hāshim — and it is this name that history and " +
+        "the entire clan of Banū Hāshim would carry forever.",
+    },
+  ],
+
+  // ── What We Learn ─────────────────────────────────────────────────────────
+
+  whatWeLearn: [
+    {
+      event: "Hājar's trust before Zamzam appeared",
+      lesson:
+        "Hājar said 'Allāh will not abandon us' in the middle of the trial — " +
+        "before any sign of relief had come. Tawakkul is not a feeling that " +
+        "arrives after the difficulty passes. It is a conviction expressed in " +
+        "the darkest moment. Allāh does not waste the ṣabr of those who trust " +
+        "in Him. Her sa'y became a pillar of Ḥajj; Zamzam still flows today.",
+    },
+    {
+      event: "Ibrāhīm's duʿāʾ — Qurʾān 14:37",
+      lesson:
+        "Ibrāhīm asked for ṣalāh before food, before community, before comfort. " +
+        "That is the correct hierarchy — and it is the opposite of what the world " +
+        "tells us to prioritise. This duʿāʾ teaches families that spiritual " +
+        "purpose must be placed first, and Allāh will provide what follows from it.",
+    },
+    {
+      event: "Hāshim was named for crushing bread to feed pilgrims",
+      lesson:
+        "A small act of service, done with sincerity, became part of the lineage " +
+        "of the Prophet of Allāh ﷺ — preserved forever in the name Banū Hāshim. " +
+        "Do not underestimate sincere service. Allāh sees it, preserves it, and " +
+        "builds upon it in ways the servant cannot imagine.",
+    },
+  ],
+
+  // ── Why Did Allāh Allow This ──────────────────────────────────────────────
+
+  whyDidAllahAllowThis: {
+    question:
+      "Why did Allāh command Ibrāhīm ʿalayhis salām to leave his wife and infant " +
+      "in a barren, lifeless valley — with no water, no food, and no people?",
+    reflection:
+      "Allāh was establishing two things simultaneously: the sacred land of Ḥajj " +
+      "and the Arabic lineage of Rasūlullāh ﷺ. The suffering of Hājar was not " +
+      "neglect — it was preparation. Her sa'y became a permanent act of worship; " +
+      "Zamzam became a miracle that still flows more than three thousand years " +
+      "later. The scholars note that when Allāh is building something eternal, " +
+      "the trials that precede it are always proportional to the gift that follows. " +
+      "Ibrāhīm did not know all of this when he walked away. He knew only that " +
+      "Allāh had commanded him — and that was enough. Hājar did not know any of " +
+      "this when she ran between the hills. She knew only that Allāh would not " +
+      "abandon them — and that was enough. This is the lesson Allāh placed at " +
+      "the very beginning of the story of Rasūlullāh ﷺ.",
+    quranicConnection: {
+      arabic:
+        "رَبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِندَ بَيْتِكَ الْمُحَرَّمِ",
+      translation:
+        "Our Lord, I have settled some of my descendants in a valley with no " +
+        "cultivation, near Your sacred House.",
+      reference: "Qurʾān 14:37",
+    },
+  },
+
+  // ── Family Discussion ─────────────────────────────────────────────────────
+
+  familyDiscussion: [
+    {
+      question:
+        "Hājar said 'Allāh will not abandon us' before the miracle appeared — " +
+        "not after. She said it in the middle of the trial. What does this tell " +
+        "us about when tawakkul needs to be expressed?",
+      hint:
+        "Ask: Can we say the same in our own difficulties, before the answer comes? " +
+        "What would it take for us to say it with the same certainty Hājar had?",
+    },
+    {
+      question:
+        "In Qurʾān 14:37, Ibrāhīm asked for ṣalāh before food. What do we " +
+        "normally ask for first in our duʿāʾ — and what does our order of " +
+        "priorities tell us?",
+      hint:
+        "This is not a critique — it is an invitation. Ask the family to think " +
+        "honestly about the hierarchy in their own duʿāʾ and how they might " +
+        "bring it closer to Ibrāhīm's.",
+    },
+    {
+      question:
+        "The name Hāshim was given for crushing bread to feed pilgrims — a " +
+        "small act of service that became part of the lineage of Rasūlullāh ﷺ. " +
+        "What small, sincere act is your family doing that Allāh might preserve " +
+        "far beyond your lifetime?",
+    },
+  ],
+
+  // ── Family Application ────────────────────────────────────────────────────
+
+  familyApplication:
+    "This week, when your family drinks water or performs wuḍūʾ, pause. Mention " +
+    "Zamzam. Say: 'This water comes from a well that Allāh caused to flow for a " +
+    "mother and her dying infant, thousands of years ago. It still flows. Allāh " +
+    "does not forget.' Then share one thing from today's lesson with someone who " +
+    "was not present.",
+
+  // ── Quick Review ──────────────────────────────────────────────────────────
+
+  quickReview: [
+    {
+      question:
+        "What did Hājar say when Ibrāhīm confirmed that Allāh commanded him to leave them?",
+      answer:
+        "'Then Allāh will not abandon us.' She expressed tawakkul immediately — " +
+        "before any sign of relief had appeared.",
+    },
+    {
+      question: "Why do Muslims walk between Ṣafā and Marwah during Ḥajj?",
+      answer:
+        "In honour of Hājar, who ran between these hills seven times searching " +
+        "for water for Ismāʿīl. Allāh preserved this as a permanent rite of " +
+        "Ḥajj and ʿUmrah for every Muslim until the Day of Judgement.",
+    },
+    {
+      question: "How was Zamzam rediscovered after being buried for over 300 years?",
+      answer:
+        "ʿAbd al-Muṭṭalib — the grandfather of Rasūlullāh ﷺ — received a divine " +
+        "dream over several nights that gave him signs of the exact location. He dug " +
+        "and uncovered the well beside the Kaʿbah.",
+    },
+    {
+      question: "What does the name 'Hāshim' mean and who was he?",
+      answer:
+        "Hāshim means one who crushes bread. His real name was ʿAmr. He was the " +
+        "great-grandfather of Rasūlullāh ﷺ, given the nickname for crushing bread " +
+        "into broth to feed pilgrims during Ḥajj.",
+    },
+  ],
+
+  // ── Explore Further ───────────────────────────────────────────────────────
+
+  exploreFurther: [
+    {
+      title: "Ṣaḥīḥ al-Bukhārī — Kitāb al-Anbiyāʾ",
+      type: "book",
+      note:
+        "The full authenticated narration of Ibrāhīm, Hājar, Zamzam, and the saʿy " +
+        "— narrated by Ibn ʿAbbās raḍiyāllāhu ʿanhumā. The strongest primary source " +
+        "for the foundational events of this lesson.",
+    },
+    {
+      title: "Qurʾān, Sūrah Ibrāhīm (14:35–41)",
+      type: "article",
+      note:
+        "Ibrāhīm ʿalayhis salām's duʿāʾ for Makkah and its people — including the " +
+        "Memory Gem for this lesson (14:37). Read in Arabic and translation as a " +
+        "family and reflect on the order in which Ibrāhīm made his requests.",
+    },
+    {
+      title: "Qurʾān, Sūrah al-Baqarah (2:125–129)",
+      type: "article",
+      note:
+        "The divine command to Ibrāhīm and Ismāʿīl to purify the House of Allāh — " +
+        "Qurʾānic confirmation of the building of the Kaʿbah and the establishment " +
+        "of ḥajj.",
+    },
+    {
+      title: "Sīrat Ibn Hishām",
+      author: "Ibn Hishām (from Ibn Isḥāq)",
+      type: "book",
+      note:
+        "The ancestral chain of Rasūlullāh ﷺ from Ibrāhīm through Quṣayy, Hāshim, " +
+        "ʿAbd al-Muṭṭalib, and ʿAbdullāh. The foundational classical Sīrah source " +
+        "for the pre-Islamic genealogy covered in this lesson.",
+    },
+    {
+      title: "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+      author: "Ṣafī al-Raḥmān al-Mubārakfūrī",
+      type: "book",
+      note:
+        "The prize-winning modern Sīrah biography opens with Pre-Islamic Arabia " +
+        "and the lineage of Rasūlullāh ﷺ. Accessible for older students and adults " +
+        "who want to study this period in depth.",
+    },
+    {
+      title: "The title 'son of the two sacrificed ones' — for deeper study",
+      type: "article",
+      note:
+        "This title — referring to Ismāʿīl ʿalayhis salām and ʿAbdullāh — is widely " +
+        "quoted in Sīrah literature but scholars have discussed its chain of " +
+        "transmission. For deeper study, see Al-Bidāyah wa-al-Nihāyah (Ibn Kathīr) " +
+        "and the relevant chapters of Sīrat Ibn Hishām. Do not cite it at the level " +
+        "of Qurʾān or Ṣaḥīḥ ḥadīth.",
+    },
+  ],
+
+  // ── For Teachers and Parents ──────────────────────────────────────────────
+
+  teacherNotes: [
+    {
+      audience: "all",
+      heading: "Connect the saʿy to Ḥajj",
+      body:
+        "When studying Hājar's seven runs between Ṣafā and Marwah, connect it " +
+        "explicitly to the rite of saʿy in Ḥajj and ʿUmrah. If possible, show " +
+        "a video of pilgrims performing the saʿy. Ask: 'Millions of people are " +
+        "doing exactly what Hājar did — in the same place. How does knowing her " +
+        "story change what that ritual means?' This connection transforms ritual " +
+        "from habit into remembrance.",
+    },
+    {
+      audience: "madrasa",
+      heading: "ʿAbd al-Muṭṭalib's vow — pre-Islamic context, not Islamic model",
+      body:
+        "ʿAbd al-Muṭṭalib made a vow to sacrifice one of his sons as a practice " +
+        "rooted in pre-Islamic Arabian custom. This is absolutely not an Islamic " +
+        "model and must be stated clearly with older students. Islam prohibits " +
+        "human sacrifice. The story is taught as historical narrative showing the " +
+        "nobility of character in the family of Rasūlullāh ﷺ before Islam — " +
+        "not as a religious practice to follow or admire in form.",
+    },
+    {
+      audience: "family",
+      heading: "The wise woman and pre-Islamic practices",
+      body:
+        "The story includes a woman 'who claimed to speak with spirits' — consulted " +
+        "by Quraysh during a dispute. This reflects the pre-Islamic environment into " +
+        "which Rasūlullāh ﷺ was born. Teach it as context: this is what Allāh " +
+        "was sending His Prophet to transform. Do not present it as endorsement " +
+        "of fortune-telling, divination, or consulting unseen spirits — all of " +
+        "which are clearly prohibited in Islam.",
+    },
+  ],
+
+  // ── Authentication Notes ──────────────────────────────────────────────────
+
+  authenticationNotes: [
+    {
+      claim: "The story of Ibrāhīm, Hājar, Ismāʿīl, and the founding of Zamzam",
+      grade: "Established",
+      sources: [
+        "Ṣaḥīḥ al-Bukhārī — Kitāb al-Anbiyāʾ, narrated by Ibn ʿAbbās raḍiyāllāhu ʿanhumā",
+        "Qurʾān 14:37 — Ibrāhīm's duʿāʾ confirming he settled his family near the sacred House",
+        "Qurʾān 2:125–127 — command to Ibrāhīm and Ismāʿīl to purify the House",
+      ],
+      explanation:
+        "The foundational events of this lesson — Ibrāhīm's command from Allāh, " +
+        "Hājar's trust, the saʿy, and the appearance of Zamzam — are among the " +
+        "best-authenticated stories in all of Sīrah literature. They appear in " +
+        "Ṣaḥīḥ al-Bukhārī with a sound chain through Ibn ʿAbbās raḍiyāllāhu " +
+        "ʿanhumā, and are confirmed by multiple verses of the Qurʾān. " +
+        "Source classification: Qurʾān + Ṣaḥīḥ Ḥadīth.",
+    },
+    {
+      claim: "The saʿy between Ṣafā and Marwah was established because of Hājar's action",
+      grade: "Established",
+      sources: [
+        "Ṣaḥīḥ al-Bukhārī — the Prophet ﷺ explicitly stated that the saʿy was established because of Hājar",
+      ],
+      explanation:
+        "The Prophet ﷺ himself narrated and explained the story of Hājar's saʿy " +
+        "and said explicitly: 'That is why we go between Ṣafā and Marwah.' " +
+        "This connection between Hājar's action and the Ḥajj rite is not " +
+        "scholarly inference — it is a direct statement from Rasūlullāh ﷺ " +
+        "recorded in the most authoritative ḥadīth collection. " +
+        "Source classification: Ṣaḥīḥ Ḥadīth.",
+    },
+    {
+      claim:
+        "The genealogical history of Quraysh — Quṣayy ibn Kilāb, Hāshim, ʿAbd al-Muṭṭalib",
+      grade: "Widely Accepted",
+      sources: [
+        "Sīrat Ibn Hishām (from Ibn Isḥāq)",
+        "Al-Raḥīq al-Makhtūm (The Sealed Nectar) — Ṣafī al-Raḥmān al-Mubārakfūrī",
+      ],
+      explanation:
+        "The pre-Islamic ancestry of Rasūlullāh ﷺ — from Ismāʿīl through " +
+        "Quṣayy, Hāshim, ʿAbd al-Muṭṭalib, and ʿAbdullāh — is recorded in " +
+        "the classical Sīrah works with broad scholarly consensus. These " +
+        "genealogical accounts come through Sīrah narrative chains rather than " +
+        "Ṣaḥīḥ ḥadīth, but they are accepted by the overwhelming majority of " +
+        "scholars and form part of the established pre-Islamic history of Islam. " +
+        "Source classification: Sīrah Narrative.",
+    },
+    {
+      claim:
+        "The pledge of ʿAbd al-Muṭṭalib and the ransom of ʿAbdullāh with one hundred camels",
+      grade: "Widely Accepted",
+      sources: [
+        "Sīrat Ibn Hishām (narrated via Ibn Isḥāq)",
+      ],
+      explanation:
+        "The core events — the vow, the casting of lots, and the ransom — are " +
+        "reported in classical Sīrah literature and widely accepted among scholars. " +
+        "Some peripheral details (the wise woman, the exact method of casting lots) " +
+        "reflect pre-Islamic practices described in Sīrah narrative. " +
+        "Source classification: Sīrah Narrative / Scholarly Discussion for details.",
+    },
+    {
+      claim:
+        "'Son of the two sacrificed ones' — the title applied to Rasūlullāh ﷺ referring to Ismāʿīl and ʿAbdullāh",
+      grade: "Scholarly Discussion",
+      sources: [
+        "Reported in Sīrah literature — chain and exact wording have been discussed by scholars of ḥadīth",
+      ],
+      explanation:
+        "This title is widely quoted in Sīrah books and is part of the well-known " +
+        "narrative tradition. However, scholars of ḥadīth have noted that the chain " +
+        "of transmission for this specific statement requires careful examination. " +
+        "It should not be cited at the same level as Qurʾānic verse or Ṣaḥīḥ ḥadīth. " +
+        "The story of the ransom itself (from which this title derives) is widely " +
+        "accepted; the title as a direct quotation from the Prophet ﷺ is where " +
+        "the scholarly discussion lies. " +
+        "Source classification: Scholarly Discussion.",
+    },
+  ],
+
+  // ── Lesson Reliability Summary ────────────────────────────────────────────
+
+  lessonReliabilitySummary: {
+    overallGrade: "Widely Accepted",
+    summary:
+      "The strongest parts of this lesson — Ibrāhīm, Hājar, Zamzam, and the saʿy " +
+      "— are established through authentic sources: the Qurʾān and Ṣaḥīḥ al-Bukhārī. " +
+      "The later genealogical and pre-Islamic historical details come through classical " +
+      "Sīrah works, accepted by scholars but at a different grade of authentication. " +
+      "Peripheral details of the ransom story fall under Scholarly Discussion.",
+  },
+
+  // ── Mini Timeline ─────────────────────────────────────────────────────────
+
+  lessonTimeline: [
+    {
+      year: "~2000 BCE (approx.)",
+      label: "Ibrāhīm ʿalayhis salām leaves Hājar and Ismāʿīl in the valley that would become Makkah",
+    },
+    {
+      year: "~2000 BCE (approx.)",
+      label: "Zamzam appears — the tribe of Jurhum settles; Ismāʿīl grows up and marries among them",
+    },
+    {
+      year: "~2nd–1st century BCE (approx.)",
+      label: "Quṣayy ibn Kilāb unifies Quraysh and reclaims leadership of Makkah",
+    },
+    {
+      year: "~5th century CE (approx.)",
+      label: "Hāshim — great-grandfather of Rasūlullāh ﷺ — feeds the pilgrims and earns his name",
+    },
+    {
+      year: "~569 CE",
+      label: "ʿAbdullāh ibn ʿAbd al-Muṭṭalib marries Āminah bint Wahb",
+    },
+  ],
+
+  // ── Connections ───────────────────────────────────────────────────────────
+
+  connections: {
+    timeline: ["~2000 BCE (Ibrāhīm and Hājar in the valley — approx.)", "~100 BCE (Quṣayy, Hāshim — approx.)", "~569 CE (ʿAbdullāh marries Āminah)"],
+    maps: ["makkah", "madinah", "hijaz"],
+    characters: [
+      "Ibrāhīm ʿalayhis salām",
+      "Hājar ʿalayhas salām",
+      "Ismāʿīl ʿalayhis salām",
+      "Hāshim ibn ʿAbd Manāf",
+      "ʿAbd al-Muṭṭalib",
+      "ʿAbdullāh ibn ʿAbd al-Muṭṭalib",
+      "Āminah bint Wahb",
+    ],
+    references: [
+      "Ṣaḥīḥ al-Bukhārī — Kitāb al-Anbiyāʾ (Story of Ibrāhīm and Hājar)",
+      "Qurʾān 14:37 — Ibrāhīm's duʿāʾ for Makkah",
+      "Qurʾān 2:125–127 — Building of the Kaʿbah",
+      "Sīrat Ibn Hishām",
+      "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+    ],
+  },
+};
+
+// ── Lesson 3 — The Year of the Elephant and the Birth of Rasūlullāh ﷺ ────────
+
+const lesson3: LessonEnrichment = {
+  bookId: "sirah_journey",
+  partNumber: 3,
+  lessonTitle: "The Year of the Elephant and the Birth of Rasūlullāh ﷺ",
+
+  // ── Meta ──────────────────────────────────────────────────────────────────
+
+  estimatedReadingTime: {
+    readingMinutes: 40,
+    studyMinutes: 25,
+  },
+
+  recommendedUse: ["individual", "family", "classroom", "madrasa"],
+
+  // ── Why This Matters Today ─────────────────────────────────────────────────
+
+  whyThisMattersToday:
+    "The birth of Rasūlullāh ﷺ is the most important birth in human history. " +
+    "Yet in most Muslim homes, it passes as a date on a calendar rather than a " +
+    "moment to understand and celebrate with depth. This lesson answers why the " +
+    "Year of the Elephant mattered, what Allāh ﷻ was announcing to the world, " +
+    "and what the name Muḥammad means — and why ʿAbd al-Muṭṭalib chose it. " +
+    "For families raising children in a world that sometimes seems indifferent " +
+    "or hostile to Islām, this lesson carries a profound message: when Allāh ﷻ " +
+    "has chosen something to protect, no force in the world can destroy it. " +
+    "The Kaʿbah stood. And in that same year, the mercy to all the worlds was born.",
+
+  // ── Memory Gem ─────────────────────────────────────────────────────────────
+
+  memoryGem:
+    "'I am the lord of the camels. The House has a Lord who will protect it.' " +
+    "— ʿAbd al-Muṭṭalib to Abraha.",
+
+  // ── One Minute Summary ─────────────────────────────────────────────────────
+
+  oneMinuteSummary:
+    "In approximately 570 CE, Abraha — the Yemeni governor and military commander " +
+    "— marched an army of war elephants northward to destroy the Kaʿbah. He wanted " +
+    "to redirect the pilgrimage trade from Makkah to his own church in Ṣanʿāʾ. " +
+    "When he reached the outskirts of Makkah, his lead elephant Maḥmūd refused to " +
+    "advance. Then birds appeared from the horizon — flocks carrying small stones " +
+    "of baked clay — and destroyed the army. The Kaʿbah stood. In that same year, " +
+    "on a Monday in Rabīʿ al-Awwal, Muḥammad ﷺ was born to Āminah bint Wahb in " +
+    "Makkah. His grandfather ʿAbd al-Muṭṭalib carried the infant to the Kaʿbah, " +
+    "made duʿāʾ, and named him Muḥammad — the praised one. He arrived fatherless, " +
+    "to a grieving mother, in a year marked by the most dramatic miracle Arabia had " +
+    "ever seen. Allāh ﷻ had sent into the world the one He would later call a mercy " +
+    "to all the worlds.",
+
+  // ── Key Facts (max 6) ──────────────────────────────────────────────────────
+
+  keyFacts: [
+    {
+      topic: "Who was Abraha?",
+      information:
+        "Abraha al-Ashram was the Yemeni governor ruling on behalf of the Negus of " +
+        "Abyssinia. He built a magnificent church in Ṣanʿāʾ and sought to redirect " +
+        "the Arab pilgrimage away from the Kaʿbah. When a man from one of the Arab " +
+        "tribes desecrated his church, Abraha resolved to march north and destroy " +
+        "the Kaʿbah entirely.",
+    },
+    {
+      topic: "The Year of the Elephant",
+      information:
+        "The Arabs called it ʿĀm al-Fīl — the Year of the Elephant (~570 CE). The " +
+        "name stuck so firmly that the Arabs used it as a calendar reference for " +
+        "decades afterward. The Prophet ﷺ himself was born in this year, and the " +
+        "miracle of the birds became permanently associated with it in Arab memory.",
+    },
+    {
+      topic: "ʿAbd al-Muṭṭalib's response",
+      information:
+        "He did not plead for the Kaʿbah. He stood before Abraha, asked for his " +
+        "two hundred camels to be returned, and said: 'I am the lord of the camels. " +
+        "The House has a Lord who will protect it.' He then led the Makkans to the " +
+        "surrounding mountains to watch — no human army could win this battle.",
+    },
+    {
+      topic: "The Birds of Abābīl",
+      information:
+        "Allāh ﷻ sent flights of birds carrying three stones each — one in the beak " +
+        "and one in each talon — small pellets of hardened clay. Where the stones " +
+        "fell, the soldiers they struck were destroyed. The most powerful army Arabia " +
+        "had seen was left in ruin. Recorded in Sūrah al-Fīl (Qurʾān 105:1–5).",
+    },
+    {
+      topic: "The birth",
+      information:
+        "On a Monday in Rabīʿ al-Awwal, in the Year of the Elephant, Muḥammad ﷺ " +
+        "was born to Āminah bint Wahb. His father ʿAbdullāh had died in Yathrib " +
+        "before the birth, leaving Āminah widowed and grieving. The Prophet ﷺ later " +
+        "confirmed that Monday was significant — it was the day he was born and the " +
+        "day the first revelation came to him (Ṣaḥīḥ Muslim 2983).",
+    },
+    {
+      topic: "The name Muḥammad",
+      information:
+        "ʿAbd al-Muṭṭalib carried the infant to the Kaʿbah and gave him a name " +
+        "uncommon among the Arabs: Muḥammad — meaning 'the one who is repeatedly " +
+        "praised.' He said he wanted this child to be praised by Allāh in the " +
+        "heavens and by people on earth. A name guided by Allāh, for a child " +
+        "Allāh had already chosen.",
+    },
+  ],
+
+  // ── What We Learn ─────────────────────────────────────────────────────────
+
+  whatWeLearn: [
+    {
+      event: "Abraha tried to destroy the Kaʿbah",
+      lesson:
+        "When Allāh ﷻ has chosen something to protect, no earthly power can overcome " +
+        "His decree. Tawakkul is not optimism — it is certainty grounded in knowing " +
+        "who holds the outcome.",
+    },
+    {
+      event: "ʿAbd al-Muṭṭalib spoke about his camels, not the Kaʿbah",
+      lesson:
+        "There are moments where the most effective action is to leave the outcome " +
+        "to Allāh ﷻ. He did not plead or argue. He stated what was true and stepped " +
+        "aside. Sometimes stepping back is the most powerful thing we can do.",
+    },
+    {
+      event: "The elephant refused to move toward the Kaʿbah",
+      lesson:
+        "Creation recognises its Lord in ways that human beings sometimes forget. " +
+        "The elephant, the birds, the stones — all instruments in the hand of " +
+        "Allāh ﷻ — acted in obedience while an army of men acted in defiance.",
+    },
+    {
+      event: "The Prophet ﷺ was born in the same year as the miracle",
+      lesson:
+        "Allāh ﷻ does not announce great events by accident. He marked the year " +
+        "of the greatest birth in history with a sign so dramatic that the Arabs " +
+        "named an entire year after it. Nothing in Allāh's timing is coincidence.",
+    },
+    {
+      event: "ʿAbdullāh died before the birth",
+      lesson:
+        "The Prophet ﷺ entered the world already without a father — already dependent " +
+        "on Allāh alone. From the first moment, Allāh was teaching him and teaching " +
+        "us that reliance on Allāh is not a fallback position. It is the only position.",
+    },
+    {
+      event: "The name Muḥammad was chosen",
+      lesson:
+        "A name is a duʿāʾ for a child. ʿAbd al-Muṭṭalib made a duʿāʾ for his " +
+        "grandson before the child could speak — asking Allāh to make him praised " +
+        "in both worlds. The words we place over our children carry weight we " +
+        "may not fully see.",
+    },
+  ],
+
+  // ── Why Did Allāh Allow This? ──────────────────────────────────────────────
+
+  whyDidAllahAllowThis: {
+    question:
+      "Why did Allāh allow Abraha's army to march unopposed until the very " +
+      "outskirts of Makkah, rather than stopping it earlier?",
+    reflection:
+      "Allāh could have stopped Abraha before he left Yemen, or before he " +
+      "reached the Ḥijāz. He allowed the army to advance until the situation " +
+      "was completely beyond human rescue — and only then acted. Scholars have " +
+      "reflected that Allāh ﷻ wanted the miracle to be unmistakable. Not a near " +
+      "miss that could be attributed to strategy or weather. A complete and total " +
+      "defeat, remembered and named by an entire civilisation. He wanted the world " +
+      "to know — in the year His final Messenger was being born — that the House " +
+      "of Ibrāhīm was not abandoned. And He wanted every child who would later " +
+      "hear this story to learn: when you have done everything you can and the " +
+      "outcome still seems impossible, that is exactly when Allāh ﷻ steps in — " +
+      "visibly, unmistakably, and on His own timeline.",
+    quranicConnection: {
+      arabic: "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ",
+      translation:
+        "Have you not seen what your Lord did to the People of the Elephant?",
+      reference: "Sūrah al-Fīl — 105:1",
+    },
+  },
+
+  // ── Family Discussion ──────────────────────────────────────────────────────
+
+  familyDiscussion: [
+    {
+      question:
+        "ʿAbd al-Muṭṭalib stood before the most powerful army in Arabia and did " +
+        "not argue for the Kaʿbah — he simply said 'The House has a Lord who will " +
+        "protect it.' What does tawakkul look like when you are genuinely afraid? " +
+        "How would you explain it to a child who is worried about something?",
+      hint:
+        "Tawakkul is not pretending we are not afraid. ʿAbd al-Muṭṭalib was " +
+        "standing in front of an army of elephants. He did what was his to do — " +
+        "asked for his camels, led the people to safety — and then left the rest " +
+        "to Allāh. Think of a situation in your family where tawakkul was needed. " +
+        "What did doing what was yours look like?",
+    },
+    {
+      question:
+        "Allāh sent small birds with small stones against the greatest army Arabia " +
+        "had ever seen. He chose the weakest-seeming instruments to defeat the " +
+        "strongest force. Where else — in the Sīrah or in your own life — have you " +
+        "seen Allāh act through something small or unexpected?",
+      hint:
+        "This is one of the recurring patterns of Allāh's design: Zamzam from " +
+        "beneath the feet of an infant. A handful of companions against Quraysh. " +
+        "What makes this pattern trustworthy enough to build your life around?",
+    },
+    {
+      question:
+        "Āminah was widowed, grieving, and alone — and yet she was carrying the " +
+        "greatest trust Allāh has ever placed in a human womb. What does this say " +
+        "about how Allāh prepares people for great responsibility — sometimes through " +
+        "difficulty, not despite it?",
+      hint:
+        "Many of the greatest servants of Allāh ﷻ passed through profound loss " +
+        "before their mission: Ibrāhīm, Mūsā, Āminah, and then the Prophet ﷺ " +
+        "himself. Is there something a member of your family is going through right " +
+        "now that might be part of a preparation you cannot yet see?",
+    },
+    {
+      question:
+        "ʿAbd al-Muṭṭalib named his grandson Muḥammad before the child had said " +
+        "a word — because he wanted him to be praised in both worlds. What duʿāʾ " +
+        "have you made for the children in your family? What words, names, or " +
+        "intentions have you placed over them?",
+      hint:
+        "A name is a prayer. A blessing spoken over a child carries weight even " +
+        "when we do not fully understand why. Is there a blessing you have never " +
+        "formally said — but want to say — over someone in your family?",
+    },
+  ],
+
+  // ── Family Application ─────────────────────────────────────────────────────
+
+  familyApplication:
+    "Read Sūrah al-Fīl together as a family — all five verses, in Arabic and in " +
+    "your language. Assign one verse per family member if possible, and let each " +
+    "person try to explain their verse in their own words. Then ask this question " +
+    "around the table: 'If Allāh sent birds against an army of elephants, what do " +
+    "you think He is capable of doing for our family right now?' End the session " +
+    "with a collective ṣalawāt upon the Prophet ﷺ — the one whose birth year " +
+    "Allāh protected with this miracle.",
+
+  // ── Quick Review ──────────────────────────────────────────────────────────
+
+  quickReview: [
+    {
+      question: "What did Abraha want to do, and why?",
+      answer:
+        "He wanted to destroy the Kaʿbah in Makkah to redirect the Arab pilgrimage " +
+        "to his own church in Ṣanʿāʾ in Yemen.",
+    },
+    {
+      question: "What did ʿAbd al-Muṭṭalib say to Abraha?",
+      answer:
+        "'I am the lord of the camels. The House has a Lord who will protect it.'",
+    },
+    {
+      question: "How did Allāh ﷻ destroy Abraha's army?",
+      answer:
+        "He sent flights of birds (abābīl) carrying three stones each — pellets of " +
+        "hardened clay (sijjīl) — which destroyed the soldiers. The lead elephant " +
+        "Maḥmūd refused to advance toward the Kaʿbah.",
+    },
+    {
+      question: "What is ʿĀm al-Fīl, and why did the Arabs name the year after it?",
+      answer:
+        "ʿĀm al-Fīl means the Year of the Elephant. The Arabs named it after " +
+        "Abraha's army of elephants and the miracle that destroyed them — an event " +
+        "so dramatic it became the most remembered moment of that generation.",
+    },
+    {
+      question: "When was the Prophet ﷺ born, and what was significant about the day?",
+      answer:
+        "On a Monday in Rabīʿ al-Awwal, in the Year of the Elephant (~570 CE). " +
+        "The Prophet ﷺ himself confirmed that Monday was significant — it was the " +
+        "day he was born and the day the first revelation came to him.",
+    },
+    {
+      question: "What does the name Muḥammad mean, and who chose it?",
+      answer:
+        "Muḥammad means 'the one who is repeatedly praised.' It was chosen by his " +
+        "grandfather ʿAbd al-Muṭṭalib, who said he wanted the child to be praised " +
+        "by Allāh in the heavens and by people on earth.",
+    },
+  ],
+
+  // ── Explore Further ───────────────────────────────────────────────────────
+
+  exploreFurther: [
+    {
+      title: "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+      author: "Ṣafī al-Raḥmān al-Mubārakfūrī",
+      type: "book",
+      note:
+        "The most accessible modern Sīrah for families. The chapters on the Year " +
+        "of the Elephant and the birth are well-sourced and clearly written. Winner " +
+        "of the First International Sīrah Conference award (1979).",
+    },
+    {
+      title: "Sūrah al-Fīl — Qurʾān 105",
+      type: "article",
+      note:
+        "Read all five verses slowly, in Arabic and in your language. This is the " +
+        "only sūrah dedicated entirely to the miracle of the Year of the Elephant. " +
+        "Commit it to memory — it is one of the shortest sūrahs and one of the most " +
+        "powerful in its imagery.",
+    },
+    {
+      title: "Sīrat Ibn Hishām (from Ibn Isḥāq)",
+      author: "Ibn Hishām",
+      type: "book",
+      note:
+        "The foundational classical Sīrah. The account of ʿAbd al-Muṭṭalib meeting " +
+        "Abraha is one of the most vivid passages in early Islamic historical writing.",
+    },
+    {
+      title: "Tafsīr Ibn Kathīr — Sūrah al-Fīl",
+      author: "Ibn Kathīr",
+      type: "article",
+      note:
+        "Gathers the classical accounts of Abraha's campaign and the miracle of the " +
+        "birds. Essential for older students and teachers wanting the full scholarly context.",
+    },
+  ],
+
+  // ── Teacher Notes ─────────────────────────────────────────────────────────
+
+  teacherNotes: [
+    {
+      audience: "all",
+      heading: "Pause on the name",
+      body:
+        "When explaining the name Muḥammad, pause and let it land. This is often " +
+        "the first time younger students have heard why the Prophet ﷺ has the name " +
+        "he has. Ask: 'Has anyone ever told you what your name means?' Then explain: " +
+        "ʿAbd al-Muṭṭalib was making a duʿāʾ when he named his grandson. Ask " +
+        "families to find out what each family member's name means before next session.",
+    },
+    {
+      audience: "family",
+      heading: "Pacing across two sessions",
+      body:
+        "This lesson has four segments plus reflection and closing. For a 30–40 " +
+        "minute family taʿlīm session, consider two sessions: Session 1 covers the " +
+        "Abraha story (segments 1–3); Session 2 covers the birth (segment 4) and " +
+        "the reflection. Do not rush the final segment. The last paragraph — 'That " +
+        "is Muḥammad ﷺ' — deserves to be read slowly, with silence before discussion.",
+    },
+    {
+      audience: "classroom",
+      heading: "Age differentiation",
+      body:
+        "Ages 7–10: focus on the elephant and the birds. Ask them to draw the scene " +
+        "from Sūrah al-Fīl. Ages 11+: introduce ʿAbd al-Muṭṭalib's statement to " +
+        "Abraha as a lesson in tawakkul. Secondary level: examine the theological " +
+        "significance of the timing — why was this miracle in the exact same year as " +
+        "the birth?",
+    },
+    {
+      audience: "madrasa",
+      heading: "Core text to memorise",
+      body:
+        "Students should memorise Sūrah al-Fīl in full (five verses) and translate " +
+        "each verse accurately. Key vocabulary: abābīl (flocks of birds), sijjīl " +
+        "(baked clay), ʿaṣf maʾkūl (eaten straw). They should state: who Abraha was, " +
+        "what he intended, what destroyed his army, in which year the Prophet ﷺ was " +
+        "born, and who gave him his name and what it means.",
+    },
+  ],
+
+  // ── Lesson Reliability Summary ────────────────────────────────────────────
+
+  lessonReliabilitySummary: {
+    overallGrade: "Established",
+    summary:
+      "The core events of this lesson — Abraha's campaign, the elephant's refusal " +
+      "to advance, the birds of Abābīl, and the birth of Rasūlullāh ﷺ on a Monday " +
+      "in Rabīʿ al-Awwal of the Year of the Elephant — are among the most firmly " +
+      "established facts of early Islamic history. The miracle of the birds is " +
+      "recorded directly in the Qurʾān (Sūrah al-Fīl 105:1–5) — the highest " +
+      "possible level of authentication. The Prophet's ﷺ birth on a Monday is " +
+      "confirmed by his own statement in Ṣaḥīḥ Muslim (Ḥadīth 2983). Some finer " +
+      "details — exact wording of dialogue, precise date within Rabīʿ al-Awwal — " +
+      "carry minor variation across sources but do not affect the core narrative.",
+  },
+
+  // ── Authentication Notes (collapsed by default in UI) ─────────────────────
+
+  authenticationNotes: [
+    {
+      claim: "The miracle of the Year of the Elephant — birds destroying Abraha's army",
+      grade: "Established",
+      sources: [
+        "Qurʾān — Sūrah al-Fīl 105:1–5",
+        "Sīrat Ibn Hishām (from Ibn Isḥāq)",
+        "Al-Bidāyah wa al-Nihāyah — Ibn Kathīr",
+        "Al-Raḥīq al-Makhtūm",
+      ],
+      explanation:
+        "The Qurʾānic account is the primary and definitive source. All major " +
+        "classical Sīrah sources confirm the narrative with no credible dispute. " +
+        "The event is among the most firmly attested facts in pre-Islamic Arab history.",
+    },
+    {
+      claim:
+        "ʿAbd al-Muṭṭalib's meeting with Abraha and his famous statement about the camels",
+      grade: "Widely Accepted",
+      sources: [
+        "Sīrat Ibn Hishām (from Ibn Isḥāq)",
+        "Al-Bidāyah wa al-Nihāyah — Ibn Kathīr",
+        "Al-Raḥīq al-Makhtūm",
+      ],
+      explanation:
+        "The encounter is recorded across the major classical Sīrah sources. The " +
+        "exact wording varies slightly between sources but all convey the same " +
+        "meaning. No formal isnād chain with ḥadīth-science grading, but it is " +
+        "the unanimous narrative in Sīrah scholarship.",
+    },
+    {
+      claim:
+        "The Prophet ﷺ was born on a Monday in Rabīʿ al-Awwal in the Year of the Elephant",
+      grade: "Established",
+      sources: [
+        "Ṣaḥīḥ Muslim — Ḥadīth 2983",
+        "Sīrat Ibn Hishām",
+        "Al-Raḥīq al-Makhtūm",
+      ],
+      explanation:
+        "The Prophet's ﷺ own statement in Ṣaḥīḥ Muslim confirms Monday as his " +
+        "birth day. Month (Rabīʿ al-Awwal) and year (Year of the Elephant, ~570 " +
+        "CE) are scholarly consensus. The precise date within the month has been " +
+        "discussed; 'Monday in Rabīʿ al-Awwal' is the established core.",
+    },
+    {
+      claim: "ʿAbdullāh died before (or shortly after) the birth of the Prophet ﷺ",
+      grade: "Established",
+      sources: [
+        "Sīrat Ibn Hishām (from Ibn Isḥāq)",
+        "Al-Bidāyah wa al-Nihāyah — Ibn Kathīr",
+        "Al-Raḥīq al-Makhtūm",
+      ],
+      explanation:
+        "All major Sīrah sources confirm that ʿAbdullāh died during a journey " +
+        "to or from Shām, in Yathrib. The precise timing (before vs shortly after " +
+        "birth) has minor variation, but the fact of his death and the Prophet's " +
+        "ﷺ orphanhood is universally established.",
+    },
+    {
+      claim:
+        "ʿAbd al-Muṭṭalib gave the infant the name Muḥammad at the Kaʿbah with a stated intention",
+      grade: "Widely Accepted",
+      sources: [
+        "Sīrat Ibn Hishām (from Ibn Isḥāq)",
+        "Al-Raḥīq al-Makhtūm",
+      ],
+      explanation:
+        "Preserved in the major Sīrah sources. His stated intention varies slightly " +
+        "in exact wording between classical accounts, though all convey the same " +
+        "meaning. No formal ḥadīth isnād, but unanimous in Sīrah scholarship.",
+    },
+  ],
+
+  // ── Mini Timeline ─────────────────────────────────────────────────────────
+
+  lessonTimeline: [
+    { year: "~570 CE", label: "Abraha marches his elephant army north from Ṣanʿāʾ toward Makkah" },
+    { year: "~570 CE", label: "ʿAbd al-Muṭṭalib meets Abraha — 'The House has a Lord who will protect it'" },
+    { year: "~570 CE", label: "The elephant Maḥmūd refuses to advance toward the Kaʿbah" },
+    { year: "~570 CE", label: "Birds of Abābīl destroy Abraha's army with stones of hardened clay" },
+    { year: "~570 CE (Rabīʿ al-Awwal)", label: "Muḥammad ﷺ is born on a Monday to Āminah bint Wahb" },
+    { year: "~570 CE", label: "ʿAbd al-Muṭṭalib carries the infant to the Kaʿbah — names him Muḥammad" },
+  ],
+
+  // ── Cross-Tab Connections ─────────────────────────────────────────────────
+
+  connections: {
+    timeline: ["~570 CE"],
+    maps: ["kaabah"],
+    characters: [
+      "Āminah bint Wahb",
+      "ʿAbdullāh ibn ʿAbd al-Muṭṭalib",
+      "ʿAbd al-Muṭṭalib ibn Hāshim",
+    ],
+    references: [
+      "Sūrah al-Fīl — 105",
+      "Ṣaḥīḥ Muslim — Ḥadīth 2983",
+      "Sīrat Ibn Hishām",
+      "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+    ],
+  },
+};
+
+// ── Lesson 4 — Ḥalīmah al-Saʿdiyyah and the Desert Years ────────────────────
+
+const lesson4: LessonEnrichment = {
+  bookId: "sirah_journey",
+  partNumber: 4,
+  lessonTitle: "Ḥalīmah al-Saʿdiyyah and the Desert Years",
+
+  // ── Meta ──────────────────────────────────────────────────────────────────
+
+  estimatedReadingTime: {
+    readingMinutes: 40,
+    studyMinutes: 25,
+  },
+
+  recommendedUse: ["individual", "family", "classroom", "madrasa"],
+
+  // ── Why This Matters Today ─────────────────────────────────────────────────
+
+  whyThisMattersToday:
+    "Most families have heard the word barakah used casually. This lesson shows it " +
+    "concretely — in a donkey that suddenly walked swiftly, a she-camel that gave " +
+    "milk after months of dryness, sheep that came home full while the neighbours' " +
+    "came home dry. Barakah is not an abstract quality. It is Allāh ﷻ placing His " +
+    "blessing inside something — and this lesson teaches families exactly what that " +
+    "looks like. For a generation that equates blessing with wealth and visible " +
+    "success, Lesson 4 is a correction: Allāh placed the greatest barakah in " +
+    "history inside an orphan child that no one wanted, taken reluctantly by a " +
+    "struggling woman for the most ordinary of reasons. The central question for " +
+    "families today is this: where are we passing over something or someone " +
+    "because they do not look like the obvious choice?",
+
+  // ── Memory Gem ─────────────────────────────────────────────────────────────
+
+  memoryGem:
+    '"Ḥalīmah, do you realise that you have taken a blessed child?" ' +
+    "— al-Ḥārith ibn ʿAbd al-ʿUzzā to his wife, on the first night.",
+
+  // ── One Minute Summary ─────────────────────────────────────────────────────
+
+  oneMinuteSummary:
+    "Among the noble families of Makkah, it was the custom to send newborn children " +
+    "to live with Bedouin tribes in the desert — for clean air, physical strength, " +
+    "and the purest Arabic. Each year, women from the surrounding tribes would " +
+    "journey to Makkah to take infants back to nurse. In one difficult year, a " +
+    "woman named Ḥalīmah al-Saʿdiyyah arrived from the tribe of Banū Saʿd — " +
+    "riding an exhausted donkey, with almost no milk of her own. She passed over " +
+    "the infant Muḥammad ﷺ at first, as every other woman had: he was an orphan " +
+    "with no father to pay the nurse. But when every other woman had found a child " +
+    "and Ḥalīmah alone had nothing, she turned back. Her husband said: perhaps " +
+    "Allāh will bless us through him. That word 'perhaps' changed everything. " +
+    "The moment she nursed him, her milk came in full. The she-camel gave milk " +
+    "that night after months of dryness. On the journey home, her old donkey " +
+    "walked so swiftly the other women could no longer keep up. Back in Banū " +
+    "Saʿd, her sheep returned full while the neighbours' returned dry. For four " +
+    "to five years, barakah settled into her household like a permanent guest. " +
+    "Allāh had placed the greatest blessing in history inside the child no one " +
+    "had wanted to take.",
+
+  // ── Key Facts (max 6) ──────────────────────────────────────────────────────
+
+  keyFacts: [
+    {
+      topic: "Who was Ḥalīmah al-Saʿdiyyah?",
+      information:
+        "A woman from the tribe of Banū Saʿd ibn Bakr — a Bedouin tribe " +
+        "renowned for speaking the clearest and most eloquent Arabic dialect in " +
+        "Arabia. She arrived in Makkah during a drought year, exhausted, with " +
+        "little milk of her own and an old donkey that struggled to keep pace. " +
+        "She became the foster-mother of Rasūlullāh ﷺ and, years later, accepted " +
+        "Islām — making her a Ṣaḥābiyyah.",
+    },
+    {
+      topic: "Why did Makkī families send children to the desert?",
+      information:
+        "The great families of Arabia considered urban life weakening for young " +
+        "children. The desert offered clean air, physical resilience through a " +
+        "harder life, and above all the Bedouin Arabic — the most eloquent dialect, " +
+        "untouched by the mixing of traders from Persia, Yemen, and Shām. For " +
+        "Quraysh, who prized eloquence above almost everything, raising a child " +
+        "among the Bedouin was an act of deliberate care.",
+    },
+    {
+      topic: "Why did no one want the infant Muḥammad ﷺ?",
+      information:
+        "His father ʿAbdullāh had died before his birth. The custom required the " +
+        "father to pay the wet-nurse. An orphan with no living father meant no " +
+        "guaranteed income. One by one, every woman of Banū Saʿd looked at this " +
+        "child and moved on — choosing infants with living fathers and certain pay.",
+    },
+    {
+      topic: "What were the first signs of barakah?",
+      information:
+        "The moment Ḥalīmah sat to nurse the infant, her milk came in fully — " +
+        "where it had been nearly absent throughout the entire difficult journey. " +
+        "She nursed Muḥammad ﷺ until he was satisfied, then nursed her own son — " +
+        "he too was satisfied. Both children slept. Her husband went to their " +
+        "she-camel and found the udders full, where they had been dry for months. " +
+        "He said to her: 'Ḥalīmah, do you realise you have taken a blessed child?'",
+    },
+    {
+      topic: "What happened in the tribe of Banū Saʿd?",
+      information:
+        "The barakah continued throughout the nursing years. Ḥalīmah's sheep " +
+        "returned from grazing full of milk while the neighbours' returned dry. " +
+        "The neighbours began sending their own flocks to graze wherever " +
+        "Ḥalīmah's flock grazed — following the blessing without fully " +
+        "understanding its source. Her land gave where others' land did not.",
+    },
+    {
+      topic: "What does barakah mean?",
+      information:
+        "Barakah is divine increase — Allāh ﷻ placing His blessing inside " +
+        "something so that it gives more than its apparent quantity would suggest. " +
+        "A small amount of food with barakah feeds many. A little time with " +
+        "barakah produces much. Ḥalīmah experienced this in the most direct and " +
+        "undeniable way possible: through animals, land, milk, and a journey — " +
+        "the most ordinary elements of Bedouin life, all transformed.",
+    },
+  ],
+
+  // ── What We Learn ─────────────────────────────────────────────────────────
+
+  whatWeLearn: [
+    {
+      event: "The desert custom was arranged for the Prophet ﷺ",
+      lesson:
+        "Allāh's preparation does not announce itself. Five divine reasons were " +
+        "placed inside a social custom — pure language, physical strength, distance " +
+        "from corruption, clean air, and divine arrangement. What appears to be a " +
+        "routine practice can carry a decree.",
+    },
+    {
+      event: "Every woman passed over the orphan child",
+      lesson:
+        "Allāh places His barakah where people do not think to look. The " +
+        "sensible choice and the blessed choice are not always the same thing. " +
+        "Every woman made the logical decision. Only one received what none " +
+        "of the others did.",
+    },
+    {
+      event: "Ḥalīmah turned back not out of faith but out of desperation",
+      lesson:
+        "Allāh honours the sincere attempt — even when it begins in hesitation. " +
+        "She did not return with certainty. She returned with tawakkul she did not " +
+        "yet know she had. Her husband said 'perhaps' — not 'certainly.' That is " +
+        "the honest language of a person who trusts Allāh without claiming to " +
+        "know His plan.",
+    },
+    {
+      event: "The blessings began before she left the house",
+      lesson:
+        "Barakah is not delayed until it is deserved. The moment she picked him " +
+        "up, something changed. Allāh's gifts arrive when He wills — not as a " +
+        "reward earned, but as a mercy given.",
+    },
+    {
+      event: "The neighbours followed the flock without knowing why",
+      lesson:
+        "A blessed person affects those around them even when those around them " +
+        "cannot name the source. The Prophet ﷺ was already a mercy to those near " +
+        "him before the world knew who he was. This is what it means to carry " +
+        "barakah: others feel it before you can explain it.",
+    },
+  ],
+
+  // ── Why Did Allāh Allow This? ──────────────────────────────────────────────
+
+  whyDidAllahAllowThis: {
+    question:
+      "Why did Allāh allow every woman of Banū Saʿd to pass over the infant " +
+      "Muḥammad ﷺ — when He could have made any one of them take him willingly?",
+    reflection:
+      "Allāh could have made the first woman reach for him eagerly. He did not. " +
+      "He allowed the rejection — one woman after another — until only one was " +
+      "left, and she took him reluctantly, out of desperation rather than desire. " +
+      "This was not cruelty. It was precision. The scholars reflect that Allāh " +
+      "wanted the choice to belong to the one He had already chosen for this " +
+      "honour — and He wanted her to turn back by her own will, so the blessing " +
+      "would arrive through her own decision, however small. Allāh does not " +
+      "impose His gifts. He arranges the conditions so that His servant walks " +
+      "toward them. When you find yourself in a situation where every door seems " +
+      "closed and you try one more time out of nothing but desperation — that " +
+      "moment may be exactly the one Allāh arranged.",
+    quranicConnection: {
+      arabic:
+        "عَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ",
+      translation:
+        "Perhaps you dislike something while it is good for you.",
+      reference: "Sūrah al-Baqarah, 2:216",
+    },
+  },
+
+  // ── Family Discussion ──────────────────────────────────────────────────────
+
+  familyDiscussion: [
+    {
+      question:
+        "Ḥalīmah chose the orphan child for the most reluctant reason — she had " +
+        "no other option. Every woman who chose the sensible child got an ordinary " +
+        "outcome. Have you ever made a choice for a small or reluctant reason and " +
+        "later seen Allāh's blessing in it?",
+      hint:
+        "This is about recognising barakah in hindsight. Ask each family member " +
+        "to share a time when something they didn't choose freely — or only " +
+        "accepted out of necessity — turned out to carry unexpected good. Then " +
+        "ask: is there something in your life right now that you are passing over " +
+        "because it does not look promising?",
+    },
+    {
+      question:
+        "The neighbours of Ḥalīmah could see the blessing but could not name its " +
+        "source. They followed her flock hoping to share in what they could not " +
+        "explain. What is the difference between benefiting from barakah without " +
+        "knowing it, and being consciously grateful for what Allāh has placed near you?",
+      hint:
+        "Barakah in food is a Sunnah theme — we say bismillāh, we eat together, " +
+        "we make duʿāʾ. Ask your family: what do we actually do at home to " +
+        "invite barakah? What habits have we dropped that used to bring it?",
+    },
+    {
+      question:
+        "Al-Ḥārith said to his wife: 'Perhaps Allāh will bless us through him.' " +
+        "He did not say certainly. He said perhaps. That is the honest language " +
+        "of a person who hopes without claiming to know the outcome. What does " +
+        "tawakkul that speaks in 'perhaps' look like in your family?",
+      hint:
+        "We often think of tawakkul as a feeling of certainty. But al-Ḥārith's " +
+        "words were the opposite — uncertain about the result, but willing to " +
+        "act. Ask: when was the last time someone in your family made a decision " +
+        "with that kind of humble hope?",
+    },
+    {
+      question:
+        "The Prophet ﷺ grew up in the desert — learning the purest Arabic, " +
+        "building physical strength, growing far from the idols and noise of " +
+        "Makkah — before being sent to speak to all of humanity. Allāh prepared " +
+        "him in simplicity before giving him the greatest mission. What " +
+        "preparation might Allāh be giving your family right now — through " +
+        "difficulty, simplicity, or circumstances that feel limiting?",
+      hint:
+        "This is the hardest question for families. It asks them to look at their " +
+        "current difficulties as possible preparation rather than punishment. " +
+        "Do not rush this one. Give people time to think before answering.",
+    },
+  ],
+
+  // ── Family Application ─────────────────────────────────────────────────────
+
+  familyApplication:
+    "At family taʿlīm this week, each person names one thing in their life that " +
+    "they disliked or resented at the time — and that later turned out to carry " +
+    "good they did not expect. A school, a difficulty, a change, a loss. After " +
+    "sharing, read Sūrah al-Baqarah 2:216 together: 'Perhaps you dislike " +
+    "something while it is good for you.' Then make this duʿāʾ as a family: " +
+    "'O Allāh, bless for us what You have provided for us.' (Sunan Abī Dāwūd, " +
+    "3730.) End by asking the children: who was Ḥalīmah? What did she do? " +
+    "What did Allāh give her? Let them explain it back in their own words. " +
+    "The goal is simple: every person leaves knowing what barakah means — " +
+    "not as a word, but as a story.",
+
+  // ── Quick Review ──────────────────────────────────────────────────────────
+
+  quickReview: [
+    {
+      question: "Why did the noble families of Makkah send their children to the desert?",
+      answer:
+        "For clean air, physical strength, and the purest Arabic — the Bedouin " +
+        "dialect of tribes like Banū Saʿd was considered the most eloquent in " +
+        "all of Arabia.",
+    },
+    {
+      question: "Why did no one want to take the infant Muḥammad ﷺ?",
+      answer:
+        "His father ʿAbdullāh had died before his birth. The custom required the " +
+        "father to pay the wet-nurse, and an orphan meant no guaranteed income.",
+    },
+    {
+      question: "What made Ḥalīmah turn back and take him?",
+      answer:
+        "Every other woman had found a child and she alone had nothing. She " +
+        "could not bear going home empty-handed. Her husband said: 'Go back — " +
+        "perhaps Allāh will bless us through him.'",
+    },
+    {
+      question: "What were the first three signs of barakah that night?",
+      answer:
+        "Ḥalīmah's milk came in fully the moment she nursed him. Her own son " +
+        "was also satisfied. The she-camel gave milk after months of dryness.",
+    },
+    {
+      question: "What happened to the sheep of Banū Saʿd?",
+      answer:
+        "Ḥalīmah's sheep returned from grazing full of milk while the " +
+        "neighbours' returned dry. The tribe began sending their flocks to " +
+        "graze wherever her flock grazed.",
+    },
+    {
+      question: "What does the word barakah mean?",
+      answer:
+        "Divine increase — Allāh ﷻ placing His blessing inside something so " +
+        "that it gives more than its apparent quantity would suggest.",
+    },
+  ],
+
+  // ── Explore Further ───────────────────────────────────────────────────────
+
+  exploreFurther: [
+    {
+      title: "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+      author: "Ṣafī al-Raḥmān al-Mubārakfūrī",
+      type: "book",
+      note:
+        "The chapter on the desert years gives the most complete modern account " +
+        "of Ḥalīmah's narrative, drawn directly from Ibn Isḥāq. Winner of the " +
+        "First International Sīrah Conference award (1979) and the most " +
+        "accessible modern Sīrah for families.",
+    },
+    {
+      title: "Sīrat Ibn Hishām (from Ibn Isḥāq)",
+      author: "Ibn Hishām",
+      type: "book",
+      note:
+        "The foundational classical source for Ḥalīmah's narrative. Her " +
+        "account is preserved here in her own words as reported through Ibn " +
+        "Isḥāq — the earliest and most detailed record of the desert years. " +
+        "For older students and teachers wanting the primary transmission.",
+    },
+    {
+      title: "Sūrah al-Baqarah — 2:216",
+      type: "article",
+      note:
+        "The single āyah that carries the entire theological lesson of this " +
+        "part of the Sīrah: 'Perhaps you dislike something while it is good " +
+        "for you.' Read it slowly with your family. Ask: can you name one " +
+        "thing in your life right now where this āyah applies?",
+    },
+    {
+      title: "Duʿāʾ of Barakah — Sunan Abī Dāwūd, Ḥadīth 3730",
+      type: "article",
+      note:
+        "'O Allāh, bless for us what You have provided for us.' Begin saying " +
+        "this before meals this week as a family. It is short, it is " +
+        "authenticated, and it connects directly to the lesson's central theme.",
+    },
+  ],
+
+  // ── Teacher Notes ─────────────────────────────────────────────────────────
+
+  teacherNotes: [
+    {
+      audience: "all",
+      heading: "This is the barakah lesson — let it feel that way",
+      body:
+        "Lesson 4 is the only lesson in the early Sīrah arc with no death, no " +
+        "fear, and no loss. It is full of blessing. The tone of this session " +
+        "can be lighter, warmer, and more joyful than the lessons on either " +
+        "side. Do not make it heavy. Barakah descended on a struggling household " +
+        "through one reluctant, ordinary decision. That is cause for wonder — " +
+        "and for gratitude.",
+    },
+    {
+      audience: "family",
+      heading: "The emotional peak — do not rush it",
+      body:
+        "The turning point is Segment 3: Ḥalīmah going back, picking up the " +
+        "child, and finding her milk full before she even leaves the house. " +
+        "Read that section slowly. Pause after: 'Her husband said to her: go " +
+        "back. Take the orphan. Perhaps Allāh will bless us through him.' " +
+        "Let it sit. Ask your family: what do you think Ḥalīmah was feeling " +
+        "in that moment? Get answers before reading what happened next.",
+    },
+    {
+      audience: "classroom",
+      heading: "Age differentiation",
+      body:
+        "Ages 7–10: focus on the story of the donkey, the sheep, and the milk. " +
+        "Ask them to draw the scene of the journey home — the donkey walking " +
+        "so swiftly the other women could not keep up. Ages 11+: introduce the " +
+        "five reasons why Allāh chose Banū Saʿd. Ask students to rank the five " +
+        "from most to least important and defend their ranking. Secondary: " +
+        "explore what barakah means theologically — divine increase vs. human " +
+        "effort vs. Allāh's will.",
+    },
+    {
+      audience: "madrasa",
+      heading: "Core knowledge to assess",
+      body:
+        "Students should know: who Ḥalīmah was and which tribe she belonged to; " +
+        "why the infant was initially refused; what made her turn back; what " +
+        "three things changed that first night; what happened to the sheep of " +
+        "Banū Saʿd; and what the word barakah means. They should be able to " +
+        "recite Sūrah al-Baqarah 2:216 in Arabic with correct pronunciation " +
+        "and give its meaning. They should also know the barakah duʿāʾ from " +
+        "Sunan Abī Dāwūd with its reference.",
+    },
+  ],
+
+  // ── Lesson Reliability Summary ────────────────────────────────────────────
+
+  lessonReliabilitySummary: {
+    overallGrade: "Widely Accepted",
+    summary:
+      "The core custom of sending Makkan children to Bedouin tribes is " +
+      "established historical practice confirmed across all Sīrah sources. " +
+      "The narrative of Ḥalīmah — her journey, her reluctant choice, and the " +
+      "blessings that followed — is transmitted through Sīrah literature " +
+      "(primarily Ibn Isḥāq via Ibn Hishām) with Ḥalīmah herself as the " +
+      "original narrator. This is Sīrah-level transmission, not ḥadīth with " +
+      "a formal isnād graded by ḥadīth science. The narrative is unanimous " +
+      "across all major classical Sīrah works and carries no credible dispute. " +
+      "The barakah duʿāʾ (Sunan Abī Dāwūd 3730) is independently authenticated. " +
+      "The Qurʾānic āyah (2:216) is established as divine revelation.",
+  },
+
+  // ── Authentication Notes ──────────────────────────────────────────────────
+
+  authenticationNotes: [
+    {
+      claim:
+        "The custom of sending Makkan children to Bedouin tribes for nursing " +
+        "and language acquisition",
+      grade: "Established",
+      sources: [
+        "Sīrat Ibn Hishām (from Ibn Isḥāq)",
+        "Al-Raḥīq al-Makhtūm — Ṣafī al-Raḥmān al-Mubārakfūrī",
+        "Al-Bidāyah wa al-Nihāyah — Ibn Kathīr",
+      ],
+      explanation:
+        "This is well-documented historical practice confirmed in all primary " +
+        "Sīrah sources and consistent with what is known of Arabian social " +
+        "customs of the period. There is no credible dispute about the custom itself.",
+    },
+    {
+      claim:
+        "Ḥalīmah's account of the blessings — the milk, the donkey, the " +
+        "she-camel, and the sheep of Banū Saʿd",
+      grade: "Widely Accepted",
+      sources: [
+        "Sīrat Ibn Hishām (from Ibn Isḥāq — narrated from Ḥalīmah)",
+        "Al-Raḥīq al-Makhtūm",
+        "Al-Bidāyah wa al-Nihāyah — Ibn Kathīr",
+      ],
+      explanation:
+        "IMPORTANT: This narrative is Sīrah transmission — not a ḥadīth in " +
+        "Ṣaḥīḥ al-Bukhārī or Ṣaḥīḥ Muslim. Many readers assume it is in the " +
+        "Ṣaḥīḥayn because it is so well known. It is not. The source is " +
+        "Ḥalīmah's own account as preserved by Ibn Isḥāq — transmitted through " +
+        "the Sīrah tradition, not through the isnād-based ḥadīth sciences. " +
+        "Sīrah transmission carries high scholarly regard and is the standard " +
+        "for historical events of this period, but it is distinct from a " +
+        "graded prophetic ḥadīth. The narrative is unanimous across all major " +
+        "classical sources with no contradicting account.",
+    },
+    {
+      claim: "Ḥalīmah accepted Islām and is counted among the Ṣaḥābiyyāt",
+      grade: "Widely Accepted",
+      sources: [
+        "Sīrat Ibn Hishām",
+        "Al-Iṣābah fī Tamyīz al-Ṣaḥābah — Ibn Ḥajar al-ʿAsqalānī",
+      ],
+      explanation:
+        "Recorded in Sīrah sources and in the classical works on the Companions. " +
+        "She is listed among the Ṣaḥābiyyāt (female Companions) who visited the " +
+        "Prophet ﷺ in Makkah after prophethood. Her status is widely accepted " +
+        "in Sīrah scholarship.",
+    },
+    {
+      claim:
+        "The duration of the nursing period — approximately four to five years",
+      grade: "Scholarly Discussion",
+      sources: [
+        "Al-Raḥīq al-Makhtūm",
+        "Sīrat Ibn Hishām",
+      ],
+      explanation:
+        "The standard nursing period in the custom was two years. Classical " +
+        "sources indicate Ḥalīmah kept the child longer at Āminah's permission. " +
+        "The exact total duration varies between sources — Al-Raḥīq al-Makhtūm " +
+        "cites four to five years as the commonly cited range. This does not " +
+        "affect the core narrative.",
+    },
+    {
+      claim:
+        "The duʿāʾ: 'O Allāh, bless for us what You have provided for us'",
+      grade: "Established",
+      sources: [
+        "Sunan Abī Dāwūd — Ḥadīth 3730",
+      ],
+      explanation:
+        "Authenticated in Sunan Abī Dāwūd. This is a prophetic ḥadīth with a " +
+        "formal isnād — distinct from the Sīrah narrative above. It is " +
+        "recommended for families to practise after this lesson as a direct " +
+        "Sunnah connection to the theme of barakah.",
+    },
+  ],
+
+  // ── Mini Timeline ─────────────────────────────────────────────────────────
+
+  lessonTimeline: [
+    {
+      year: "~570 CE",
+      label: "Muḥammad ﷺ born in Makkah — his father ʿAbdullāh had already died",
+    },
+    {
+      year: "~570 CE",
+      label:
+        "Women of Banū Saʿd arrive in Makkah for the annual nursing arrangement",
+    },
+    {
+      year: "~570 CE",
+      label:
+        "Every woman passes over the orphan — Ḥalīmah turns back and takes him",
+    },
+    {
+      year: "~570 CE",
+      label:
+        "First night: milk returns, she-camel gives milk, both children sleep satisfied",
+    },
+    {
+      year: "~570–575 CE",
+      label:
+        "Years of barakah in Banū Saʿd — animals, land, and crops all blessed",
+    },
+    {
+      year: "~574–575 CE",
+      label:
+        "Ḥalīmah returns the child to Āminah in Makkah after the nursing years",
+    },
+  ],
+
+  // ── Cross-Tab Connections ─────────────────────────────────────────────────
+
+  connections: {
+    timeline: ["~570 CE", "~570–575 CE"],
+    maps: ["makkah"],
+    characters: [
+      "Ḥalīmah al-Saʿdiyyah",
+      "Āminah bint Wahb",
+    ],
+    references: [
+      "Sīrat Ibn Hishām",
+      "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+      "Sunan Abī Dāwūd — Ḥadīth 3730",
+    ],
+  },
+};
+
+// ── Lesson 5 — The Opening of the Chest ───────────────────────────────────────
+
+const lesson5: LessonEnrichment = {
+  bookId: "sirah_journey",
+  partNumber: 5,
+  lessonTitle: "The Opening of the Chest",
+
+  // ── Meta ──────────────────────────────────────────────────────────────────
+
+  estimatedReadingTime: {
+    readingMinutes: 40,
+    studyMinutes: 25,
+  },
+
+  recommendedUse: ["individual", "family", "classroom", "madrasa"],
+
+  // ── Why This Matters Today ─────────────────────────────────────────────────
+
+  whyThisMattersToday:
+    "Most families have heard the words 'Shaqq al-Ṣadr' — the opening of the chest " +
+    "— but few can explain what actually happened, why it happened, or what its " +
+    "significance is for us today. Many people also confuse the Banū Saʿd incident " +
+    "with the opening of the chest reported before the Mi'rāj — a different event " +
+    "with a different chain. This lesson takes both events seriously and teaches " +
+    "them with the clarity they deserve. " +
+    "The deeper message is one every family needs: Allāh ﻻ prepares those He loves " +
+    "before the mission arrives — not after it is announced, not when the world is " +
+    "watching, but quietly, in an ordinary place, years in advance. Whatever " +
+    "difficulty a family is living through right now may not be a setback. " +
+    "It may be preparation.",
+
+  // ── Memory Gem ─────────────────────────────────────────────────────────────
+
+  memoryGem:
+    "\"Indeed, in the body there is a piece of flesh — if it is sound, the whole " +
+    "body is sound; and if it is corrupt, the whole body is corrupt. Indeed, it " +
+    "is the heart.\" — Ṣaḥīḥ al-Bukhārī 52; Ṣaḥīḥ Muslim 1599",
+
+  // ── One Minute Summary ─────────────────────────────────────────────────────
+
+  oneMinuteSummary:
+    "While Rasūlullāh ﷺ was living with Ḥalīmah in the land of Banū Saʿd, " +
+    "approximately four years old, he went out to play one afternoon with his " +
+    "foster-brother ʿAbdullāh ibn al-Ḥārith. Two men appeared dressed in white. " +
+    "They laid him on his back, opened his chest, removed his heart, washed it " +
+    "in a vessel of water until it was completely pure, and returned it. His " +
+    "foster-brother witnessed what happened and ran back to the camp in terror. " +
+    "Ḥalīmah and her husband al-Ḥārith found the child standing — calm, clear-eyed, " +
+    "and unharmed. He described exactly what had happened. Out of love, and out " +
+    "of honest acknowledgement that this was beyond them, Ḥalīmah and al-Ḥārith " +
+    "brought him back to his mother Āminah in Makkah. Āminah heard everything — " +
+    "and was not afraid. She said: 'Do not fear for him. He is protected.' She " +
+    "had been given, in her own way, prior knowledge. Allāh ﻻ was preparing His " +
+    "Prophet ﷺ — before the world could see it — for the greatest mission in history.",
+
+  // ── Key Facts (max 6) ──────────────────────────────────────────────────────
+
+  keyFacts: [
+    {
+      topic: "What is Shaqq al-Ṣadr?",
+      information:
+        "Literally: 'the opening of the chest.' An event in which Allāh ﷻ sent " +
+        "two angels who opened the chest of the Prophet ﷺ, removed his heart, " +
+        "washed it in a vessel of water until it was completely pure, and returned " +
+        "it. The Prophet ﷺ was found standing, calm, and physically unharmed. " +
+        "This is the event in Banū Saʿd — when he was approximately four years old.",
+    },
+    {
+      topic: "What was purified — and why?",
+      information:
+        "The scholars of Sīrah and tafsīr discussed at length the wisdom behind " +
+        "this purification. Various explanations are found in the books of Sīrah " +
+        "and commentary. What is consistently stated across all classical sources " +
+        "is that this was an act of divine preparation — not a correction of any " +
+        "sin or moral failing. The Prophet ﷺ was sinless (maʿṣūm). The " +
+        "purification was preparation: making the vessel fully ready before " +
+        "the greatest mission in history was placed upon it.",
+    },
+    {
+      topic: "The ḥadīth of the heart",
+      information:
+        "Rasūlullāh ﷺ himself later taught: 'In the body there is a piece of " +
+        "flesh — if it is sound, the whole body is sound; and if it is corrupt, " +
+        "the whole body is corrupt. Indeed, it is the heart.' (Ṣaḥīḥ al-Bukhārī " +
+        "52; Ṣaḥīḥ Muslim 1599, narrated by al-Nuʿmān ibn Bashīr). The Prophet " +
+        "ﷺ whose heart was divinely prepared before the greatest mission in " +
+        "history later taught all of humanity this same principle.",
+    },
+    {
+      topic: "Who was present?",
+      information:
+        "The foster-brother ʿAbdullāh ibn al-Ḥārith witnessed the event and " +
+        "ran back to the camp in terror. Ḥalīmah al-Saʿdiyyah and her husband " +
+        "al-Ḥārith ibn ʿAbd al-ʿUzzā found the child standing. The narrative " +
+        "comes directly from Ḥalīmah's own account, as preserved in the Sīrah " +
+        "literature of Ibn Isḥāq and Ibn Hishām.",
+    },
+    {
+      topic: "This was not the only occurrence",
+      information:
+        "Scholars note that the opening of the chest occurred on more than one " +
+        "occasion in the life of the Prophet ﷺ. A well-known account narrated " +
+        "by Anas ibn Mālik in Ṣaḥīḥ Muslim (no. 162) describes a separate " +
+        "opening before the Mi'rāj. These are distinct events — different " +
+        "circumstances, different chains, different narrators. This lesson " +
+        "covers the Banū Saʿd incident only.",
+    },
+    {
+      topic: "Āminah's response",
+      information:
+        "When Ḥalīmah brought the Prophet ﷺ back to Makkah and told Āminah " +
+        "everything, Āminah heard it without alarm. The books of Sīrah record " +
+        "that she said: 'Do not fear for him. He is protected.' She had " +
+        "received signs before and at the birth of her son that had prepared " +
+        "her, in her own way, for exactly this conversation.",
+    },
+  ],
+
+  // ── What We Learn ─────────────────────────────────────────────────────────
+
+  whatWeLearn: [
+    {
+      event: "The foster-brother ran in terror",
+      lesson:
+        "Fear is not a failure. Running to someone trustworthy when something " +
+        "is beyond you is wisdom, not weakness. The foster-brother did exactly " +
+        "what a frightened child should do: he went straight to the person " +
+        "responsible. That is a lesson in itself.",
+    },
+    {
+      event: "The Prophet ﷺ was found standing, calm and clear-eyed",
+      lesson:
+        "Allāh ﷻ protects those He has chosen. The Prophet ﷺ was not " +
+        "disturbed, not injured, not in shock — he was at peace. Peace in the " +
+        "heart after something extraordinary is possible when Allāh is the " +
+        "source of your protection.",
+    },
+    {
+      event: "Ḥalīmah and al-Ḥārith returned the Prophet ﷺ with complete honesty",
+      lesson:
+        "Amānah means holding a trust with care — and when you can no longer " +
+        "hold it, returning it honestly with nothing hidden. Ḥalīmah told " +
+        "Āminah everything. No omissions. No protection of herself. That is " +
+        "what a person of integrity does.",
+    },
+    {
+      event: "Āminah heard everything and was not afraid",
+      lesson:
+        "Yaqīn — certainty in Allāh's arrangement — is not the same as " +
+        "ignorance. Āminah had been given her own form of prior knowledge. Her " +
+        "calm came not from understanding everything, but from knowing who " +
+        "was ultimately in control.",
+    },
+    {
+      event: "The event happened in Banū Saʿd — quietly, years before the mission",
+      lesson:
+        "Allāh ﷻ prepares His servants in quiet places, far from the world's " +
+        "gaze, long before the mission is announced. What feels like an " +
+        "ordinary season in your life may already be a preparation you cannot " +
+        "yet see.",
+    },
+  ],
+
+  // ── Why Did Allāh Allow This? ──────────────────────────────────────────────
+
+  whyDidAllahAllowThis: {
+    question:
+      "Why did Allāh allow the foster-brother to be frightened, Ḥalīmah to be " +
+      "overwhelmed, and the Prophet ﷺ to be returned to Makkah — rather than " +
+      "allowing the whole event to pass quietly without disruption?",
+    reflection:
+      "Every element of this story — including the fear, the running, the " +
+      "decision to return him — was part of the arrangement. The foster-brother's " +
+      "terror brought Ḥalīmah running. Ḥalīmah's love and honesty brought the " +
+      "Prophet ﷺ back to Makkah at exactly the right time — to be with his mother " +
+      "before the next great loss would come. Āminah's prior preparation meant she " +
+      "could receive him without alarm. Allāh ﷻ used the natural responses of " +
+      "people who loved well to accomplish His plan precisely and on time. There " +
+      "is a lesson here for every family: the responses of those around us — " +
+      "even their fear, even their limitations — can be instruments in Allāh's " +
+      "hand when He has decided something is going to happen.",
+    quranicConnection: {
+      arabic:
+        "إِنَّ اللَّهَ بَالِغُ أَمْرِهِ قَدْ جَعَلَ اللَّهُ لِكُلِّ شَيْءٍ قَدْرًا",
+      translation:
+        "Indeed, Allāh accomplishes His purpose. He has already set for " +
+        "everything a decreed extent.",
+      reference: "Sūrah al-Ṭalāq — 65:3",
+    },
+  },
+
+  // ── Family Discussion ──────────────────────────────────────────────────────
+
+  familyDiscussion: [
+    {
+      question:
+        "The Prophet ﷺ described what happened to Ḥalīmah calmly and clearly — " +
+        "while everyone around him was frightened. What does it tell us about the " +
+        "heart that has been prepared by Allāh ﷻ? How would you explain to a " +
+        "young child that calmness in difficulty comes from inside, not outside?",
+      hint:
+        "The Prophet ﷺ was approximately four years old. Yet he was calm when " +
+        "those around him were afraid. This was not bravado — it was a peace that " +
+        "came from Allāh's protection. Ask your family: what is the difference " +
+        "between someone who is calm because they don't understand the danger, " +
+        "and someone who is calm because they trust who is in control?",
+    },
+    {
+      question:
+        "Ḥalīmah had experienced years of barakah because of this child. She " +
+        "knew, in her heart, that something was different about him. And yet when " +
+        "something happened that she could not explain, she brought him home. " +
+        "What does this tell us about the limits of our understanding — even of " +
+        "things we know are from Allāh?",
+      hint:
+        "Ḥalīmah is not presented here as someone who doubted. She acted out " +
+        "of love and amānah. Knowing something is from Allāh does not always " +
+        "mean we know how to respond to it. Sometimes the right response is: " +
+        "'This is beyond me — I need to return it to those who can carry it.'",
+    },
+    {
+      question:
+        "Āminah said: 'Do not fear for him. He is protected.' She hadn't seen " +
+        "what happened. She wasn't there. Her certainty came from something given " +
+        "to her before the birth of her son. Has there ever been a moment in your " +
+        "family where you had a form of certainty about something before it could " +
+        "be fully explained?",
+      hint:
+        "Āminah's response is one of the most powerful moments in the early " +
+        "Sīrah. A mother receives the most alarming news about her child and " +
+        "responds with peace. Scholars reflect that this certainty was itself " +
+        "a gift from Allāh ﷻ — preparation for the preparation. Is there a " +
+        "difficult situation in your family right now where you need that kind " +
+        "of certainty — and where could it come from?",
+    },
+    {
+      question:
+        "Allāh prepared the Prophet ﷺ in Banū Saʿd — far from Makkah, years " +
+        "before the revelation came. What preparation might Allāh already have " +
+        "begun in your own life — through a difficulty, a disruption, or a " +
+        "loss — that you did not recognise at the time as preparation?",
+      hint:
+        "This is a question worth sitting with. Many of the greatest servants " +
+        "of Allāh ﷻ passed through seasons that looked like setbacks but were " +
+        "in fact preparations: Ibrāhīm in the fire, Mūsā in Madyan, the Prophet " +
+        "ﷺ in Banū Saʿd. If Allāh's timeline is always right, and if He " +
+        "prepares before He assigns — what might He be preparing someone in " +
+        "your family for right now?",
+    },
+  ],
+
+  // ── Family Application ─────────────────────────────────────────────────────
+
+  familyApplication:
+    "Rasūlullāh ﷺ told us that the heart is the most important thing we carry — " +
+    "not for its biology, but for its spiritual condition. This week, each family " +
+    "member chooses one deliberate act for the health of the heart: ten minutes " +
+    "of Qurʾān, a sincere tawbah for something unresolved, removing one thing " +
+    "that hardens the heart, or reconciling with someone wronged. Write it down. " +
+    "Commit to it for seven days. At family taʿlīm tonight, let each person " +
+    "answer this question: what is Shaqq al-Ṣadr? Let the children explain it " +
+    "back in their own words, in their own way. Hearing it explained simply is " +
+    "sometimes the clearest sign of whether it was truly understood.",
+
+  // ── Quick Review ──────────────────────────────────────────────────────────
+
+  quickReview: [
+    {
+      question: "What is Shaqq al-Ṣadr, and when did it happen in Banū Saʿd?",
+      answer:
+        "Shaqq al-Ṣadr is the opening of the chest of the Prophet ﷺ. In Banū " +
+        "Saʿd, when the Prophet ﷺ was approximately four years old, two men in " +
+        "white appeared, opened his chest, washed his heart in a vessel of water " +
+        "until it was completely pure, and returned it. His chest bore no wound " +
+        "and he was found standing, calm, and unharmed.",
+    },
+    {
+      question: "Who witnessed the event and what did they do?",
+      answer:
+        "His foster-brother ʿAbdullāh ibn al-Ḥārith witnessed what happened and " +
+        "ran back to the camp in terror. Ḥalīmah and her husband al-Ḥārith ran " +
+        "to find the Prophet ﷺ standing calmly. He described everything to them.",
+    },
+    {
+      question: "Why did Ḥalīmah return the Prophet ﷺ to Āminah?",
+      answer:
+        "Out of love and out of amānah. She had been entrusted with a child she " +
+        "could no longer fully protect or explain. She returned him to his mother " +
+        "honestly, hiding nothing — telling Āminah everything that had happened.",
+    },
+    {
+      question: "How did Āminah respond when she heard what happened?",
+      answer:
+        "She was not afraid. She said: 'Do not fear for him. He is protected.' " +
+        "She had been given signs before the birth of her son that prepared her " +
+        "for exactly this conversation. Her certainty was yaqīn — trust in what " +
+        "Allāh had arranged.",
+    },
+    {
+      question:
+        "Is the Banū Saʿd event the same as the opening of the chest before " +
+        "the Mi'rāj?",
+      answer:
+        "No. These are two distinct events. The Banū Saʿd incident is narrated " +
+        "by Ḥalīmah herself through Sīrah literature. The opening before the " +
+        "Mi'rāj is narrated by Anas ibn Mālik in Ṣaḥīḥ Muslim (no. 162). " +
+        "Different circumstances, different chains, different narrators.",
+    },
+    {
+      question:
+        "What ḥadīth does this lesson connect to, and what does it teach?",
+      answer:
+        "'In the body there is a piece of flesh — if it is sound, the whole " +
+        "body is sound; and if it is corrupt, the whole body is corrupt. Indeed, " +
+        "it is the heart.' (Bukhārī 52, Muslim 1599). The Prophet ﷺ whose heart " +
+        "was divinely prepared later taught all of humanity to care for theirs.",
+    },
+  ],
+
+  // ── Explore Further ───────────────────────────────────────────────────────
+
+  exploreFurther: [
+    {
+      title: "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+      author: "Ṣafī al-Raḥmān al-Mubārakfūrī",
+      type: "book",
+      note:
+        "The most accessible modern Sīrah for families. The account of the " +
+        "Shaqq al-Ṣadr in Banū Saʿd is clearly covered with its sources noted. " +
+        "Winner of the First International Sīrah Conference award (1979).",
+    },
+    {
+      title: "Sūrah al-Sharḥ — Qurʾān 94",
+      type: "article",
+      note:
+        "Read all eight verses slowly, in Arabic and in your language. The " +
+        "opening verse — 'Have We not expanded your chest?' — is directly " +
+        "connected to the theme of this lesson. Memorise the sūrah together " +
+        "as a family. It is one of the shortest and most powerful in the Qurʾān.",
+    },
+    {
+      title: "Sīrat Ibn Hishām (from Ibn Isḥāq)",
+      author: "Ibn Hishām",
+      type: "book",
+      note:
+        "The foundational classical Sīrah. The Banū Saʿd account of the " +
+        "Shaqq al-Ṣadr is drawn from Ḥalīmah's own narration as transmitted " +
+        "by Ibn Isḥāq. Essential for understanding the primary source behind " +
+        "this lesson.",
+    },
+  ],
+
+  // ── For Teachers and Parents ──────────────────────────────────────────────
+
+  teacherNotes: [
+    {
+      audience: "all",
+      heading: "IMPORTANT — Two different events: do not conflate them",
+      body:
+        "The Shaqq al-Ṣadr occurred on more than one occasion in the life of " +
+        "the Prophet ﷺ. The account in Ṣaḥīḥ Muslim (no. 162, narrated by " +
+        "Anas ibn Mālik) describes the opening of the chest before the Mi'rāj " +
+        "— a separate event with its own chain of narration. The Banū Saʿd " +
+        "incident covered in this lesson is transmitted through Sīrah " +
+        "literature, narrated by Ḥalīmah herself via Ibn Isḥāq. Do not cite " +
+        "Muslim 162 as evidence for the Banū Saʿd event. They are distinct. " +
+        "Both are accepted in the tradition. Teach each with the clarity it deserves.",
+    },
+    {
+      audience: "family",
+      heading: "The emotional centre of this lesson",
+      body:
+        "The two most powerful moments for family taʿlīm are: the image of the " +
+        "Prophet ﷺ found standing, calm and unharmed — and Āminah's words: " +
+        "'Do not fear for him. He is protected.' Read both slowly. Pause after " +
+        "each. For young children, the standing image is the anchor — a child " +
+        "who was completely safe because Allāh was watching over him. For older " +
+        "family members, Āminah's certainty is the deeper lesson: what does it " +
+        "mean to be unafraid when you cannot explain everything?",
+    },
+    {
+      audience: "classroom",
+      heading: "Age differentiation",
+      body:
+        "Ages 7–10: focus on the story itself — the two men, the foster-brother " +
+        "running, the Prophet ﷺ standing calm. Ask them to describe what they " +
+        "imagine Ḥalīmah saw when she arrived. Ages 11+: introduce the " +
+        "distinction between the Banū Saʿd event and the Mi'rāj event. Ask " +
+        "students: if two events are both accepted in the tradition but come " +
+        "from different chains, how do we think about both? Secondary: explore " +
+        "what scholars said about divine preparation — why does Allāh prepare " +
+        "before He assigns?",
+    },
+    {
+      audience: "madrasa",
+      heading: "Core knowledge to assess",
+      body:
+        "Students should know: what Shaqq al-Ṣadr means; when the Banū Saʿd " +
+        "event occurred; who was present and what each person did; that this " +
+        "was divine preparation, not a removal of sin (the Prophet ﷺ was " +
+        "maʿṣūm); that the Banū Saʿd event and the Mi'rāj event are distinct " +
+        "incidents with different chains; the ḥadīth of the heart (Bukhārī 52, " +
+        "Muslim 1599) with its narrator; and the connection to Sūrah al-Sharḥ " +
+        "94:1. They should also explain Āminah's response and what yaqīn means.",
+    },
+  ],
+
+  // ── Lesson Reliability Summary ────────────────────────────────────────────
+
+  lessonReliabilitySummary: {
+    overallGrade: "Widely Accepted",
+    summary:
+      "The core event of Shaqq al-Ṣadr in Banū Saʿd is transmitted through " +
+      "Sīrah literature — narrated by Ḥalīmah herself and preserved by Ibn " +
+      "Isḥāq via Ibn Hishām. This is Sīrah-level transmission, not a formally " +
+      "graded ḥadīth chain, but it is unanimous across all major classical " +
+      "Sīrah works with no credible contradicting account. The ḥadīth of the " +
+      "heart (Bukhārī 52, Muslim 1599) is independently established ṣaḥīḥ " +
+      "ḥadīth. Sūrah al-Sharḥ (94:1) is established Qurʾān. Note: the Ṣaḥīḥ " +
+      "Muslim account of the opening of the chest (Muslim 162, narrated by " +
+      "Anas ibn Mālik) refers to the Mi'rāj incident, not the Banū Saʿd " +
+      "incident — these are distinct events and should not be conflated.",
+  },
+
+  // ── Authentication Notes ──────────────────────────────────────────────────
+
+  authenticationNotes: [
+    {
+      claim:
+        "Sūrah al-Sharḥ 94:1 — 'Have We not expanded your chest for you?'",
+      grade: "Established",
+      sources: ["Qurʾān — Sūrah al-Sharḥ, 94:1"],
+      explanation:
+        "Divine revelation. Established as Qurʾān by ijmāʿ (consensus). " +
+        "Scholars connect this āyah to the theme of the opening of the chest — " +
+        "including the Banū Saʿd incident and the broader spiritual preparation " +
+        "of the Prophet ﷺ for prophethood. No dispute.",
+    },
+    {
+      claim:
+        "The ḥadīth of the heart: 'In the body there is a piece of flesh...'",
+      grade: "Established",
+      sources: [
+        "Ṣaḥīḥ al-Bukhārī — Ḥadīth 52 (narrated by al-Nuʿmān ibn Bashīr)",
+        "Ṣaḥīḥ Muslim — Ḥadīth 1599 (narrated by al-Nuʿmān ibn Bashīr)",
+      ],
+      explanation:
+        "A firmly established ṣaḥīḥ ḥadīth with multiple chains in both of " +
+        "the Ṣaḥīḥayn. This ḥadīth stands independently of the Shaqq al-Ṣadr " +
+        "narrative — it is a prophetic teaching, not part of the Sīrah account. " +
+        "Suitable for memorisation and direct practice.",
+    },
+    {
+      claim:
+        "IMPORTANT — The Banū Saʿd opening and the opening before the Mi'rāj " +
+        "are two distinct events, not one",
+      grade: "Established",
+      sources: [
+        "Ṣaḥīḥ Muslim — Ḥadīth 162 (narrated by Anas ibn Mālik) — Mi'rāj account",
+        "Sīrat Ibn Hishām (from Ibn Isḥāq — narrated from Ḥalīmah) — Banū Saʿd account",
+      ],
+      explanation:
+        "IMPORTANT: The opening of the chest in Ṣaḥīḥ Muslim 162 (narrated " +
+        "by Anas ibn Mālik) describes the event before the Mi'rāj — not the " +
+        "incident in Banū Saʿd. These are two distinct events with different " +
+        "narrators, different circumstances, and different chains of transmission. " +
+        "Do not cite Muslim 162 as evidence for the Banū Saʿd event. Both " +
+        "events are accepted in the tradition. Both deserve to be taught " +
+        "accurately and separately.",
+    },
+    {
+      claim:
+        "The Banū Saʿd incident: two men in white, the opening of the chest, " +
+        "the washing of the heart, the foster-brother as witness",
+      grade: "Widely Accepted",
+      sources: [
+        "Sīrat Ibn Hishām (from Ibn Isḥāq — narrated from Ḥalīmah al-Saʿdiyyah)",
+        "Al-Raḥīq al-Makhtūm — Ṣafī al-Raḥmān al-Mubārakfūrī",
+        "Al-Bidāyah wa al-Nihāyah — Ibn Kathīr",
+      ],
+      explanation:
+        "This narrative is Sīrah transmission — not a ḥadīth in Ṣaḥīḥ " +
+        "al-Bukhārī or Ṣaḥīḥ Muslim. The source is Ḥalīmah's own account " +
+        "as preserved by Ibn Isḥāq, transmitted through the Sīrah tradition. " +
+        "It is unanimous across all major classical Sīrah works with no " +
+        "contradicting account. Widely accepted — but its classification as " +
+        "Sīrah narrative (not graded prophetic ḥadīth) should be clearly " +
+        "communicated to students and families.",
+    },
+    {
+      claim:
+        "Āminah's response — 'Do not fear for him. He is protected' — and her " +
+        "prior preparation through signs before the birth",
+      grade: "Widely Accepted",
+      sources: [
+        "Sīrat Ibn Hishām (from Ibn Isḥāq)",
+        "Al-Raḥīq al-Makhtūm",
+      ],
+      explanation:
+        "Āminah's words and the signs she received before the birth of the " +
+        "Prophet ﷺ are transmitted through Sīrah literature. These are " +
+        "widely accepted in the tradition but do not carry a formal ṣaḥīḥ " +
+        "isnād. They should be taught as received Sīrah narrative — not as " +
+        "a graded prophetic ḥadīth.",
+    },
+  ],
+
+  // ── Mini Timeline ─────────────────────────────────────────────────────────
+
+  lessonTimeline: [
+    {
+      year: "~570 CE",
+      label:
+        "Rasūlullāh ﷺ placed in the care of Ḥalīmah al-Saʿdiyyah in Banū Saʿd",
+    },
+    {
+      year: "~574 CE",
+      label:
+        "Two men in white open the chest of the Prophet ﷺ in Banū Saʿd — approximately age four",
+    },
+    {
+      year: "~574 CE",
+      label:
+        "Foster-brother ʿAbdullāh ibn al-Ḥārith witnesses the event and runs to Ḥalīmah",
+    },
+    {
+      year: "~574 CE",
+      label:
+        "Prophet ﷺ found standing, calm and unharmed — describes exactly what happened",
+    },
+    {
+      year: "~574 CE",
+      label:
+        "Ḥalīmah and al-Ḥārith decide to return the Prophet ﷺ to Āminah in Makkah",
+    },
+    {
+      year: "~574 CE",
+      label:
+        "Āminah hears everything and responds without fear: 'Do not fear for him. He is protected.'",
+    },
+  ],
+
+  // ── Cross-Tab Connections ─────────────────────────────────────────────────
+
+  connections: {
+    timeline: ["~574 CE"],
+    maps: ["makkah"],
+    characters: [
+      "Ḥalīmah al-Saʿdiyyah",
+      "Āminah bint Wahb",
+    ],
+    references: [
+      "Sīrat Ibn Hishām",
+      "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+      "Ṣaḥīḥ al-Bukhārī — Ḥadīth 52",
+      "Ṣaḥīḥ Muslim — Ḥadīth 1599",
+    ],
+  },
+};
+
+// ── Lesson 6 — The Death of Āminah ────────────────────────────────────────────
+
+const lesson6: LessonEnrichment = {
+  bookId: "sirah_journey",
+  partNumber: 6,
+  lessonTitle: "The Death of Āminah",
+
+  // ── Meta ──────────────────────────────────────────────────────────────────
+
+  estimatedReadingTime: {
+    readingMinutes: 50,
+    studyMinutes: 30,
+  },
+
+  recommendedUse: ["individual", "family", "classroom", "madrasa"],
+
+  // ── Why This Matters Today ─────────────────────────────────────────────────
+
+  whyThisMattersToday:
+    "Loss is part of every family's story — and the way we carry it shapes the next " +
+    "generation. The Prophet ﷺ lost both parents before the age of six, yet Allāh used " +
+    "that grief to form the most complete human being who ever lived. In an age where " +
+    "children are often shielded from grief rather than guided through it, this lesson " +
+    "teaches families how to hold sorrow with dignity, remember the departed with love, " +
+    "and trust Allāh's wisdom even when His decree is painful.",
+
+  // ── Memory Gem ─────────────────────────────────────────────────────────────
+
+  memoryGem:
+    "Allāh did not protect the Prophet ﷺ from loss — He responded to it. " +
+    "And He never abandons those He loves.",
+
+  // ── One Minute Summary ─────────────────────────────────────────────────────
+
+  oneMinuteSummary:
+    "According to the major Sīrah sources, Āminah bint Wahb raised her son Muḥammad ﷺ " +
+    "alone after the death of ʿAbdullāh. When the Prophet ﷺ was approximately six years " +
+    "old, she made the journey northward to Yathrib — reported across the primary Sīrah " +
+    "books as a visit to ʿAbdullāh's grave and to the family of his maternal relatives. " +
+    "On the return journey, she fell ill at a village called Al-Abwāʾ and passed away " +
+    "there. Umm Ayman (Barakah al-Ḥabashiyyah), the devoted servant of the household, " +
+    "brought the young orphan back to Makkah on foot. His grandfather ʿAbd al-Muṭṭalib " +
+    "took full guardianship. Years later, the Prophet ﷺ — leading the Muslim community " +
+    "on an expedition — passed through Al-Abwāʾ and stopped to visit his mother's grave. " +
+    "Those with him reported that he wept. The ḥadīth recording this visit is preserved " +
+    "in Ṣaḥīḥ Muslim (Ḥadīth 976) and is among the most firmly established events of " +
+    "the Prophet's ﷺ life.",
+
+  // ── Key Facts (max 6) ──────────────────────────────────────────────────────
+
+  keyFacts: [
+    {
+      topic: "Who was Āminah?",
+      information:
+        "Āminah bint Wahb, from the noble Banū Zuhra clan of Quraysh. She married " +
+        "ʿAbdullāh ibn ʿAbd al-Muṭṭalib and was widowed before — or shortly after — " +
+        "the birth of her son. She is remembered with honour in every major Sīrah account.",
+    },
+    {
+      topic: "Why did she travel to Yathrib?",
+      information:
+        "The Sīrah sources report she made the 500km journey north to Yathrib to visit " +
+        "ʿAbdullāh's grave and to connect the young Muḥammad ﷺ with his father's family " +
+        "and maternal relatives in the Banū ʿAdī ibn al-Najjār.",
+    },
+    {
+      topic: "Where and when did she die?",
+      information:
+        "She died at Al-Abwāʾ — a village on the ancient Ḥijāz road between Makkah and " +
+        "Madinah — on the return journey home. The Prophet ﷺ was approximately six years " +
+        "old at the time (~576 CE).",
+    },
+    {
+      topic: "Who brought him home?",
+      information:
+        "Umm Ayman (Barakah al-Ḥabashiyyah), the Ethiopian servant of the household, " +
+        "walked the orphan back to Makkah on foot. The Prophet ﷺ later said of her: " +
+        "'She is my mother after my mother.'",  // single quotes preserve the quotation
+    },
+    {
+      topic: "Who became his guardian?",
+      information:
+        "His grandfather ʿAbd al-Muṭṭalib ibn Hāshim — the great chieftain of Quraysh " +
+        "— took full guardianship and is reported to have received the child with deep " +
+        "sorrow and exceptional care.",
+    },
+    {
+      topic: "The grave visit",
+      information:
+        "The Prophet ﷺ visited Āminah's grave during an expedition and wept openly. " +
+        "This is recorded in Ṣaḥīḥ Muslim (Ḥadīth 976) — the highest level of ḥadīth " +
+        "reliability. He was granted permission to visit the grave, and from this he " +
+        "taught the Ummah that visiting graves is permitted and recommended.",
+    },
+  ],
+
+  // ── What We Learn ─────────────────────────────────────────────────────────
+
+  whatWeLearn: [
+    {
+      event: "Āminah raised him alone",
+      lesson:
+        "A parent who loves with dignity, even in grief, plants something that grows " +
+        "for generations. Her ṣabr was not passive — it was active, purposeful love.",
+    },
+    {
+      event: "The 500km journey to Yathrib",
+      lesson:
+        "Knowing where we come from — our roots, our fathers, our family story — is " +
+        "worth sacrifice. Āminah understood that a child without roots is a child without " +
+        "an anchor.",
+    },
+    {
+      event: "Āminah died far from home",
+      lesson:
+        "Allāh uses loss to build. What He removes is not wasted. The Prophet's ﷺ " +
+        "early grief was not an accident — it was part of his formation as the most " +
+        "compassionate human being who ever lived.",
+    },
+    {
+      event: "Umm Ayman walked him home",
+      lesson:
+        "Allāh places the right people in our lives at exactly the right moment — " +
+        "sometimes people with no formal obligation except love. This is how He answers " +
+        "the prayers of orphans.",
+    },
+    {
+      event: "The Prophet ﷺ wept openly at the grave",
+      lesson:
+        "Grief is not a sign of weak faith. The greatest man who ever lived wept in " +
+        "front of his Companions and was not rebuked. Raḥmah — tender mercy — makes " +
+        "us more fully human, not less.",
+    },
+    {
+      event: "Permission to pray for her was not granted",
+      lesson:
+        "We accept Allāh's decree even when we do not understand it — even when it " +
+        "involves those we love most. The Prophet ﷺ accepted, and turned that acceptance " +
+        "into a lasting gift for the Ummah.",
+    },
+    {
+      event: "The Ummah taught to visit graves",
+      lesson:
+        "From the deepest personal grief, the Prophet ﷺ derived a universal teaching. " +
+        "Visit graves — they remind you of death, and death reminds you to live " +
+        "purposefully.",
+    },
+  ],
+
+  // ── Why Did Allāh Allow This? ──────────────────────────────────────────────
+
+  whyDidAllahAllowThis: {
+    question: "Why did Allāh allow the Prophet ﷺ to lose his mother at six years old?",
+    reflection:
+      "This is a question the human heart asks naturally. Scholars have offered " +
+      "several reflections: Allāh stripped away every worldly attachment that might " +
+      "compete with the Prophet's ﷺ complete reliance on Him alone. An orphan with " +
+      "no parents, no inherited wealth, no powerful protector — only Allāh. Every " +
+      "companion placed in his life (Āminah, Umm Ayman, ʿAbd al-Muṭṭalib, Abū Ṭālib) " +
+      "was a reminder that Allāh provides without requiring the usual human channels. " +
+      "And from this lived experience of loss, the Prophet ﷺ became the most " +
+      "compassionate man alive toward orphans, the poor, and the lonely — not from " +
+      "theory, but from memory. Allāh did not prevent the loss. He responded to it. " +
+      "He gave shelter. He placed the right people. He honoured the name of Āminah " +
+      "for all time. And He revealed a āyah that looks back on those early years " +
+      "and names what He did — so that every believer who has ever known loss might " +
+      "recognise that Allāh's plan was present even when it was invisible.",
+    quranicConnection: {
+      arabic: "أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ",
+      translation:
+        "Did He not find you an orphan and give you shelter?",
+      reference: "Sūrah al-Ḍuḥā — 93:6",
+    },
+  },
+
+  // ── Family Discussion ──────────────────────────────────────────────────────
+
+  familyDiscussion: [
+    {
+      question:
+        "Āminah raised the Prophet ﷺ alone for approximately six years — widowed, " +
+        "grieving, without the husband she had loved. What made her a great mother " +
+        "despite her circumstances?",
+      hint:
+        "Think about what she actually did: she kept her dignity, she loved her son, " +
+        "she spoke well of his father, and she made the 500km journey to Yathrib. " +
+        "What does each of those choices tell us about her character?",
+    },
+    {
+      question:
+        "She made a 500km desert journey so her son could stand at his father's grave. " +
+        "Why was that worth such a difficult journey? What did she understand about " +
+        "children and identity?",
+      hint:
+        "Children need to know where they come from. They need roots. Is there a " +
+        "connection — a relative, a place, a story — that someone in your family " +
+        "does not yet know but should?",
+    },
+    {
+      question:
+        "Umm Ayman had no formal obligation to bring the young Muḥammad ﷺ home from " +
+        "Al-Abwāʾ. She was a servant. She chose to give everything. Who in your life " +
+        "has been an 'Umm Ayman' — someone who showed up when they had no obligation to?",
+      hint:
+        "The Prophet ﷺ spent his entire life honouring Umm Ayman for what she did — " +
+        "he called her 'my mother after my mother.' Have you named and thanked the " +
+        "'Umm Aymans' in your own life?",
+    },
+    {
+      question:
+        "The Prophet ﷺ wept at his mother's grave — openly, in front of his " +
+        "Companions. He did not hide his grief. What does this teach us about how " +
+        "Islām views emotion, especially in men and fathers?",
+      hint:
+        "Many cultures teach men not to cry. Yet the greatest man who ever lived wept " +
+        "openly and no one questioned him. What does this permission mean for fathers " +
+        "and sons in our family?",
+    },
+    {
+      question:
+        "In our family, how do we remember those who have passed? Is there something " +
+        "we could do differently — a grave to visit, a name to mention in duʿāʾ, a " +
+        "story to pass on?",
+      hint:
+        "The Prophet ﷺ visited his mother's grave decades after her death. He did not " +
+        "let time erase her. What would it look like in your family to hold the memory " +
+        "of the departed in an active, living way?",
+    },
+  ],
+
+  // ── Family Application ─────────────────────────────────────────────────────
+
+  familyApplication:
+    "Before the next taʿlīm session: ask each member of the family to name one " +
+    "person — living or departed — who showed them love like Umm Ayman showed the " +
+    "Prophet ﷺ: without formal obligation, simply out of care and loyalty. Make " +
+    "duʿāʾ for that person by name before Allāh — not a general prayer, but naming " +
+    "them specifically. If your parents are living, call them or sit with them today. " +
+    "If they have passed, recite Sūrah al-Fātiḥah for their souls and mention their " +
+    "names in your duʿāʾ after ṣalāh. The Prophet ﷺ never forgot his mother. " +
+    "Neither should we forget ours.",
+
+  // ── Quick Review ──────────────────────────────────────────────────────────
+
+  quickReview: [
+    {
+      question: "At what age did the Prophet ﷺ lose his mother Āminah?",
+      answer: "Approximately six years old (~576 CE).",
+    },
+    {
+      question: "Where did Āminah pass away, and why was she travelling?",
+      answer:
+        "At Al-Abwāʾ, on the return journey from Yathrib, where she had taken the " +
+        "young Prophet ﷺ to visit his father's grave and their maternal relatives.",
+    },
+    {
+      question: "Why did Āminah make the journey to Yathrib?",
+      answer:
+        "According to the Sīrah sources, to visit the grave of ʿAbdullāh and to connect " +
+        "the young Muḥammad ﷺ with his father's family and maternal relatives.",
+    },
+    {
+      question: "Who brought the Prophet ﷺ back to Makkah after Āminah's death?",
+      answer:
+        "Umm Ayman — also known as Barakah al-Ḥabashiyyah — the devoted Ethiopian " +
+        "servant. The Prophet ﷺ later called her 'my mother after my mother.'",
+    },
+    {
+      question: "Who became the Prophet's ﷺ guardian after Āminah?",
+      answer:
+        "His grandfather, ʿAbd al-Muṭṭalib ibn Hāshim — the great chieftain of " +
+        "Quraysh.",
+    },
+    {
+      question:
+        "What did the Prophet ﷺ do when he passed Al-Abwāʾ during an expedition?",
+      answer:
+        "He stopped, visited his mother's grave, and wept. He then instructed his " +
+        "Companions to visit graves, for they remind us of death. This is recorded " +
+        "in Ṣaḥīḥ Muslim (Ḥadīth 976).",
+    },
+  ],
+
+  // ── Explore Further ───────────────────────────────────────────────────────
+
+  exploreFurther: [
+    {
+      title: "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+      author: "Ṣafī al-Raḥmān al-Mubārakfūrī",
+      type: "book",
+      note:
+        "The most accessible modern Sīrah for families and students. Read the early " +
+        "life chapter for a clear, well-sourced account of Āminah, Al-Abwāʾ, and the " +
+        "orphan years. Winner of the First International Sīrah Conference award (1979).",
+    },
+    {
+      title: "Sīrat Ibn Hishām",
+      author: "Ibn Hishām (from Ibn Isḥāq)",
+      type: "book",
+      note:
+        "The foundational classical Sīrah — the earliest surviving account of the " +
+        "Prophet's ﷺ life. Read the section on the death of Āminah for the primary " +
+        "source text. Best approached alongside a commentary or translation.",
+    },
+    {
+      title: "Atlas of the Prophet's Biography",
+      author: "Shawqi Abū Khalīl",
+      type: "book",
+      note:
+        "Includes detailed maps of Al-Abwāʾ and the ancient Ḥijāz road. Invaluable " +
+        "for understanding the physical geography of Āminah's journey.",
+    },
+    {
+      title: "Sūrah al-Ḍuḥā — Quran 93",
+      type: "article",
+      note:
+        "Read this sūrah slowly after this lesson. Every verse speaks directly to the " +
+        "Prophet's ﷺ early life — the orphan sheltered, the one who was lost and then " +
+        "guided, the one found in need and then enriched. Reflect on verse 6 especially.",
+    },
+  ],
+
+  // ── Teacher Notes ─────────────────────────────────────────────────────────
+
+  teacherNotes: [
+    {
+      audience: "all",
+      heading: "Sensitive Topic: Grief and Bereavement",
+      body:
+        "This lesson deals with the death of a parent in front of a young child. Some " +
+        "students or family members may have experienced the loss of a parent or sibling. " +
+        "Before beginning, note whether any student is from a single-parent home or has " +
+        "recently experienced bereavement. Adjust discussion prompts accordingly — e.g., " +
+        "replace 'call a parent' with 'call someone who loves you.' The lesson models " +
+        "grief with dignity — use that framing rather than avoiding the topic.",
+    },
+    {
+      audience: "family",
+      heading: "Pacing Across Two Sessions",
+      body:
+        "This lesson has four segments (~10 minutes each) plus reflection and closing. " +
+        "For a 30–40 minute family taʿlīm session, consider covering segments 3 and 4 " +
+        "only — 'Al-Abwāʾ' and 'He Wept at Her Grave' — which are the emotional heart " +
+        "of the lesson. Return to segments 1 and 2 the following week. Do not rush " +
+        "segment 4. The ḥadīth (Ṣaḥīḥ Muslim 976) deserves to be read slowly, in full, " +
+        "with the Arabic, and then sat with in silence before discussion begins.",
+    },
+    {
+      audience: "classroom",
+      heading: "Age Differentiation",
+      body:
+        "Ages 7–10: focus on Umm Ayman's loyalty and Allāh's care. Ask: 'Who looked " +
+        "after the Prophet ﷺ when his mother died?' The answer — Allāh, through the " +
+        "people He placed around him — is the core lesson for this age. Ages 11+: " +
+        "introduce the theological dimension. Why did Allāh not grant permission to " +
+        "seek forgiveness for Āminah? This opens discussion of divine justice, " +
+        "intercession, and accepting painful decrees. Secondary level: discuss the " +
+        "ḥadīth methodology behind Ṣaḥīḥ Muslim 976 — what makes it authenticated, " +
+        "and why we teach from verified narrations.",
+    },
+    {
+      audience: "madrasa",
+      heading: "Core Text to Memorise",
+      body:
+        "Key ḥadīth: Ṣaḥīḥ Muslim, Kitāb al-Janāʾiz, Ḥadīth 976 — " +
+        "'Istaʾdhanta Rabbī an astaghfira lahā fa-lam yuʾdhan lī, wa-staʾdhanta " +
+        "an azūra qabraha fa-udhina lī — fa-zūrū al-qubūr fa-innahā tudhakkiru-kumu " +
+        "al-mawt.' Students should recite the Arabic, translate it accurately, and " +
+        "name the source by end of session. Reinforce Sūrah al-Ḍuḥā 93:6 " +
+        "('Alam yajidka yatīman fa-āwā') as the Qurʾānic anchor for this lesson.",
+    },
+  ],
+
+  // ── Lesson Reliability Summary ────────────────────────────────────────────
+
+  lessonReliabilitySummary: {
+    overallGrade: "Established",
+    summary:
+      "The core events of this lesson — Āminah's death at Al-Abwāʾ, the purpose of " +
+      "the journey to Yathrib, Umm Ayman's care, and the Prophet's ﷺ grave visit — " +
+      "are well-attested across the primary Sīrah sources with no significant scholarly " +
+      "dispute. The grave visit specifically is recorded in Ṣaḥīḥ Muslim (Ḥadīth 976), " +
+      "the highest standard of ḥadīth authentication. Minor details — precise ages, " +
+      "specific conversations attributed to Āminah — carry varying grades but do not " +
+      "affect the lesson's central narrative. This is one of the most reliably " +
+      "documented portions of the Prophet's ﷺ early life.",
+  },
+
+  // ── Authentication Notes (collapsed by default in UI) ─────────────────────
+
+  authenticationNotes: [
+    {
+      claim: "Death of Āminah at Al-Abwāʾ on the return journey from Yathrib",
+      grade: "Established",
+      sources: [
+        "Sīrat Ibn Isḥāq (via Ibn Hishām)",
+        "Sīrat Ibn Hishām",
+        "Al-Bidāyah wa al-Nihāyah — Ibn Kathīr",
+        "Al-Raḥīq al-Makhtūm",
+      ],
+      explanation:
+        "Recorded consistently across all major primary Sīrah sources with no " +
+        "scholarly dispute. Among the most firmly established facts of the Prophet's " +
+        "ﷺ early life. No credible alternative account exists.",
+    },
+    {
+      claim:
+        "Purpose of the journey: visiting ʿAbdullāh's grave and maternal relatives in Yathrib",
+      grade: "Widely Accepted",
+      sources: [
+        "Sīrat Ibn Hishām",
+        "Al-Raḥīq al-Makhtūm",
+        "Al-Wafāʾ bi-Aḥwāl al-Muṣṭafā — Ibn al-Jawzī",
+      ],
+      explanation:
+        "This dual purpose is preserved across the major Sīrah books and accepted " +
+        "by the majority of scholars. It is not independently supported by a hadith " +
+        "chain with formal isnād, but is the mainstream and unchallenged narration " +
+        "in classical Sīrah scholarship.",
+    },
+    {
+      claim:
+        "The Prophet ﷺ visiting Āminah's grave after prophethood, weeping, and " +
+        "teaching about visiting graves",
+      grade: "Established",
+      sources: [
+        "Ṣaḥīḥ Muslim — Ḥadīth 976 (Kitāb al-Janāʾiz)",
+      ],
+      explanation:
+        "Recorded in Ṣaḥīḥ Muslim — the highest standard of ḥadīth reliability, " +
+        "accepted universally by Sunni scholarship. The ḥadīth also records that " +
+        "permission to pray for her forgiveness was not granted; scholars use this " +
+        "as a basis for rulings on praying for non-Muslim deceased. Not disputed.",
+    },
+    {
+      claim: "Age of the Prophet ﷺ at the time of Āminah's death: approximately six years",
+      grade: "Widely Accepted",
+      sources: [
+        "Sīrat Ibn Hishām",
+        "Al-Bidāyah wa al-Nihāyah — Ibn Kathīr",
+      ],
+      explanation:
+        "Based on the accepted birth date of ~570 CE and the estimated death of " +
+        "Āminah at ~576 CE. Some sources record five or seven years, reflecting " +
+        "minor differences in exact birth year calculations. 'Approximately six' " +
+        "is the scholarly consensus and is used in lesson content.",
+    },
+    {
+      claim: "Specific conversations or statements attributed to Āminah during the journey",
+      grade: "Weak Reports",
+      sources: [],
+      explanation:
+        "Some later narrations include statements attributed to Āminah on her " +
+        "deathbed. These do not have independent chain verification and are noted " +
+        "as unconfirmed in Ibn Kathīr's commentary. They have not been included " +
+        "in lesson content as established fact.",
+    },
+  ],
+
+  // ── Mini Timeline ─────────────────────────────────────────────────────────
+
+  lessonTimeline: [
+    { year: "~570 CE", label: "Birth of Muḥammad ﷺ in Makkah" },
+    { year: "~570 CE", label: "Death of his father ʿAbdullāh" },
+    { year: "~576 CE", label: "Āminah travels with him to Yathrib" },
+    { year: "~576 CE", label: "Āminah passes away at Al-Abwāʾ" },
+    { year: "~576 CE", label: "Umm Ayman returns him to Makkah" },
+    { year: "~630 CE", label: "Prophet ﷺ visits Āminah's grave and weeps" },
+  ],
+
+  // ── Cross-Tab Connections ─────────────────────────────────────────────────
+
+  connections: {
+    timeline: ["~576 CE"],
+    maps: ["abwaa"],
+    characters: [
+      "Āminah bint Wahb",
+      "ʿAbdullāh ibn ʿAbd al-Muṭṭalib",
+      "ʿAbd al-Muṭṭalib ibn Hāshim",
+      "Umm Ayman (Barakah al-Ḥabashiyyah)",
+    ],
+    references: [
+      "Sūrah al-Ḍuḥā — 93:6",
+      "Sūrah al-Baqarah — 2:156",
+      "Ṣaḥīḥ Muslim — Ḥadīth 976",
+      "Ṣaḥīḥ al-Bukhārī — Ḥadīth 5985",
+      "Sīrat Ibn Hishām",
+      "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+    ],
+  },
+};
+
+// ── Lesson 7 — The Death of ʿAbd al-Muṭṭalib ──────────────────────────────────
+
+const lesson7: LessonEnrichment = {
+  bookId: "sirah_journey",
+  partNumber: 7,
+  lessonTitle: "The Death of ʿAbd al-Muṭṭalib",
+
+  // ── Meta ──────────────────────────────────────────────────────────────────
+
+  estimatedReadingTime: {
+    readingMinutes: 50,
+    studyMinutes: 30,
+  },
+
+  recommendedUse: ["individual", "family", "classroom", "madrasa"],
+
+  // ── Why This Matters Today ─────────────────────────────────────────────────
+
+  whyThisMattersToday:
+    "The Prophet ﷺ lost his grandfather at eight years old — his third loss before " +
+    "childhood was finished. Yet Allāh arranged a new guardian every time. In an age " +
+    "when many children grow up in incomplete families, this lesson speaks directly to " +
+    "every parent, grandparent, uncle, and aunt: the way an elder shows up for a child " +
+    "in their care — with honour, loyalty, and sustained presence — is not just good " +
+    "character. It is the shape of divine mercy wearing a human face.",
+
+  // ── Memory Gem ─────────────────────────────────────────────────────────────
+
+  memoryGem:
+    "Allāh does not abandon those He loves — He transfers them. " +
+    "Every guardian is a mercy wearing a different name.",
+
+  // ── One Minute Summary ─────────────────────────────────────────────────────
+
+  oneMinuteSummary:
+    "After the death of Āminah at Al-Abwāʾ, the six-year-old Prophet ﷺ was received " +
+    "into the home of his grandfather ʿAbd al-Muṭṭalib — the chieftain of Quraysh. " +
+    "The Sīrah sources (Ibn Isḥāq via Ibn Hishām, Ibn Kathīr) record that ʿAbd " +
+    "al-Muṭṭalib showed the child extraordinary and public affection: he seated him " +
+    "beside himself on a mat at the Kaʿbah that no one else was permitted to share, " +
+    "and said of him: 'This child will be of great importance.' For approximately two " +
+    "years, the young Prophet ﷺ was under his direct care. When ʿAbd al-Muṭṭalib's " +
+    "health declined — he is estimated to have died at approximately eighty years of " +
+    "age, when the Prophet ﷺ was eight — he gathered his sons and entrusted the child " +
+    "specifically to Abū Ṭālib: the full brother of ʿAbdullāh, and therefore the uncle " +
+    "who shared the closest lineage with the Prophet ﷺ. Abū Ṭālib took his nephew " +
+    "into his home and remained his guardian and protector for the next forty years — " +
+    "until his own death in 619 CE.",
+
+  // ── Key Facts ─────────────────────────────────────────────────────────────
+
+  keyFacts: [
+    {
+      topic: "Age at grandfather's death",
+      information:
+        "The Prophet ﷺ was approximately eight years old when ʿAbd al-Muṭṭalib died. " +
+        "This is the broadly accepted figure based on Sīrah chronology, though some " +
+        "sources give seven or nine.",
+    },
+    {
+      topic: "ʿAbd al-Muṭṭalib's age at death",
+      information:
+        "Sīrah sources estimate he died at approximately seventy to eighty years old. " +
+        "The exact figure is discussed among scholars; eighty is the most commonly cited.",
+    },
+    {
+      topic: "The seat at the Kaʿbah",
+      information:
+        "Ibn Isḥāq records that ʿAbd al-Muṭṭalib had a mat in the shade of the Kaʿbah " +
+        "that no one — not even his sons — would sit on. He allowed the young Prophet ﷺ " +
+        "to sit beside him and said: 'Leave my son alone. This child will be of great " +
+        "importance.'",
+    },
+    {
+      topic: "Why Abū Ṭālib was chosen",
+      information:
+        "Abū Ṭālib was the full brother of ʿAbdullāh — the Prophet's ﷺ father. This " +
+        "made him the uncle who shared the Prophet's ﷺ paternal lineage most closely, " +
+        "and the natural choice for guardianship.",
+    },
+    {
+      topic: "Abū Ṭālib's faith",
+      information:
+        "Abū Ṭālib never accepted Islām — established in the Qurʾān and ḥadīth. Yet " +
+        "his protection of the Prophet ﷺ lasted forty years. The Prophet ﷺ said his " +
+        "intercession may place Abū Ṭālib in the shallowest position of the Fire " +
+        "(Ṣaḥīḥ Muslim — Ḥadīth 209).",
+    },
+    {
+      topic: "The guardian-of-orphan ḥadīth",
+      information:
+        "The Prophet ﷺ said: 'I and the guardian of an orphan will be together in " +
+        "Paradise like this' — gesturing with his index and middle fingers side by side. " +
+        "(Ṣaḥīḥ al-Bukhārī — Ḥadīth 5304 · Ṣaḥīḥ Muslim — Ḥadīth 2983)",
+    },
+  ],
+
+  // ── What We Learn ─────────────────────────────────────────────────────────
+
+  whatWeLearn: [
+    {
+      event: "ʿAbd al-Muṭṭalib seats the Prophet ﷺ beside him at the Kaʿbah",
+      lesson:
+        "Mercy toward the vulnerable is not just private care — it is a public act of " +
+        "restoring dignity. Giving a child who has been diminished by loss a visible seat " +
+        "of honour beside you says: this person belongs here.",
+    },
+    {
+      event: "Allāh places a new guardian after every loss",
+      lesson:
+        "Allāh does not remove difficulty by preventing loss. He responds to loss with " +
+        "provision. The pattern of the Prophet's ﷺ childhood teaches us to look for " +
+        "Allāh's response rather than to be overwhelmed by the loss.",
+    },
+    {
+      event: "ʿAbd al-Muṭṭalib entrusts his grandson to Abū Ṭālib on his deathbed",
+      lesson:
+        "The responsibility for an orphan is a trust (amānah) that must be deliberately " +
+        "passed on — not abandoned. Care for the vulnerable is handed over explicitly, " +
+        "with intention, to someone who will honour it.",
+    },
+    {
+      event: "Abū Ṭālib protects the Prophet ﷺ for forty years without accepting Islām",
+      lesson:
+        "Allāh uses every type of person in His plan. Loyalty and protection can come " +
+        "from unexpected places. We acknowledge the good done by non-Muslims who acted " +
+        "justly without confusing their actions with their eternal standing.",
+    },
+    {
+      event: "The Prophet ﷺ promises Paradise alongside himself for guardians of orphans",
+      lesson:
+        "The Prophet ﷺ elevated the status of caring for orphans to the highest personal " +
+        "promise he ever made. He made it because he understood, from his own childhood, " +
+        "precisely what a guardian means to a child who has lost everything.",
+    },
+  ],
+
+  // ── Why Did Allāh Allow This? ──────────────────────────────────────────────
+
+  whyDidAllahAllowThis: {
+    question:
+      "Why did Allāh allow the Prophet ﷺ to lose a third family member before he was even nine years old?",
+    reflection:
+      "Every scholar who has reflected on the Prophet's ﷺ early life arrives at the same " +
+      "observation: the cumulative losses of his childhood were not punishments — they were " +
+      "preparation. Each loss deepened his reliance on Allāh alone, removed any suggestion " +
+      "that his mission was a family dynasty, and gave him a personal knowledge of grief " +
+      "that would make him the most compassionate comforter of those who suffered. The " +
+      "Prophet ﷺ who would later sit with the grieving, weep openly at death, and declare " +
+      "the guardian of orphans his companion in Paradise — was the same person who had " +
+      "stood at three graves before he was nine years old. His compassion was not " +
+      "theoretical. It was earned, lived, and carried.",
+    quranicConnection: {
+      arabic: "أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ",
+      translation: "Did He not find you an orphan and give you refuge?",
+      reference: "Sūrah al-Ḍuḥā — 93:6",
+    },
+  },
+
+  // ── Family Discussion ──────────────────────────────────────────────────────
+
+  familyDiscussion: [
+    {
+      question:
+        "ʿAbd al-Muṭṭalib gave his orphaned grandson a seat of honour that no one else " +
+        "received — not even his own sons. Why do you think public honour matters so much " +
+        "to a child who has experienced loss? Can you think of someone in your community who " +
+        "might need to be 'seated beside' someone in that kind of visible, dignified way?",
+      hint:
+        "Help the family move beyond 'private care' to think about public dignity: being " +
+        "named, included, placed visibly in the community alongside someone respected.",
+    },
+    {
+      question:
+        "Every time the Prophet ﷺ lost a caregiver, Allāh placed another one. Has there " +
+        "been a loss in your family's story that was answered — eventually — with a " +
+        "provision you did not expect? What does that pattern look like in your own life?",
+      hint:
+        "This works well when family members share a personal story. Create space for " +
+        "quiet reflection — it may take time.",
+    },
+    {
+      question:
+        "The Prophet ﷺ promised Paradise beside himself to the guardian of an orphan. " +
+        "Why do you think Allāh gives such a specific and elevated reward for this act? " +
+        "What does it tell us about how Allāh views the situation of orphans?",
+      hint:
+        "Lead toward the idea that Allāh notices vulnerability with special care — and " +
+        "rewards those who respond to it with special proximity.",
+    },
+    {
+      question:
+        "Abū Ṭālib never became a Muslim. Yet he protected the Prophet ﷺ for forty years. " +
+        "How do we speak about him — with honesty and with respect — without either making " +
+        "him a hero of Islām or dismissing what he did?",
+      hint:
+        "For older children and adults: introduce the concept of holding two realities at " +
+        "once — acknowledging good actions without making claims about eternal status.",
+    },
+  ],
+
+  // ── Family Application ─────────────────────────────────────────────────────
+
+  familyApplication:
+    "Before this week ends: identify one orphan, one child growing up without a parent, " +
+    "or one family that has recently lost their father or mother. Do one thing for them. " +
+    "It does not need to be large — a meal, a gift, a visit, a phone call, a duʿāʾ made " +
+    "by name at Fajr. Then come back next week and share what you did at your family " +
+    "taʿlīm session. The Prophet ﷺ promised his own companionship in Paradise for this. " +
+    "Start small. Start now.",
+
+  // ── Quick Review ───────────────────────────────────────────────────────────
+
+  quickReview: [
+    {
+      question: "How old was the Prophet ﷺ when ʿAbd al-Muṭṭalib died?",
+      answer: "Approximately eight years old.",
+    },
+    {
+      question: "What was special about the seat ʿAbd al-Muṭṭalib kept at the Kaʿbah?",
+      answer:
+        "It was a mat that no one — not even his sons — was permitted to sit on. He allowed " +
+        "the young Prophet ﷺ to sit beside him on it, and called him 'my son.'",
+    },
+    {
+      question: "Why did ʿAbd al-Muṭṭalib choose Abū Ṭālib as the Prophet's ﷺ next guardian?",
+      answer:
+        "Because Abū Ṭālib was the full brother of ʿAbdullāh — the Prophet's ﷺ father — " +
+        "making him the closest relative in lineage to the child.",
+    },
+    {
+      question: "What did the Prophet ﷺ promise to the guardian of an orphan?",
+      answer:
+        "That he and the guardian of an orphan would be together in Paradise — and he " +
+        "gestured with his index and middle fingers held side by side. (Bukhārī 5304)",
+    },
+    {
+      question: "Did Abū Ṭālib accept Islām?",
+      answer:
+        "No. Abū Ṭālib died without accepting Islām — established in the Qurʾān and ḥadīth. " +
+        "Yet he protected the Prophet ﷺ for forty years, and the Prophet ﷺ expressed hope " +
+        "that his intercession would benefit him.",
+    },
+  ],
+
+  // ── Explore Further ────────────────────────────────────────────────────────
+
+  exploreFurther: [
+    {
+      title: "Al-Raḥīq al-Makhtūm (The Sealed Nectar)",
+      author: "Ṣafī al-Raḥmān al-Mubārakfūrī",
+      type: "book",
+      note:
+        "The prize-winning biography covers the early childhood period in readable detail, " +
+        "including the guardianship of ʿAbd al-Muṭṭalib and the transition to Abū Ṭālib. " +
+        "An excellent starting point for family reading.",
+    },
+    {
+      title: "Al-Bidāyah wa al-Nihāyah",
+      author: "Ibn Kathīr al-Dimashqī",
+      type: "book",
+      note:
+        "The primary classical source for the events of this lesson. The chapter on the " +
+        "Prophet's ﷺ early life covers ʿAbd al-Muṭṭalib's guardianship and death in full " +
+        "detail with chain analysis. For those with access to a scholarly translation.",
+    },
+    {
+      title: "Sīrat Ibn Hishām",
+      author: "Ibn Hishām (preserving Ibn Isḥāq's original)",
+      type: "book",
+      note:
+        "The earliest and most authoritative classical Sīrah. The sections on the early " +
+        "childhood of the Prophet ﷺ include the accounts of ʿAbd al-Muṭṭalib's care and " +
+        "Abū Ṭālib's guardianship in their original form.",
+    },
+  ],
+
+  // ── Teacher Notes ──────────────────────────────────────────────────────────
+
+  teacherNotes: [
+    {
+      audience: "family",
+      heading: "Discussing Abū Ṭālib with Children",
+      body:
+        "This lesson introduces a complex figure: Abū Ṭālib protected the Prophet ﷺ " +
+        "absolutely for forty years but did not accept Islām. With younger children, keep " +
+        "the focus on his loyalty and care without exploring the theological dimension. " +
+        "For older children (12+), this is an excellent opportunity to introduce nuance: " +
+        "we can acknowledge the good someone did without making claims about their eternal " +
+        "status. Avoid either glorifying Abū Ṭālib as a Muslim hero or dismissing him.",
+    },
+    {
+      audience: "classroom",
+      heading: "The Grief Curriculum",
+      body:
+        "This lesson, combined with Lesson 6 (Death of Āminah), forms a natural unit on " +
+        "how Islām frames grief and loss. Consider pairing them in a two-session block. " +
+        "Opening question: 'The Prophet ﷺ lost three family members before he was nine. " +
+        "How did each loss change what Allāh provided for him next?' This pattern — loss " +
+        "followed by provision — is central to the Sīrah's message for young learners.",
+    },
+    {
+      audience: "madrasa",
+      heading: "The Guardian of Orphans Ḥadīth",
+      body:
+        "Ṣaḥīḥ al-Bukhārī 5304 and Ṣaḥīḥ Muslim 2983 both record the guardian-of-orphan " +
+        "ḥadīth. Students should memorise at least the short form from Bukhārī: " +
+        "'أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ هَكَذَا'. Discuss the Arabic: " +
+        "kāfil (one who bears responsibility for), yatīm (orphan — literally: alone). " +
+        "The gesture of two fingers together is an image of closeness and equality.",
+    },
+    {
+      audience: "all",
+      heading: "Sensitivity to Children Who Have Lost Parents",
+      body:
+        "This lesson and Lesson 6 both deal directly with the death of parents. If there " +
+        "are children in your group who have lost a parent, handle the material with " +
+        "particular care. Emphasise Allāh's provision and the honour He gives to those " +
+        "who care for such children — do not dwell on loneliness without also offering " +
+        "the comfort of the Qurʾān's direct response to that grief.",
+    },
+  ],
+
+  // ── Lesson Reliability Summary ─────────────────────────────────────────────
+
+  lessonReliabilitySummary: {
+    overallGrade: "Widely Accepted",
+    summary:
+      "The core events of this lesson — ʿAbd al-Muṭṭalib's guardianship of the Prophet ﷺ, " +
+      "his death when the Prophet ﷺ was approximately eight years old, and Abū Ṭālib's " +
+      "subsequent guardianship — are reported across all primary Sīrah sources with wide " +
+      "scholarly acceptance. The narration of the seat at the Kaʿbah is preserved in Ibn " +
+      "Isḥāq with broad acceptance. The two ḥadīth on the guardian of orphans (Bukhārī " +
+      "5304 and Muslim 2983) are fully authenticated. The discussion of Abū Ṭālib's " +
+      "faith and the Prophet's ﷺ intercession is drawn from Ṣaḥīḥ Muslim and is " +
+      "established. No significant disputed or weak material is used in the lesson content.",
+  },
+
+  // ── Authentication Notes ───────────────────────────────────────────────────
+
+  authenticationNotes: [
+    {
+      claim: "ʿAbd al-Muṭṭalib took guardianship of the Prophet ﷺ after Āminah's death",
+      grade: "Widely Accepted",
+      sources: ["Sīrat Ibn Hishām", "Al-Bidāyah wa al-Nihāyah", "Al-Raḥīq al-Makhtūm (The Sealed Nectar)"],
+      explanation:
+        "Reported consistently across all major classical Sīrah sources without dispute. " +
+        "Widely accepted by scholars across all schools.",
+    },
+    {
+      claim:
+        "ʿAbd al-Muṭṭalib seated the Prophet ﷺ beside him on his mat at the Kaʿbah, " +
+        "saying 'Leave my son alone — this child will be of great importance'",
+      grade: "Widely Accepted",
+      sources: ["Sīrat Ibn Hishām"],
+      explanation:
+        "Narrated by Ibn Isḥāq and preserved by Ibn Hishām. Accepted across classical " +
+        "scholarship as a reliable Sīrah narration. Not in the Ṣaḥīḥ collections but " +
+        "consistent with all other accounts of ʿAbd al-Muṭṭalib's treatment of the Prophet ﷺ.",
+    },
+    {
+      claim: "ʿAbd al-Muṭṭalib died when the Prophet ﷺ was approximately eight years old",
+      grade: "Widely Accepted",
+      sources: ["Sīrat Ibn Hishām", "Al-Bidāyah wa al-Nihāyah"],
+      explanation:
+        "The age of eight is the most widely cited figure across Sīrah sources. Some accounts " +
+        "give seven or nine. The variation reflects the difficulty in establishing precise dates " +
+        "for the pre-prophetic period.",
+    },
+    {
+      claim:
+        "The guardian of an orphan will be beside the Prophet ﷺ in Paradise (Bukhārī 5304 / Muslim 2983)",
+      grade: "Established",
+      sources: ["Ṣaḥīḥ al-Bukhārī — Ḥadīth 5304", "Ṣaḥīḥ Muslim — Ḥadīth 2983"],
+      explanation:
+        "Narrated in both Ṣaḥīḥ al-Bukhārī and Ṣaḥīḥ Muslim with authenticated chains. " +
+        "One of the most reliably established ḥadīth on the virtue of caring for orphans.",
+    },
+    {
+      claim: "Abū Ṭālib did not die as a Muslim",
+      grade: "Established",
+      sources: ["Ṣaḥīḥ al-Bukhārī — Ḥadīth 1360", "Ṣaḥīḥ Muslim — Ḥadīth 24"],
+      explanation:
+        "Established in both Ṣaḥīḥ collections. The Prophet ﷺ was informed at the moment " +
+        "of Abū Ṭālib's death that he had not said the shahādah. Sūrah al-Tawbah 9:113 " +
+        "was revealed in this context according to tafsīr scholars.",
+    },
+    {
+      claim:
+        "The Prophet ﷺ expressed hope that his intercession would bring Abū Ṭālib to the lightest punishment",
+      grade: "Established",
+      sources: ["Ṣaḥīḥ Muslim — Ḥadīth 209"],
+      explanation:
+        "Authenticated in Ṣaḥīḥ Muslim. The Prophet ﷺ said Abū Ṭālib would be in the " +
+        "shallowest part of the Fire with embers at his ankles — described as the lightest " +
+        "punishment, granted through the Prophet's ﷺ intercession.",
+    },
+  ],
+
+  // ── Lesson Timeline ────────────────────────────────────────────────────────
+
+  lessonTimeline: [
+    {
+      year: "~576 CE",
+      label: "Prophet ﷺ (age 6) enters ʿAbd al-Muṭṭalib's care after Āminah's death at Al-Abwāʾ",
+    },
+    {
+      year: "~576–578 CE",
+      label: "Two years of guardianship — honoured beside his grandfather at the Kaʿbah",
+    },
+    {
+      year: "~578 CE",
+      label: "ʿAbd al-Muṭṭalib dies — Prophet ﷺ (age ~8) passes into Abū Ṭālib's care",
+    },
+  ],
+
+  // ── Connections ────────────────────────────────────────────────────────────
+
+  connections: {
+    timeline: ["~578 CE"],
+    maps: ["kaabah"],
+    characters: [
+      "ʿAbd al-Muṭṭalib ibn Hāshim",
+      "Abū Ṭālib ibn ʿAbd al-Muṭṭalib",
+    ],
+    references: [
+      "Sūrah al-Ḍuḥā — 93:6",
+      "Ṣaḥīḥ al-Bukhārī — Ḥadīth 5304",
+      "Sīrat Ibn Hishām",
+      "Al-Bidāyah wa al-Nihāyah",
+    ],
+  },
+};
+
+// ── Enrichment map ─────────────────────────────────────────────────────────────
+
+export const lessonEnrichmentData: LessonEnrichmentMap = {
+  "sirah_journey:1": lesson1,
+  "sirah_journey:3": lesson3,
+  "sirah_journey:4": lesson4,
+  "sirah_journey:5": lesson5,
+  "sirah_journey:6": lesson6,
+  "sirah_journey:7": lesson7,
+};
+
+// ── Accessor ───────────────────────────────────────────────────────────────────
+
+export function getLessonEnrichment(
+  bookId: string,
+  partNumber: number
+): LessonEnrichment | undefined {
+  return lessonEnrichmentData[`${bookId}:${partNumber}`];
+}
