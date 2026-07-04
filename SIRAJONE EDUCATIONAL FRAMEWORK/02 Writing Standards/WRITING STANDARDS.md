@@ -134,7 +134,9 @@ Hedging language communicates to the reader the exact level of confidence the wr
 Claims drawn directly from the Qur'ān, Ṣaḥīḥ al-Bukhārī, or Ṣaḥīḥ Muslim are stated as established fact.
 
 - "The Prophet ﷺ was born in the Year of the Elephant."
-- "She believed in him when no one else did." *(Bukhārī 3816)*
+- "Jibrīl came to him in the cave of Ḥirāʾ and commanded: 'Read.'" *(Bukhārī 3)*
+
+**⚠ ED-012 correction note:** An earlier version of this section used the example `"She believed in him when no one else did." *(Bukhārī 3816)*`. This was incorrect — that wording is from Musnad Aḥmad, Ḥadīth 24864 (Tier 2), not from Ṣaḥīḥ al-Bukhārī. A Tier 2 claim requires soft hedging. The example above has been replaced with an accurate Tier 1 citation. See ED-012 in the Editorial Decisions Log for full details.
 
 ### C2 — Tier 2 Claims (Soft Hedging)
 Claims from Ibn Hishām, al-Ṭabarī, Ibn Saʿd, Dalāʾil al-Nubuwwah, etc. are presented with attribution or soft hedging:

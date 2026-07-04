@@ -63,12 +63,13 @@ Who was Khadījah bint Khuwaylid? What was the character of the Prophet ﷺ that
 **Decision (critical):** NO. The First Revelation belongs to Lesson 11. Lesson 10 ends with anticipation only — the lesson ends at "The Years Before the Dawn" (Segment 4 title is Thabāt — steadfastness during the years of waiting, not revelation). The Closing page's `nextLessonPreview` contains the first hint: "One night in the year 610 CE, in that same cave, he found out. The next lesson begins there — with a voice, an embrace, and five verses that changed the world forever."  
 **Why:** Master Principle 7 — The First Revelation Rule. Structural Continuity (Principle 5). The First Revelation must be given its own full lesson. It cannot be used as the climax of a prior lesson.
 
-### Q7: The Memory Gem ḥadīth — which ḥadīth number?
-**Source:** Ṣaḥīḥ al-Bukhārī  
-**ḥadīth:** The Prophet ﷺ's statement about Khadījah: "She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her."  
-**Correct number:** Ḥadīth 3816  
-**Wrong number (rejected):** Ḥadīth 3 (which is ʿĀʾishah's narration of the First Revelation — completely different)  
-**Resolution:** This error was identified and corrected in the L10 Companion drafting process. Bukhārī 3816 is the correct citation for the Memory Gem.
+### Q7: The Memory Gem ḥadīth — which source?
+**Ḥadīth text:** The Prophet ﷺ's statement about Khadījah: "She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her."  
+**Correct source:** Musnad Aḥmad  
+**Bukhārī (separate):** Ṣaḥīḥ al-Bukhārī contains narrations about Khadījah's virtues (Ḥadīth 3817–3820) and ʿĀʾishah's account of the Prophet's continued love for Khadījah, but the specific wording above ("She believed in me when people disbelieved...") is recorded in Musnad Aḥmad, not in Ṣaḥīḥ al-Bukhārī.  
+**Wrong number (rejected):** Ḥadīth 3 (ʿĀʾishah's narration of the First Revelation — completely different).  
+**Correction history:** The original framework draft incorrectly attributed this wording to Bukhārī 3816. This was identified during the v0.9 source audit (29 June 2026) using Hadith Answers and Shamela verification. Corrected in lessonEnrichmentData.ts, all framework documents, and EDITORIAL DECISIONS LOG (ED-012).  
+**Rule going forward:** The distinction between "Bukhārī records virtues of Khadījah" and "Musnad Aḥmad records this specific tribute wording" must be maintained in all future references.
 
 ### Q8: Was it technically Khadījah's first marriage?
 **Sources:** Ibn Saʿd, Al-Ṭabarī (Tier 2)  

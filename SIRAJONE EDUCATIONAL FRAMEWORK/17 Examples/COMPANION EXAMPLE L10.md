@@ -44,18 +44,18 @@ keyFacts: [
     detail: "Sīrat Ibn Hishām, drawing on the original Sīrah of Muḥammad ibn Isḥāq — the earliest and most comprehensive biography of the Prophet ﷺ.",
   },
   {
-    label: "The Memory Gem ḥadīth — source and number",
-    detail: "Ṣaḥīḥ al-Bukhārī, Ḥadīth 3816. This is the Prophet ﷺ's own statement about Khadījah ؓ, narrated after her death.",
-    note: "Note: Bukhārī 3816 is NOT the same as Bukhārī 3. Bukhārī 3 is ʿĀʾishah's narration of the First Revelation — a completely separate ḥadīth.",
+    label: "The Memory Gem — source and hadith number",
+    detail: "Musnad Aḥmad, Hadith 24864 (vol. 6, pg. 118). This is the Prophet ﷺ's own statement about Khadījah ؓ, narrated after her death: 'She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her.' The same event is also recorded in shorter form in Ṣaḥīḥ al-Bukhārī, Hadith 3818 — ʿĀʾishah's remark and the Prophet's praise of Khadijah, without the extended wording of this tribute.",
+    note: "CORRECTION (ED-012, revised with hadith number): Originally attributed to Ṣaḥīḥ al-Bukhārī 3816 (incorrect). Corrected to Musnad Aḥmad, 29 June 2026. Hadith number 24864 confirmed via hadithanswers.com (Mawlana Muhammad Abasoomar). Also in Al-Muʿjam al-Kabīr (al-Ṭabarānī), Hadith 22. Cross-reference: Ṣaḥīḥ al-Bukhārī 3818 (same event, shorter wording). Recommended citation: Musnad Aḥmad, Hadith 24864. See also: Ṣaḥīḥ al-Bukhārī, Hadith 3818.",
   },
 ],
 ```
 
 ---
 
-## THE L10 MEMORY GEM (EXAMPLE)
+## THE L10 MEMORY GEM (EXAMPLE) — CORRECTED
 
-This is the correct Memory Gem for L10 — showing the format with attribution and exact citation:
+**CORRECTION (ED-012, revised 29 June 2026):** The original attribution to Ṣaḥīḥ al-Bukhārī 3816 was incorrect. Corrected to Musnad Aḥmad, Hadith 24864. See full note below.
 
 ```
 memoryGem: `"She believed in me when people disbelieved me. 
@@ -63,10 +63,17 @@ She assisted me with her wealth when people deprived me.
 And Allah blessed me with children through her."
 
 — The Prophet ﷺ about Khadījah bint Khuwaylid ؓ
-Ṣaḥīḥ al-Bukhārī, Ḥadīth 3816`,
+Musnad Aḥmad, Hadith 24864`,
 ```
 
-**Note:** This quote is from AFTER Khadījah's death. The Prophet ﷺ spoke these words years later when someone questioned his continuing reverence for her. ʿĀʾishah raḍiyallāhu ʿanhā narrated this exchange.
+**Note on the event vs. the wording:**
+This quote is from AFTER Khadījah's death. The context: ʿĀʾishah (رضي الله عنها) expressed jealousy over the Prophet's ﷺ frequent mention of Khadījah, and the Prophet responded with this tribute.
+
+Two sources document this event:
+1. **Musnad Aḥmad, Hadith 24864** (vol. 6, pg. 118) — the extended wording used in this Companion as the Memory Gem. Confirmed via hadithanswers.com (Mawlana Muhammad Abasoomar). Also transmitted in Al-Muʿjam al-Kabīr (al-Ṭabarānī), Hadith 22.
+2. **Ṣaḥīḥ al-Bukhārī, Hadith 3818** — the same event in a shorter version: "Indeed she was [unique], indeed she was. I had my children with her." The extended "She believed in me when people disbelieved..." wording is NOT in Bukhārī.
+
+**The correct citation for the Memory Gem is Musnad Aḥmad, Hadith 24864, with Ṣaḥīḥ al-Bukhārī 3818 as a cross-reference for the same event.**
 
 ---
 

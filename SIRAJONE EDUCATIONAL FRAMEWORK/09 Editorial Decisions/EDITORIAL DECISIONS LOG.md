@@ -118,12 +118,12 @@ Each entry follows this structure:
 ---
 
 ### ED-008 — Ḥadīth Number Verification Protocol (Bukhārī 3 vs. 3816 Error)
-**Date:** L10 Companion drafting  
-**Lesson(s) Affected:** All  
-**The Decision:** After an error in which Bukhārī 3816 was initially cited as Bukhārī 3 in the L10 Memory Gem, a new verification protocol was established: every ḥadīth citation must be verified by reading back the full ḥadīth text and confirming it matches the cited number.  
-**The Error:** The L10 Memory Gem — "She believed in me when people disbelieved me..." — is Bukhārī 3816. It was incorrectly cited as Bukhārī 3 in an early draft. Bukhārī 3 is the completely different narration of the First Revelation by ʿĀʾishah.  
-**Correction:** The correct ḥadīth number (3816) was confirmed and the Companion was updated before deployment.  
-**Consequences:** All future Companion drafts require explicit ḥadīth verification before finalisation. See Authentication Standards for the full protocol.
+**Date:** L10 Companion drafting
+**Lesson(s) Affected:** All
+**The Decision:** After an error in which Bukhārī 3816 was initially cited as Bukhārī 3 in the L10 Memory Gem, a new verification protocol was established: every ḥadīth citation must be verified by reading back the full ḥadīth text and confirming it matches the cited number.
+**The Error:** In an early draft, the L10 Memory Gem was cited as Bukhārī 3 (the First Revelation narration by ʿĀʾishah). This was corrected to Bukhārī 3816 at the time.
+**Subsequent Correction (see ED-012):** The attribution to Bukhārī 3816 was itself later found to be incorrect. The wording "She believed in me when people disbelieved me..." is from Musnad Aḥmad, Ḥadīth 24864 — not from Ṣaḥīḥ al-Bukhārī at any number. This was discovered during the v0.9 source audit (29 June 2026). See ED-012 for full details. Bukhārī 3816 is a different narration entirely (ʿĀʾishah's account of the Prophet's continued remembrance of Khadījah, his sending portions to her friends, and her palace of Qaṣab).
+**Consequences:** All future Companion drafts require explicit ḥadīth verification before finalisation — including verification of the actual text, not just the number. See Authentication Standards for the full protocol. The ED-008 → ED-012 sequence is a case study in layered errors: the first correction (3 → 3816) was incomplete because 3816 was itself wrong.
 
 ---
 
@@ -148,8 +148,93 @@ Each entry follows this structure:
 
 ---
 
+### ED-012 — Bukhārī 3816 Attribution Corrected to Musnad Aḥmad, Ḥadīth 24864 (Critical)
+**Date:** 29 June 2026 (initial correction); refined with hadith number same session
+**Lesson(s) Affected:** L10 (Memory Gem); SOURCE LIBRARY; COMPANION EXAMPLE; REFERENCES LIBRARY
+
+**The Error:** The wording "She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her" was attributed to Ṣaḥīḥ al-Bukhārī, Ḥadīth 3816 across all framework documents and the live app Companion. This attribution is incorrect.
+
+**The Correct Citation:**
+- **Primary source (exact wording):** Musnad Aḥmad, Ḥadīth 24864 (vol. 6, pg. 118). Confirmed via hadithanswers.com, approved by Mawlana Muhammad Abasoomar and Mawlana Haroon Abasoomar.
+- **Parallel source (same event, shorter wording):** Ṣaḥīḥ al-Bukhārī, Ḥadīth 3818 — ʿĀʾishah's remark and the Prophet's praise of Khadījah in a shorter form: "Indeed she was, indeed she was. I had my children with her." The extended tribute wording is NOT in any Bukhārī narration.
+- **Additional parallel:** Al-Muʿjam al-Kabīr (al-Ṭabarānī), Ḥadīth 22, vol. 23.
+
+**What Bukhārī 3816 actually contains:** A narration by ʿĀʾishah about the Prophet's frequent mention of Khadījah, sending portions of slaughtered sheep to her friends, and Allah commanding him to give her glad tidings of a palace of Qaṣab in Paradise. This is a separate narration about the Prophet's continued reverence for Khadījah — not a statement of the Prophet's tribute.
+
+**The distinction (event vs. wording):**
+The EVENT (ʿĀʾishah's jealousy; the Prophet defending and praising Khadījah) is authenticated in Ṣaḥīḥ al-Bukhārī.
+The EXTENDED WORDING used as the Memory Gem is from Musnad Aḥmad, Ḥadīth 24864.
+This distinction must be preserved in all citations.
+
+**Recommended citation format for all OUR LEGACY documents:**
+"Musnad Aḥmad, Ḥadīth 24864. See also: Ṣaḥīḥ al-Bukhārī, Ḥadīth 3818 (same event, shorter wording)."
+
+**Alternatives Considered:** Retain the Bukhārī citation and argue it is "close enough." Rejected — the meaning being true does not make the source citation correct. A wrong attribution to the most trusted ḥadīth collection is more harmful than no citation.
+
+**Authority:** Project founder, following source audit verified by hadithanswers.com.
+
+**Files Corrected:**
+- apps/web/src/data/lessonEnrichmentData.ts — memoryGem (added Hadith 24864), quickReview answer (added Bukhari 3818 cross-ref), references list (added Hadith 24864 and Bukhari 3818)
+- 07 Research Archive/LESSON 10 RESEARCH ARCHIVE.md — Q7 section
+- 08 References Library/SOURCE LIBRARY.md — T1-002 key passages section; T1-009 Musnad Ahmad entry (Hadith 24864 added)
+- 09 Editorial Decisions/EDITORIAL DECISIONS LOG.md — ED-008 updated to cross-reference ED-012
+- 17 Examples/COMPANION EXAMPLE L10.md — memoryGem example (Hadith 24864 added; Bukhari 3818 cross-reference added)
+- 19 Version History/VERSION HISTORY.md — v0.9 status noted
+- 05 Source Hierarchy/SOURCE HIERARCHY.md — Musnad Ahmad note updated
+- 06 Authentication Standards/AUTHENTICATION STANDARDS.md — Bukhari 3 / 3816 section updated
+
+**Consequences:** All future uses of this narration must cite Musnad Aḥmad, Ḥadīth 24864, with Bukhārī 3818 as the parallel cross-reference for the same event. Bukhārī 3816–3820 may be cited separately for the narrations about Khadījah's virtues they do contain. The framework status remains v0.9 pending corrective redeployment of the live app. The live app must be redeployed before the framework is frozen as v1.0.
+
+**Principle stated:** "The meaning being true does not make the source correct." Source accuracy is non-negotiable even for the most beloved narrations. The ED-008 → ED-012 layered correction sequence also demonstrates: a partial correction can itself be wrong. The hadith number must be verified against the actual text, not just changed from one number to another.
+
+---
+
 ### ED-011 — Lesson 10 Title Changed (Cosmetic — Commit Message vs. App)
 **Date:** L10 deployment  
 **The Decision:** The deploy script commit message used an earlier working title: "Khadijah: The First Believer." The actual lesson title deployed and live on the app is "Khadijah — A Home Prepared by Allah."  
 **Status:** Cosmetic only. The commit message is a git artifact and does not affect any code, content, or live experience.  
 **Consequences:** When reading the git log for L10, the commit message title will not match the live title. This is known and documented here. No correction needed.
+
+---
+
+### ED-013 — Ghost Chapter Removal: "Baḥīrā the Monk" (Critical)
+**Date:** 4 July 2026  
+**Lesson(s) Affected:** BookDetail.tsx — SIRAH_CHAPTERS array  
+**SW Version:** v14-chapter-fix | **Git Commit:** 9d02143 | **Bundle:** index-Df5LRBgD.js
+
+**The Problem:** A `ChapterEntry` for "Baḥīrā the Monk" existed in the `SIRAH_CHAPTERS` array in `BookDetail.tsx` as Chapter 9. This entry had no `pageIndex` property. The unlock logic `const isLocked = chapter.pageIndex === undefined` therefore evaluated `true` permanently — causing the "Soon" badge to appear on Chapter 9 on the Chapters page, even though no new lesson content was needed. The chapter was a premature stub added before any standalone Baḥīrā lesson was written.
+
+**Root Cause Analysis:**
+- Baḥīrā content is embedded within Lesson 8 (Journey to Shām), pages 50–56. Lesson 8's Memory Gem (Tirmidhī 3620) is the Baḥīrā narration itself.
+- No standalone Baḥīrā lesson exists or is planned. The encounter is part of the Shām journey — not a separate chapter.
+- "Part 9" in `readerContent.ts` = "Al-Amīn — The Trustworthy" (Ḥilf al-Fuḍūl) at `pageIndex: 57`. It is NOT Baḥīrā.
+- The ghost entry was a stub added speculatively. It was never backed by content.
+
+**The Decision:** Remove the ghost `ChapterEntry` entirely. Do not create new lesson content to "fill" it. Renumber the subsequent chapters to preserve sequential display.
+
+**Alternatives Considered:**
+1. Write a standalone Baḥīrā lesson to give the chapter a `pageIndex`. **Rejected** — the encounter is fully covered in L8. A separate lesson would duplicate content without educational gain.
+2. Give the ghost entry the `pageIndex` of L8 (50) to make it point to the Shām lesson. **Rejected** — this would show two chapters pointing to the same page and confuse the chapter unlock system.
+3. Add a `locked: true` flag to hide it differently. **Rejected** — no such flag exists in the type system; solving the symptom without fixing the root cause.
+
+**What was changed:**
+- `BookDetail.tsx`: Removed the 6-line ghost entry `{ number: 9, title: "Baḥīrā the Monk", description: "...", minutes: 8 }`
+- `BookDetail.tsx`: Renumbered chapters 10→9, 11→10, 12→11, ..., 30→29 (21 display number changes total)
+- `apps/web/public/sw.js`: Bumped from `our-legacy-v13-citation-fix` to `our-legacy-v14-chapter-fix`
+
+**What was NOT changed:**
+- `readerContent.ts` — no lesson content added or removed
+- `lessonEnrichmentData.ts` — no Companion data changed
+- All `pageIndex` values — unchanged (only display `number` field changed in BookDetail)
+- Progress denominator — unchanged at 71
+
+**Chapter renumbering impact (after fix):**
+| New # | Title | pageIndex |
+|-------|-------|-----------|
+| 8 | The Journey to Shām | 50 |
+| 9 | Ḥilf al-Fuḍūl — The Pact of the Virtuous | 57 |
+| 10 | Marriage to Khadījah ؓ | 65 |
+| 11 | Rebuilding of the Kaʿbah | (no pageIndex — not yet written) |
+
+**Authority:** Project founder  
+**Consequences:** The SIRAH_CHAPTERS array must never have a stub entry without a corresponding lesson in `readerContent.ts`. Before adding a new chapter entry, confirm the lesson content exists first. The Lesson Milestone Tracker (16 Checklists) reflects the correct chapter numbering post-ED-013.

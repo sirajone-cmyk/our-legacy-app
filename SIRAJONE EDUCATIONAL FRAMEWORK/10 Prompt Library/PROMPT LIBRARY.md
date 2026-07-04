@@ -174,7 +174,8 @@ LESSON SUMMARY:
 [One paragraph summary of what the lesson covered, including key events and figures]
 
 KEY SOURCES:
-[List the main sources: e.g., Sīrat Ibn Hishām, Ṣaḥīḥ al-Bukhārī 3816, etc.]
+[List the main sources: e.g., Sīrat Ibn Hishām, Musnad Aḥmad 24864, etc. — always cite the actual source collection and hadith number, not a placeholder]
+[ED-012 note: Musnad Aḥmad 24864 is the correct source for the L10 Memory Gem. Do NOT use Ṣaḥīḥ al-Bukhārī 3816 for this hadith. See EDITORIAL DECISIONS LOG, ED-012.]
 
 KEY VIRTUES:
 Segment 1: [Virtue]

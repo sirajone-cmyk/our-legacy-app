@@ -111,10 +111,10 @@ If a ClosingPage discoveryNote refers to a specific profile ("Her full profile i
     "Classical sources place her age at marriage as forty years. Some narrations suggest a younger age.",
     "She was the mother of six of the Prophet's children: Qasim, Zaynab, Ruqayyah, Umm Kulthum, Fatimah, and Abd Allah.",
     "She died before the Hijrah, in the year 619 CE.",
-    "The Prophet said of her: 'She believed in me when people disbelieved me.' (Bukhari 3816)"
+    "The Prophet said of her: 'She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her.' (Musnad Ahmad, Hadith 24864) [ED-012: This wording is from Musnad Ahmad — NOT Sahih al-Bukhari. Bukhari 3818 = same event, shorter form. Bukhari 3816 = separate narration (A'ishah on Prophet's frequent mention of Khadijah).]"
   ],
-  significance: "Khadijah bint Khuwaylid occupies a unique place in Islamic history as the first person to accept Islam and the Prophet's most intimate supporter in the early years of prophethood. Her role is documented extensively in Sirat Ibn Hisham and confirmed in Sahih al-Bukhari.",
-  sources: ["Sirat Ibn Hisham", "Sahih al-Bukhari (Hadith 3816)", "Ibn Saad — al-Tabaqat al-Kubra"],
+  significance: "Khadijah bint Khuwaylid occupies a unique place in Islamic history as the first person to accept Islam and the Prophet's most intimate supporter in the early years of prophethood. Her role is documented extensively in Sirat Ibn Hisham and across multiple hadith collections.",
+  sources: ["Sirat Ibn Hisham", "Musnad Ahmad (Hadith 24864)", "Sahih al-Bukhari (Hadith 3818 — same event, shorter wording)", "Ibn Saad — al-Tabaqat al-Kubra"],
   lessons: [10]
 }
 ```

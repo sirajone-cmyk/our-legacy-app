@@ -2,7 +2,7 @@
 ## 08 Source Library
 
 **Status:** Permanent Reference — Part of v1.0 Freeze
-**Version:** 1.0
+**Version:** 1.0 (updated 29 June 2026 — added T1-004 through T1-009 and T3-003/T3-004 per official content methodology)
 **Date Established:** 29 June 2026
 **See also:** REFERENCES LIBRARY.md (same folder) for the lesson-by-lesson citation catalogue.
 **See also:** 05 — SOURCE HIERARCHY for the tier classification system.
@@ -103,19 +103,18 @@ Each entry contains the following fields (all required — record "Unknown" wher
 **Shelf Location:** Online: sunnah.com/bukhari — search by book or ḥadīth number
 **Tier:** 1
 **Reliability:** The most rigorously authenticated ḥadīth collection in Islamic scholarship. Al-Bukhārī applied the strictest isnād criteria of any classical muḥaddith. Ḥadīth in Bukhārī are accepted as ṣaḥīḥ (authentic) by the overwhelming consensus of Islamic scholarship across all schools.
-**Primary Usage:** Memory Gems — every Companion's Memory Gem is verified in Bukhārī first. Authenticated statements of the Prophet ﷺ about Khadījah (3816), about the First Revelation (3), about his lineage. Virtue hadith for Segment anchors where a Bukhārī narration is available.
+**Primary Usage:** Memory Gems — every Companion's Memory Gem is verified in Bukhārī first where a Bukhārī narration exists. NOTE (ED-012): The tribute "She believed in me when people disbelieved..." is from Musnad Aḥmad, not Bukhārī — do not cite this wording as Bukhārī. Bukhārī does contain separate narrations about Khadījah's virtues (3817–3820). Authenticated narrations about the First Revelation (Ḥadīth 3) and lineage. Virtue ḥadīth for Segment anchors where a Bukhārī narration is available.
 **Secondary Usage:** Cross-referencing Sīrah accounts from Ibn Hishām (T2) against authenticated narrations in Bukhārī where both discuss the same event.
-**When NOT to Use:** Do not use sunnah.com to "confirm" a ḥadīth — use it to verify. Search for the ḥadīth text, not just a number someone else cited. Never cite "Bukhārī" for a narration not actually found in Bukhārī.
+**When NOT to Use:** Do not use sunnah.com to "confirm" a ḥadīth — use it to verify. Search for the ḥadīth text, not just a number someone else cited. Never cite "Bukhārī" for a narration not actually found in Bukhārī. See ED-012 for an example of how this error occurred and was corrected.
 **Lessons Cited:** L1, L5, L6, L9, L10 (explicitly); general T1 authority for all lessons
 **Key Passages / Page References:**
 - Ḥadīth 3 — First Revelation (ʿĀʾishah's narration) — Primary source for L11
-- Ḥadīth 3816 — "She believed in me when people disbelieved" — L10 Memory Gem
-- Ḥadīth 3817 — Khadījah's virtue — L10 Companion
+- Ḥadīth 3817 — Khadījah's virtue (ʿĀʾishah's jealousy and the Prophet's response) — L10 Companion
 - Ḥadīth 3818–3820 — Additional narrations on Khadījah — L10 reference
 - Ḥadīth 1359 — Related to the nursing period — L4 reference
 - Ḥadīth 3748 — The Quraysh — L2 reference
+**CORRECTION (ED-012):** Ḥadīth 3816 was previously listed here as the source for "She believed in me when people disbelieved." This attribution is incorrect. That narration is from Musnad Aḥmad. Removed from this entry.
 **Arabic Quotations Preserved:**
-- آمَنَتْ بِي إِذْ كَفَرَ النَّاسُ (from 3816 — "She believed in me when people disbelieved")
 - اقْرَأْ (from Ḥadīth 3 — Jibrīl's first command)
 **Future Research Ideas:**
 - Compile complete list of Bukhārī narrations relevant to the Meccan period (L11–L20 content).
@@ -153,9 +152,145 @@ Each entry contains the following fields (all required — record "Unknown" wher
 
 ---
 
+### T1-004 — SUNAN ABŪ DĀWŪD
+
+**Arabic Title:** سنن أبي داود
+**English Title:** Sunan Abī Dāwūd
+**Author:** Abū Dāwūd Sulaymān ibn al-Ashʿath al-Azdī (202–275 AH / 817–889 CE)
+**Death Date:** 275 AH / 889 CE
+**Publisher (Arabic):** Dār al-Risālah al-ʿĀlamiyyah, Beirut; Dār al-Kutub al-ʿIlmiyyah, Beirut
+**Publisher (English):** Darussalam (Nasiruddin al-Khattab translation, 5 volumes)
+**PDF Available?:** Yes — sunnah.com/abudawud (free, searchable, Arabic + English)
+**Physical Copy?:** Available at Islamic bookstores
+**Shelf Location:** Online: sunnah.com/abudawud
+**Tier:** 1 (with grade verification — not all narrations are sahih)
+**Reliability:** One of the six canonical hadith collections (al-Kutub al-Sittah). Abū Dāwūd selected approximately 4,800 narrations from 500,000 he examined. Contains sahih, hasan, and some da'if narrations. Abū Dāwūd himself noted when a hadith was the best available on a topic even if weak. Grade must be verified for every narration before use.
+**Primary Usage:** Fiqh-related narrations (Islamic law and practice) not covered in the two Sahihs. Supplementary narrations for Sīrah events where a stronger T1 source is not available.
+**Secondary Usage:** Cross-referencing for narrations in Bukhari/Muslim; virtue hadiths for future lesson segments.
+**When NOT to Use:** Never cite Abū Dāwūd without specifying the hadith grade. Do not assume a narration in Abū Dāwūd is sahih — verify on sunnah.com or hadithanswers.com first.
+**Lessons Cited:** Not yet directly cited; available for L11+ research.
+**Citation format:** Sunan Abī Dāwūd, Hadith [Number] — graded [sahih/hasan/da'if] by [source]
+**Future Research Ideas:** Search Abū Dāwūd for narrations about the early Companions who appear in L11+ (First Revelation period, early persecutions).
+
+---
+
+### T1-005 — JĀMIʿ AL-TIRMIDHĪ
+
+**Arabic Title:** الجامع الكبير (سنن الترمذي)
+**English Title:** Jāmiʿ al-Tirmidhī (Sunan al-Tirmidhī)
+**Author:** Muḥammad ibn ʿĪsā al-Tirmidhī (209–279 AH / 824–892 CE)
+**Death Date:** 279 AH / 892 CE
+**Publisher (Arabic):** Dār al-Gharb al-Islāmī, Beirut; Dār al-Kutub al-ʿIlmiyyah
+**Publisher (English):** Darussalam (Abū Khaliyl translation, 6 volumes)
+**PDF Available?:** Yes — sunnah.com/tirmidhi (free, searchable, Arabic + English)
+**Physical Copy?:** Available at Islamic bookstores
+**Shelf Location:** Online: sunnah.com/tirmidhi
+**Tier:** 1 (with grade verification)
+**Reliability:** One of the six canonical collections. Al-Tirmidhī is notable for grading his own narrations — he often indicates whether a hadith is sahih, hasan, da'if, or gharib (unique/strange) within the text itself. His grading system is respected and frequently cited by later scholars. His collection is especially rich in character and virtue narrations.
+**Primary Usage:** Virtue narrations for Memory Gems and Companion segments where Bukhari/Muslim do not have the specific wording. Al-Tirmidhī's collection of narrations on character (akhlaq) and the virtues of the Companions is especially relevant for the OUR LEGACY character framework.
+**Secondary Usage:** Cross-referencing hadith encountered in the Sīrah literature; confirmation of narrations found in Abū Dāwūd.
+**When NOT to Use:** Do not use a narration graded da'if or gharib alone (munkar) by al-Tirmidhī without noting the weakness. Do not assume "narrated by al-Tirmidhī" means the narration is sahih.
+**Lessons Cited:** Not yet directly cited; available for L11+ research.
+**Citation format:** Jāmiʿ al-Tirmidhī, Hadith [Number] — graded [grade] by al-Tirmidhī / [other scholar if different]
+**Future Research Ideas:** Al-Tirmidhī's Kitāb al-Manāqib (Book of Virtues) contains numerous narrations relevant to the character lessons in OUR LEGACY — systematic review recommended before beginning Volume II (Companions series).
+
+---
+
+### T1-006 — SUNAN AL-NASĀʾĪ
+
+**Arabic Title:** السنن الصغرى (المجتبى)
+**English Title:** Sunan al-Nasāʾī (Al-Mujtabā — The Selected)
+**Author:** Aḥmad ibn Shuʿayb al-Nasāʾī (215–303 AH / 830–915 CE)
+**Death Date:** 303 AH / 915 CE
+**Publisher (Arabic):** Maktab al-Maṭbūʿāt al-Islāmiyyah, Aleppo
+**Publisher (English):** Darussalam (Nasiruddin al-Khattab translation, 6 volumes)
+**PDF Available?:** Yes — sunnah.com/nasai (free, searchable, Arabic + English)
+**Physical Copy?:** Available at Islamic bookstores
+**Shelf Location:** Online: sunnah.com/nasai
+**Tier:** 1 (with grade verification)
+**Reliability:** One of the six canonical collections. Al-Nasāʾī is considered the strictest compiler after Bukhārī and Muslim in terms of narrator criticism. He applied rigorous standards of rijal (narrator) criticism. His collection generally has a high proportion of sound narrations. However, as with all Sunan collections, individual hadith grades must be verified.
+**Primary Usage:** Supplementary hadith research for topics not covered in Bukhari/Muslim. His collection on the virtues of the Prophet ﷺ and the Companions is valuable for character-based lessons.
+**Secondary Usage:** Cross-referencing for narrations also found in other Sunan collections.
+**When NOT to Use:** Same rule as all Sunan — verify grade before use.
+**Lessons Cited:** Not yet directly cited; available for L11+ research.
+**Citation format:** Sunan al-Nasāʾī, Hadith [Number] — graded [grade] by [source]
+**Future Research Ideas:** Al-Nasāʾī's Faḍāʾil al-Ṣaḥābah (Virtues of the Companions) will be relevant for Volume II.
+
+---
+
+### T1-007 — SUNAN IBN MĀJAH
+
+**Arabic Title:** سنن ابن ماجه
+**English Title:** Sunan Ibn Mājah
+**Author:** Muḥammad ibn Yazīd ibn Mājah al-Qazwīnī (209–273 AH / 824–887 CE)
+**Death Date:** 273 AH / 887 CE
+**Publisher (Arabic):** Dār al-Risālah al-ʿĀlamiyyah, Beirut; Dār Iḥyāʾ al-Kutub al-ʿArabiyyah
+**Publisher (English):** Darussalam (Nasiruddin al-Khattab translation, 5 volumes)
+**PDF Available?:** Yes — sunnah.com/ibnmajah (free, searchable, Arabic + English)
+**Physical Copy?:** Available at Islamic bookstores
+**Shelf Location:** Online: sunnah.com/ibnmajah
+**Tier:** 1 (with caution — higher proportion of weak narrations than other Sunan)
+**Reliability:** The sixth of the canonical collections. Ibn Mājah's collection contains a higher proportion of weak and very weak narrations than the other five. Some scholars included it as the sixth canonical collection; others preferred the Muwatta of Imam Malik. Use with particular care — verify every narration on hadithanswers.com or sunnah.com before inclusion.
+**Primary Usage:** Supplementary research only. Not a first-reach source. Useful when checking whether a narration has multiple transmission routes.
+**Secondary Usage:** Identifying narrations unique to Ibn Mājah for academic completeness in Research Archives.
+**When NOT to Use:** Do not use Ibn Mājah as a primary source for any claim without sahih/hasan verification. Do not cite Ibn Mājah without specifying the grade.
+**Lessons Cited:** Not yet directly cited; available for L11+ research.
+**Citation format:** Sunan Ibn Mājah, Hadith [Number] — graded [grade] by [source]
+**Future Research Ideas:** Review Ibn Mājah's Book of Sunnah (opening chapters) for narrations on the beginning of revelation — relevant to L11.
+
+---
+
+### T1-008 — MUWAṭṭAʾ IMĀM MĀLIK
+
+**Arabic Title:** الموطأ
+**English Title:** The Muwattaʾ of Imām Mālik (The Well-Trodden Path)
+**Author:** Mālik ibn Anas al-Aṣbaḥī (93–179 AH / 711–795 CE)
+**Death Date:** 179 AH / 795 CE
+**Publisher (Arabic):** Multiple; Dār al-Gharb al-Islāmī, Beirut (Bashshār ʿAwwād Maʿrūf edition)
+**Publisher (English):** Diwan Press; various translators
+**PDF Available?:** Yes — sunnah.com/malik (free, searchable)
+**Physical Copy?:** Available at specialist Islamic bookstores
+**Shelf Location:** Online: sunnah.com/malik
+**Tier:** 1
+**Reliability:** The earliest major collection of hadith and fiqh, compiled before Bukhārī (Imam Malik died before Bukhari was born). Imam al-Shāfiʿī stated: "There is no book on earth, after the Book of Allah, more correct than the Muwattaʾ." The overwhelming majority of narrations in the Muwattaʾ are sahih or strong hasan. Contains mursal narrations (chains missing a Companion link) which require attention but are accepted by most scholars given Mālik's stringency.
+**Primary Usage:** Fiqh (Islamic law) narrations; virtue and character narrations for the early Meccan and Madinan periods; early practice of the community of Madinah as a reference for Sunnah.
+**Secondary Usage:** Cross-referencing for narrations also in Bukhari/Muslim; useful for understanding the living Sunnah of Madinah as practiced by the Companions.
+**When NOT to Use:** When a narration appears mursal (without a Companion-level transmitter), note this clearly. Do not rely on a mursal narration as independent evidence without scholarly opinion on its acceptability.
+**Lessons Cited:** Not yet directly cited; available for all lessons.
+**Citation format:** Muwattaʾ Imām Mālik, Hadith [Number]
+**Future Research Ideas:** Mālik's narrations about the early Muslim community and their practices in Madinah are relevant for the Hijrah and Madinan period lessons planned for Volume I (L20+).
+
+---
+
+### T1-009 — MUSNAD AḤMAD
+
+**Arabic Title:** المسند
+**English Title:** Musnad Aḥmad (The Musnad of Imam Ahmad ibn Hanbal)
+**Author:** Aḥmad ibn Ḥanbal al-Shaybānī (164–241 AH / 780–855 CE)
+**Death Date:** 241 AH / 855 CE
+**Publisher (Arabic):** Muʾassasat al-Risālah, Beirut (50 volumes — the most complete critical edition with grading by Shuʿayb al-Arnāʾūṭ)
+**Publisher (English):** No complete English translation
+**PDF Available?:** Yes — shamela.ws; portions searchable at hadithanswers.com
+**Physical Copy?:** Arabic at specialist Islamic libraries and bookstores
+**Shelf Location:** Online Arabic: shamela.ws; grade verification: hadithanswers.com, darulhadith.co.za
+**Tier:** 1 (with mandatory grade verification — not a graded collection)
+**Reliability:** The largest single collection of hadith, containing over 27,000 narrations. Imam Ahmad spent 40 years compiling this Musnad. Unlike Bukhari and Muslim, the Musnad is not a graded collection — it contains sahih, hasan, da'if, and some munkar narrations alongside one another. The Muassasat al-Risalah edition includes a scholarly grading of each narration by Shuʿayb al-Arnāʾūṭ, which is the standard modern reference for Musnad Ahmad narration grades. Hadithanswers.com and darulhadith.co.za are approved verification resources.
+**Primary Usage:** Narrations preserved in Musnad Ahmad that are not found in the six canonical collections. The Prophet ﷺ's tribute to Khadijah — "She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her." — is recorded in Musnad Ahmad. This is the confirmed source following ED-012 correction (29 June 2026).
+**Secondary Usage:** Cross-referencing narrations also found in the Sunan collections; identifying additional transmission routes for important narrations.
+**When NOT to Use:** Never cite Musnad Ahmad without verifying the grade of the specific narration first. Do not assume a narration in Musnad Ahmad is sahih simply because it is in Musnad Ahmad. Always use hadithanswers.com or darulhadith.co.za to confirm grade before citing.
+**Lessons Cited:** L10 (Memory Gem — Prophet's tribute to Khadijah — ED-012 corrected)
+**Key Passages / Page References:**
+- Hadith 24864 (vol. 6, pg. 118) — Prophet ﷺ's tribute to Khadijah ؓ ("She believed in me when people disbelieved...") — L10 Memory Gem. Confirmed via hadithanswers.com, approved by Mawlana Muhammad Abasoomar and Mawlana Haroon Abasoomar. Also transmitted in Al-Muʿjam al-Kabīr (al-Ṭabarānī), Hadith 22, vol. 23. Cross-reference: Sahih al-Bukhari, Hadith 3818 (same event, shorter wording).
+**Citation format:** Musnad Ahmad, Hadith [number] — verified [grade] via hadithanswers.com / darulhadith.co.za
+**Standard citation for L10 Memory Gem:** Musnad Aḥmad, Ḥadīth 24864. See also: Ṣaḥīḥ al-Bukhārī, Ḥadīth 3818 (same event, shorter wording).
+**Important note (ED-012):** This narration was previously and incorrectly attributed to Sahih al-Bukhari, Hadith 3816. The correct source is Musnad Ahmad, Hadith 24864. This error was caught during the v0.9 source audit on 29 June 2026. Bukhari 3816 is a different narration (Aisha's account of the Prophet's continued reverence for Khadijah, sending portions to her friends). Bukhari 3818 is the Bukhari narration of the same event (Aisha's jealousy, shorter praise). See EDITORIAL DECISIONS LOG, ED-012.
+**Future Research Ideas:** Systematic review of Musnad Ahmad narrations related to the Meccan period using the al-Arnāʾūṭ-graded edition — to identify any sahih/hasan narrations not already included in L1–L10.
+
+---
+
 ## TIER 2 SOURCES
 
-**Classification:** Strong. Stated with attribution. Hedging language required.
+**Classification:** Strong. Stated with attribution. Hedging language required. (Note: in the official OUR LEGACY content methodology, these Sirah and history sources are classified as Tier 3. In this SOURCE LIBRARY, they retain the T2 designation for catalogue continuity. The tier hierarchy remains: T1 Hadith sources above T2 Sirah sources.)
 
 ---
 
@@ -345,6 +480,55 @@ Each entry contains the following fields (all required — record "Unknown" wher
 
 ---
 
+### T3-003 — IBN ḤAJAR — FATḤ AL-BĀRĪ
+
+**Arabic Title:** فتح الباري شرح صحيح البخاري
+**English Title:** Fatḥ al-Bārī (The Opening of the Creator — Commentary on Ṣaḥīḥ al-Bukhārī)
+**Author:** Aḥmad ibn ʿAlī ibn Ḥajar al-ʿAsqalānī (773–852 AH / 1372–1449 CE)
+**Death Date:** 852 AH / 1449 CE
+**Publisher (Arabic):** Dār al-Maʿrifah, Beirut (13 volumes + index volume)
+**Publisher (English):** No complete English translation
+**PDF Available?:** Yes — shamela.ws; waqfeya.net
+**Physical Copy?:** Arabic at specialist Islamic libraries
+**Shelf Location:** Online Arabic: shamela.ws — search by Bukhari hadith number to locate Ibn Hajar's commentary
+**Tier:** 3
+**Reliability:** The definitive classical commentary on Sahih al-Bukhari. Ibn Hajar al-Asqalani is one of the greatest hadith scholars in Islamic history. Fath al-Bari is the single most authoritative reference for understanding the meaning, chain evaluation, and scholarly discussion of any Bukhari hadith. When a Bukhari hadith requires contextual understanding, scholarly interpretation, or clarification of seemingly ambiguous wording, Fath al-Bari is the first reference.
+**Primary Usage:** Clarifying the meaning of Bukhari narrations used in lessons — especially where the hadith text requires explanation for a general audience. Understanding what a hadith number refers to when there is risk of confusion (as in the Bukhari 3 vs. 3816 distinction documented in ED-012).
+**Secondary Usage:** Identifying the chains of transmission and scholarly opinions on specific narrations; understanding the occasion of a hadith (asbab al-wurud).
+**When NOT to Use:** Fath al-Bari is a commentary on Bukhari, not an independent hadith source. Do not cite it as evidence for a historical event — cite the original Bukhari hadith. Fath al-Bari explains what Bukhari said; it is not a primary source itself.
+**Lessons Cited:** Consulted for L10 (to clarify Bukhari 3816 vs. 3817–3820 after ED-012); available for all lessons.
+**Key Passages:**
+- Commentary on Bukhari Hadiths 3816–3820 (Khadijah's virtues) — clarification of the correct source for the Prophet's tribute wording (ED-012)
+- Commentary on Bukhari Hadith 3 (First Revelation) — primary reference for L11 research
+**Future Research Ideas:** When writing L11 (First Revelation), Ibn Hajar's commentary on Hadith 3 in Fath al-Bari (Vol. 1) should be the first T3 reference for understanding what classical scholars said about this most important of all narrations.
+
+---
+
+### T3-004 — AL-DHAHABĪ — SIYAR AʿLĀM AL-NUBALĀ
+
+**Arabic Title:** سير أعلام النبلاء
+**English Title:** Siyar Aʿlām al-Nubalā (Lives of the Noble Figures)
+**Author:** Muḥammad ibn Aḥmad al-Dhahabī (673–748 AH / 1274–1348 CE)
+**Death Date:** 748 AH / 1348 CE
+**Publisher (Arabic):** Muʾassasat al-Risālah, Beirut (25 volumes)
+**Publisher (English):** No complete English translation; partial translations for individual biographies
+**PDF Available?:** Yes — shamela.ws; waqfeya.net
+**Physical Copy?:** Arabic at specialist Islamic libraries
+**Shelf Location:** Online Arabic: shamela.ws
+**Tier:** 3
+**Reliability:** The most comprehensive classical biographical dictionary of notable Islamic scholars and figures, written by one of the greatest hadith critics and historians of the Islamic tradition. Al-Dhahabi was extraordinarily rigorous in his narrator assessment — his judgments on rijal (narrator criticism) are among the most authoritative in Islamic scholarship. His biographical entries for the Companions and early scholars are the most detailed and critically assessed available.
+**Primary Usage:** Profile entries (Profiles tab in BookDetail) for Companions, Mothers of the Believers, and scholars who appear in lessons. Al-Dhahabi's biography of Khadijah provides dates, lineage, and critical assessment of various narrations about her. His entries on Companions who will appear in L11+ (Abu Bakr, Umar, Ali, Bilal, etc.) are the standard reference.
+**Secondary Usage:** Cross-referencing biographical data in Ibn Sa'd against al-Dhahabi's more critically assessed entries; understanding which narrations about a figure al-Dhahabi accepts as reliable.
+**When NOT to Use:** Do not cite Siyar as a hadith source — it is a biographical dictionary, not a hadith collection. It is a reference for who figures were and what scholars said about them, not for authenticated prophetic narrations.
+**Lessons Cited:** Available for all lessons; directly relevant for Profile entries from L10 onwards (Khadijah, her family) and for all L11+ Companion profiles.
+**Key Passages:**
+- Vol. 2 — Biography of Khadijah bint Khuwaylid — Profile reference for L10
+- Vol. 3 — Biographies of the Badriyyin (Companions of Badr) — future Volume II reference
+- Vol. 1 — Biography of Abu Bakr al-Siddiq — directly relevant for L11+ narrations
+**Future Research Ideas:** Before writing the Profile entry for any major figure in L11+, check al-Dhahabi's Siyar entry first — it is the most critically assessed classical source for biographical data on Companions and early scholars.
+
+---
+
 ## SOURCES CONSULTED BUT NOT USED
 
 ### Martin Lings — Muhammad: His Life Based on the Earliest Sources
@@ -375,12 +559,45 @@ The following categories of sources are prohibited from use in OUR LEGACY under 
 
 When beginning research for any new lesson, consult sources in this order:
 
-1. **Qur'ān** (T1) — Does the Qur'ān directly address any event in this lesson?
-2. **Bukhārī** (T1) — Does Bukhārī contain an authenticated narration about any event or figure in this lesson?
-3. **Muslim** (T1) — Same check for Muslim.
-4. **Ibn Hishām** (T2) — The primary Sīrah narrative for the event.
-5. **Ibn Saʿd** (T2) — Biographical detail for any named person.
-6. **Al-Ṭabarī** (T2) — Cross-reference and supplementary narrative.
-7. **Al-Bayhaqī** (T2/caution) — Signs and proofs of prophethood narratives only.
-8. **Al-Raḥīq al-Makhtūm** (T3) — Orientation only; trace every claim back to T1/T2 before use.
-9. **Ibn Kathīr** (T3) — Assessment of contested narrations.
+**Step 1 — Quran (T1-001)**
+Does the Quran directly address any event, figure, or virtue in this lesson? (quran.com)
+
+**Step 2 — Sahih al-Bukhari (T1-002)**
+Does Bukhari contain an authenticated narration about any event or figure in this lesson? (sunnah.com/bukhari)
+
+**Step 3 — Sahih Muslim (T1-003)**
+Same check for Muslim. (sunnah.com/muslim)
+
+**Step 4 — Other canonical hadith collections (T1-004 to T1-008)**
+Check Sunan Abi Dawud, Jami al-Tirmidhi, Sunan al-Nasai, Sunan Ibn Majah, Muwatta Malik for relevant narrations — verify grade before use. (sunnah.com)
+
+**Step 5 — Musnad Ahmad (T1-009)**
+Check for narrations unique to Musnad Ahmad — mandatory grade verification via hadithanswers.com or darulhadith.co.za.
+
+**Step 6 — Sirat Ibn Hisham (T2-001)**
+The primary Sirah narrative for the event.
+
+**Step 7 — Ibn Sa'd (T2-003)**
+Biographical detail for any named person.
+
+**Step 8 — Al-Tabari (T2-002)**
+Cross-reference and supplementary narrative.
+
+**Step 9 — Al-Bayhaqi (T2-004)**
+Signs and proofs of prophethood narratives only; use with caution.
+
+**Step 10 — Al-Rahiq al-Makhtum (T3-001)**
+Orientation only; trace every claim back to T1/T2 before use.
+
+**Step 11 — Ibn Kathir (T3-002)**
+Assessment of contested narrations; his hadith grades are useful secondary references.
+
+**Step 12 — Fath al-Bari (T3-003)**
+Clarification of any Bukhari hadith used — especially for understanding meaning and context.
+
+**Step 13 — Siyar A'lam al-Nubala (T3-004)**
+Profile and biographical data for any named Companion or figure.
+
+**Verification (T4)**
+For grade confirmation: hadithanswers.com, darulhadith.co.za, sunnah.com
+For scholarly rulings and context: jamiatsa.org, islamweb.net, darulfatwa.org.au

@@ -150,7 +150,7 @@ When reporting verification results, use this table format:
 | 4 | Chapter 11 unlocked | PASS | — |
 | 5 | "A Home Prepared by Allah" visible | PASS | Found on PartDivider |
 | 6 | Companion loads | PASS | — |
-| 7 | Memory Gem: Bukhārī 3816 | PASS | — |
+| 7 | Memory Gem: Musnad Aḥmad 24864 | PASS | [CORRECTED per ED-012: original entry incorrectly said "Bukhārī 3816". The correct source is Musnad Aḥmad, Ḥadīth 24864. The live app was updated in the ED-012 corrective deploy.] |
 ...
 ```
 

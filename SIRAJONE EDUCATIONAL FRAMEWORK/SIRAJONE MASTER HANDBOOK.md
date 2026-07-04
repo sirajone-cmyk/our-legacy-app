@@ -2,8 +2,9 @@
 # SIRAJONE MASTER HANDBOOK
 
 **Status:** Permanent Reference — Start Here
-**Version:** 1.0
+**Version:** 1.1
 **Date Established:** June 2026
+**Last Updated:** 4 July 2026
 **Project:** OUR LEGACY — The Lives That Shaped History
 
 ---
@@ -59,9 +60,9 @@ The framework does NOT write lessons. It does NOT modify the app. It is document
 
 ## PART 4 — FRAMEWORK FOLDER OVERVIEW
 
-The framework is organized into 22 numbered folders plus this Master Handbook at the root. Each folder contains one or more permanent reference documents.
+The framework is organized into 23 numbered folders (00–22) plus this Master Handbook at the root. Each folder contains one or more permanent reference documents.
 
-**Framework Version:** 1.0 — Frozen 29 June 2026
+**Framework Version:** 1.1 — Frozen 4 July 2026
 
 | Folder | Name | What It Contains |
 |--------|------|-----------------|
@@ -74,20 +75,21 @@ The framework is organized into 22 numbered folders plus this Master Handbook at
 | 05 | Source Hierarchy | Tier 1/2/3 classification of all sources, citation formats, practical rules for using the tier system. |
 | 06 | Authentication Standards | The three-question test, worked examples, the "said" standard, scholarly disagreement protocol, ḥadīth number verification. |
 | 07 | Research Archive | Per-lesson research records — questions raised, sources consulted, narrations accepted/rejected, editorial decisions made. One file per lesson (L1–L10 complete). |
-| 08 | References Library | Two documents: (1) REFERENCES LIBRARY — all sources cited by lesson; (2) SOURCE LIBRARY — permanent research catalogue with full bibliographic data, access instructions, reliability, usage rules, and future research notes for every source. |
-| 09 | Editorial Decisions | The Editorial Decisions Log — every significant editorial decision made, with rationale and consequences. |
+| 08 | References Library | Three documents: (1) REFERENCES LIBRARY — all sources cited by lesson; (2) SOURCE LIBRARY — permanent research catalogue with full bibliographic data; (3) SOURCE VERIFICATION REGISTER — per-citation verification status (ḥadīth numbers, Qurʾānic verses, historical reports). |
+| 09 | Editorial Decisions | The Editorial Decisions Log — every significant editorial decision made (ED-001 through ED-013), with rationale and consequences. |
 | 10 | Prompt Library | Reusable AI prompts for lesson writing, Companion writing, verification, and session context. |
-| 11 | Deployment and Technical Workflow | Two documents: (1) DEPLOYMENT WORKFLOW — the full build/deploy pipeline, script template, service worker system; (2) APPLICATION ARCHITECTURE — React component hierarchy, routing, data flow, localStorage, progress tracking, all app screens. |
+| 11 | Deployment and Technical Workflow | Three documents: (1) DEPLOYMENT WORKFLOW — the full build/deploy pipeline, script template, service worker system; (2) APPLICATION ARCHITECTURE — React component hierarchy, routing, data flow, localStorage, progress tracking; (3) DEPLOYMENT EVIDENCE REGISTER — tamper-proof log of every production deploy (v1–v14). |
 | 12 | Verification and QA | Pre-deploy and post-deploy verification checklists, editorial review checklist, pass/fail reporting format. |
 | 13 | Release History | Every app release, bundle details, issues encountered, verification results, content summary. |
 | 14 | Future Improvements | Logged improvement items (content, feature, technical, documentation) for future consideration. |
 | 15 | Templates | New Lesson Template (5 TypeScript templates for all 5 files that change per lesson). |
-| 16 | Checklists | Lesson Completion Checklist — the 6-layer standard, per-layer checklists, deployment status tracker. |
+| 16 | Checklists | Two documents: (1) LESSON COMPLETION CHECKLIST — the 6-layer standard, per-layer checklists; (2) LESSON MILESTONE TRACKER — 6-layer completion status for all 10 lessons (L1–L10 all ✅ SEALED). |
 | 17 | Examples | Companion Example L10 — a complete worked example of all 9 Companion sections at production quality. |
 | 18 | Backup and Recovery | All 4 archive locations, Permanent Archive Protocol, recovery scenarios, disaster recovery workflow, machine migration procedures, Disaster Recovery Register. |
 | 19 | Version History | Full project phase history, document manifest, framework version numbering, and the FRAMEWORK RELEASE v1.0 official release document. |
 | 20 | Naming Conventions | All naming rules for the project — folders, files, lesson keys, Companion keys, IDs, components, CSS, deploy scripts, commit messages, version numbers, Google Drive, archive files. |
 | 21 | Changelog Rules | How every future change must be documented — required fields, templates for lesson deploys, bug fixes, framework changes, and archive syncs. |
+| 22 | Reference Vault | REFERENCE VAULT — master catalogue of all primary and secondary sources used in OUR LEGACY, organized by tier (Qurʾān, Bukhārī, Muslim, Musnad Aḥmad, Tirmidhī, Ibn Hishām, Bayhaqī, Tier 3, authorial reflections). Single lookup for which sources are used in which lessons. |
 
 ---
 
@@ -239,8 +241,8 @@ The full research standard is in **05 — SOURCE HIERARCHY** and **06 — AUTHEN
 
 **Deploy scripts live in `C:\Dev\SirajOne\OUR_LEGACY_APP` — never in OneDrive.** This is a permanent rule (see 00 — MASTER PRINCIPLES, Principle 8).
 
-The current live SW version: `our-legacy-v12-lesson10`.
-The next SW version (for L11): `our-legacy-v13-lesson11`.
+The current live SW version: `our-legacy-v14-chapter-fix`.
+The next SW version (for L11): `our-legacy-v15-lesson11`.
 
 The full deployment process is in **11 — DEPLOYMENT WORKFLOW**.
 
@@ -298,10 +300,13 @@ The `archive-sync.ps1` script at the root of OneDrive handles the OneDrive-to-De
 
 ### Technical State
 - Live URL: https://sirajone-786.web.app
-- SW Version: our-legacy-v12-lesson10
+- SW Version: our-legacy-v14-chapter-fix
+- Bundle: index-Df5LRBgD.js (git commit: 9d02143)
 - Total pages: 72 (indices 0–71)
 - Progress denominator: 71
 - All 10 Companions live and verified
+- ED-012 correction live (Musnad Aḥmad 24864 confirmed as L10 Memory Gem source)
+- ED-013 correction live (ghost Baḥīrā chapter removed; chapters renumbered 10–29 → 9–28)
 
 ---
 
@@ -332,12 +337,17 @@ Key content: Cave Ḥirāʾ, the embrace, the first five verses, Khadījah's res
 ## PART 15 — FRAMEWORK VERSION INFORMATION
 
 **SIRAJONE EDUCATIONAL FRAMEWORK**
-Version: 1.0 — FROZEN
-Release Date: 29 June 2026
+Version: 1.1 — FROZEN
+Release Date: 4 July 2026 (v1.0: 29 June 2026)
 
-**What Version 1.0 Contains:**
+**What Version 1.1 Contains:**
+- 23 numbered folders (00–22) + ROOT
+- 41 documents (including this Master Handbook)
+- All v1.0 content plus: Reference Vault (folder 22), Deployment Evidence Register, Source Verification Register, Lesson Milestone Tracker; ED-013 documented; all version registers updated
+
+**What Version 1.0 Contained (for reference):**
 - 22 numbered folders (00–21)
-- 37 documents (including this Master Handbook)
+- 37 documents
 - Covering: educational philosophy, writing standards, lesson architecture, Companion framework, source hierarchy, authentication standards, research archives (L1–L10), references library, source library, editorial decisions, prompt library, deployment workflow, application architecture, verification, release history, future improvements, templates, checklists, examples, backup/recovery, version history, naming conventions, and changelog rules
 
 **Official Release Document:** See **19 — FRAMEWORK RELEASE v1.0.md**

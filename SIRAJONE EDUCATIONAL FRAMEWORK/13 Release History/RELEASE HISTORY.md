@@ -67,7 +67,7 @@ Each release entry records:
 - Segment 2: She Chose Him — Virtue: Ḥikmah (Wisdom) — Surah al-Rūm 30:21
 - Segment 3: The Marriage — Virtue: Wafāʾ (Faithfulness) — Surah al-Baqarah 2:187
 - Segment 4: The Years Before the Dawn — Virtue: Thabāt (Steadfastness) — Surah al-Ḍuḥā 93:6–8
-- Memory Gem: Ṣaḥīḥ al-Bukhārī Ḥadīth 3816 (the Prophet's statement about Khadījah)
+- Memory Gem: ~~Ṣaḥīḥ al-Bukhārī Ḥadīth 3816~~ → **Musnad Aḥmad, Ḥadīth 24864** (corrected per ED-012, 29 June 2026 — original deploy shipped with the wrong citation; corrected in the ED-012 corrective deploy)
 - nextLessonPreview: "One night in the year 610 CE, in that same cave, he found out..."
 
 ---
@@ -94,11 +94,104 @@ Each release entry records:
 
 ---
 
+### Release v13-citation-fix — ED-012 Corrective Deploy
+**Date:** 4 July 2026  
+**SW Cache Name:** `our-legacy-v13-citation-fix`  
+**Bundle:** `index-ZYobQEZ4.js` (778,279 bytes approx.)  
+**Git Commit:** `191b7f8` — `fix(citation): ED-012 corrective deploy -- L10 Memory Gem corrected to Musnad Ahmad 24864`  
+**Full commit range:** `5cc1661..191b7f8 main -> main`  
+**Deploy Script:** `ed012-citation-fix-deploy.ps1` at C:\Dev\SirajOne\OUR_LEGACY_APP  
+
+**Type:** Corrective deploy — no new content  
+**Trigger:** Critical citation error (ED-012) — L10 Memory Gem incorrectly attributed to Ṣaḥīḥ al-Bukhārī, Ḥadīth 3816
+
+**What was changed:**
+- `lessonEnrichmentData.ts`: L10 Memory Gem source corrected from "Ṣaḥīḥ al-Bukhārī, Ḥadīth 3816" to "Musnad Aḥmad, Ḥadīth 24864"
+- `lessonEnrichmentData.ts`: quickReview answer updated with Bukhārī 3818 as cross-reference
+- `sw.js`: bumped from `our-legacy-v12-lesson10` to `our-legacy-v13-citation-fix`
+
+**No content added.** No page count change. Progress denominator unchanged (71).
+
+**Verification Result:** PASSED
+- Live Memory Gem confirmed showing "Musnad Aḥmad, Ḥadīth 24864"
+- "Bukhārī 3816" attribution confirmed absent from live Memory Gem
+- New bundle hash `ZYobQEZ4` confirmed serving
+
+**Framework documents corrected alongside this deploy:**
+1. 02 Writing Standards / WRITING STANDARDS.md
+2. 03 Lesson Architecture / PROFILES MAPS REFERENCES GUIDE.md
+3. 04 Companion Framework / COMPANION FRAMEWORK.md
+4. 08 References Library / REFERENCES LIBRARY.md
+5. 10 Prompt Library / PROMPT LIBRARY.md
+6. 12 Verification and QA / VERIFICATION CHECKLIST.md
+7. 13 Release History / RELEASE HISTORY.md (this file)
+
+See **09 — EDITORIAL DECISIONS LOG, ED-012** for full record.
+
+---
+
+### Release v14-chapter-fix — Ghost Chapter Removal (ED-013)
+**Date:** 4 July 2026  
+**SW Cache Name:** `our-legacy-v14-chapter-fix`  
+**Bundle:** `index-Df5LRBgD.js` (778,095 bytes)  
+**Git Commit:** `9d02143` — `fix(chapters): remove ghost Bahira chapter entry -- was showing Soon with no pageIndex, renumbered chapters 10-30 to 9-29`  
+**Full commit range:** `191b7f8..9d02143 main -> main`  
+**Deploy Script:** `bahira-chapter-fix-deploy.ps1` at C:\Dev\SirajOne\OUR_LEGACY_APP  
+
+**Type:** Bug fix deploy — no new content  
+**Trigger:** Chapter 9 "Baḥīrā the Monk" showing "Soon" badge permanently (ED-013)
+
+**Root Cause:** Ghost `ChapterEntry` in `SIRAH_CHAPTERS` array had no `pageIndex` property. Unlock logic `const isLocked = chapter.pageIndex === undefined` evaluated true permanently. No standalone Baḥīrā lesson exists — Baḥīrā content is embedded in Lesson 8 pages 50–56.
+
+**What was changed:**
+- `BookDetail.tsx`: Removed ghost entry `{ number: 9, title: "Baḥīrā the Monk", ... }` (6 lines)
+- `BookDetail.tsx`: Renumbered chapters 10→9 through 30→29 (21 display number changes)
+- `sw.js`: bumped from `our-legacy-v13-citation-fix` to `our-legacy-v14-chapter-fix`
+
+**No content added.** Reader content unchanged. Companions unchanged. All `pageIndex` values unchanged. Progress denominator unchanged (71).
+
+**Chapter state after fix:**
+- Ch 9: Ḥilf al-Fuḍūl — pageIndex: 57 (previously Ch 10)
+- Ch 10: Marriage to Khadījah ؓ — pageIndex: 65 (previously Ch 11)
+- Ch 11: Rebuilding of the Kaʿbah — (no pageIndex, not yet written)
+
+**Verification Result:** PASSED
+- `number:9` confirmed = "Ḥilf al-Fuḍūl" with `pageIndex:57` in live bundle
+- Ghost "Baḥīrā the Monk" confirmed absent from bundle
+- "the Monk" phrase in bundle = Timeline milestone only (expected content)
+- SW cache `our-legacy-v14-chapter-fix` confirmed active
+
+See **09 — EDITORIAL DECISIONS LOG, ED-013** for full record.
+
+---
+
+### Framework Release v1.1 — v1.1 Freeze (Non-App Release)
+**Date:** 4 July 2026  
+**Type:** Framework documentation update — no app deploy required  
+**Framework Version:** v1.1  
+
+**What was added:**
+- New folder 22: REFERENCE VAULT (master source catalogue)
+- New document: 11 — DEPLOYMENT EVIDENCE REGISTER (tamper-proof deploy log v1–v14)
+- New document: 08 — SOURCE VERIFICATION REGISTER (per-citation verification status)
+- New document: 16 — LESSON MILESTONE TRACKER (6-layer completion tracker L1–L10)
+- ED-013 added to 09 — EDITORIAL DECISIONS LOG (ghost chapter removal)
+- VERSION HISTORY updated: Phase 7 added
+- MASTER HANDBOOK updated: version v1.1, folder 22 added, SW version corrected
+- SOURCE LIBRARY: verified current (no new entries needed for v1.1 scope)
+- ZIP snapshot: `SirajOne_Educational_Framework_v1.1_2026-07-04.zip`
+
+**App state:** Unchanged from v14-chapter-fix.
+**Framework completeness:** 100% for v1.1 scope.
+**Official release document:** See **19 — FRAMEWORK RELEASE v1.0.md** (v1.1 appended below).
+
+---
+
 ## UPCOMING RELEASES (PLANNED)
 
-### Release v13-lesson11 — Lesson 11 (First Revelation)
+### Release v15-lesson11 — Lesson 11 (First Revelation)
 **Status:** Not yet written  
-**SW Cache Name (planned):** `our-legacy-v13-lesson11`  
+**SW Cache Name (planned):** `our-legacy-v15-lesson11`  
 **Planned Content:**
 - The First Revelation in Cave Ḥirāʾ
 - Bukhārī 3 (ʿĀʾishah's narration) as the primary source

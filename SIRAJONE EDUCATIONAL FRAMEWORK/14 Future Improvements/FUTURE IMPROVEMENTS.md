@@ -80,10 +80,38 @@ This document records improvements, features, and enhancements that have been id
 ## CATEGORY D — DOCUMENTATION IMPROVEMENTS
 
 ### D1 — Per-Lesson Research Archives (L2–L9)
-Identified also under A1. Creating these archives is one of the highest-priority documentation tasks remaining.
+**Status:** COMPLETE as of v1.0. All 10 Research Archives written and archived.
 
 ### D2 — Companion Examples Gallery
 **Needed:** A document in folder 17 (Examples) showing complete worked examples of all 9 Companion sections for L9 and L10 as reference models.
 
 ### D3 — Lesson Writing Walkthrough
 **Needed:** A step-by-step guide in folder 15 (Templates) showing exactly how to write a new lesson from first draft to deployed content.
+
+---
+
+## CATEGORY E — FRAMEWORK IMPROVEMENTS (v1.1 ITEMS)
+
+### E1 — Folder 22: Deployment Evidence Archive
+**Proposed at:** v1.0 freeze (29 June 2026)
+**Needed:** Create a new folder `22 Deployment Evidence/` with subfolders:
+- Videos/ — Screen recordings of deployment sessions
+- Screenshots/ — Key verification screenshots
+- Terminal Logs/ — Saved PowerShell output (.txt) from each deploy
+- Verification Reports/ — Completed 12-item checklist per lesson
+- Release Certificates/ — Official record per deploy
+
+**Searchable deployment log format (to add for each release):**
+```
+Lesson: [N]
+Version: v[X]
+Date: YYYY-MM-DD
+Commit: [hash]
+Firebase: Success/Fail
+TypeScript: 0 errors / [N] errors
+Verification: 12/12 passed
+```
+
+**Why:** Video recordings are not searchable. A structured text log alongside video provides both evidence and searchability. The RELEASE HISTORY.md already captures much of this; this folder extends it with raw evidence files.
+
+**Priority:** First task in v1.1 framework update, before Lesson 11 content is written.

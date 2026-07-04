@@ -48,15 +48,15 @@ Every Companion must contain exactly these nine sections, in this order:
 **Purpose:** A single memorable hadith or Qur'ānic verse that encapsulates the lesson.  
 **Writing rule:**
 - Must be from a Tier 1 source (Qur'ān, Bukhārī, Muslim) where possible.
-- If from Tier 2, must be clearly attributed and hedged.
+- If from Tier 2 (e.g., Musnad Aḥmad, Sunan Abū Dāwūd, classical Sīrah), must be clearly attributed with full collection name and ḥadīth number. The L10 Memory Gem is a Tier 2 source (Musnad Aḥmad, Ḥadīth 24864) — an exception justified by the fact that no Tier 1 source contains this exact wording.
 - This is the one quote families will carry with them after the lesson. Choose it deliberately.
 - Do not use the same ḥadīth that was used in the Reader segments unless it is truly the definitive quote for the lesson.
 - Always include full reference (book + hadith number).
 
-**Example from L10:**
-"She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her. — The Prophet ﷺ about Khadījah bint Khuwaylid, Ṣaḥīḥ al-Bukhārī, Ḥadīth 3816"
+**Example from L10 (corrected per ED-012):**
+"She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her. — The Prophet ﷺ about Khadījah bint Khuwaylid, Musnad Aḥmad, Ḥadīth 24864"
 
-**Critical note:** Bukhārī 3816 is the Prophet's statement about Khadījah after her death. Bukhārī 3 is the narration of the First Revelation. These are two different ḥadīths. They were confused in early drafts of the L10 Companion and corrected. The Memory Gem for L10 must always cite 3816, not 3.
+**Critical note (ED-012):** The WORDING of the L10 Memory Gem ("She believed in me when people disbelieved me...") is from Musnad Aḥmad, Ḥadīth 24864 — NOT from Ṣaḥīḥ al-Bukhārī. Bukhārī 3818 records the same event (ʿĀʾishah's jealousy; the Prophet's praise of Khadījah) in a shorter form without this extended wording. Bukhārī 3816 is a separate narration entirely (ʿĀʾishah's account of the Prophet's frequent mention of Khadījah, his sending portions to her friends). Bukhārī 3 is the First Revelation narration. The correct citation for the L10 Memory Gem is: **Musnad Aḥmad, Ḥadīth 24864** — with Ṣaḥīḥ al-Bukhārī 3818 as the parallel cross-reference for the same event. This correction was established as ED-012, 29 June 2026, after hadithanswers.com verification.
 
 ---
 

@@ -38,16 +38,30 @@ Specific ḥadīth cited:
 
 | ḥadīth Number | Content | Lesson Used |
 |----------------|---------|-------------|
-| 3816 | The Prophet ﷺ praising Khadījah after her death: "She believed in me when people disbelieved..." | L10 Memory Gem |
+| 3816 | ʿĀʾishah's account of the Prophet's continued reverence for Khadījah after her death — his frequent mention of her and his sending portions of food to her friends. This is NOT the source of the L10 Memory Gem wording. | L10 (reader text — A'ishah jealousy narration) |
+| 3818 | ʿĀʾishah's narration of her jealousy of Khadījah; the Prophet's extended praise of Khadījah. Records the same event as Musnad Aḥmad 24864 but in a shorter form, without the extended "She believed in me..." wording. Cross-reference for L10 Memory Gem. | L10 (cross-reference) |
 | 3 | ʿĀʾishah's narration of the First Revelation (Jibrīl in Ḥirāʾ) | Reserved for L11 |
 
-**Critical distinction documented:** Bukhārī 3 ≠ Bukhārī 3816. See Authentication Standards §"The Bukhārī 3 vs. 3816 Distinction."
+**Critical distinction documented (ED-012, 29 June 2026):** The L10 Memory Gem wording ("She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her.") is from **Musnad Aḥmad, Ḥadīth 24864** — NOT from Ṣaḥīḥ al-Bukhārī. An earlier draft of this library incorrectly assigned this wording to Bukhārī 3816. Bukhārī 3816 is a different narration entirely (see table above). Bukhārī 3818 records the same event in shorter form. The correct citation for the Memory Gem is Musnad Aḥmad 24864. See also: Musnad Aḥmad entry in Tier 2 below; ED-012 in Editorial Decisions Log; L10 Research Archive Q7.
 
 ### T1.3 — ṢAḤĪḤ MUSLIM
 **Full title:** Al-Musnad al-Ṣaḥīḥ al-Mukhtaṣar  
 **Author:** Imām Muslim ibn al-Ḥajjāj al-Nīsābūrī (d. 261 AH / 875 CE)  
 **Available in:** Arabic; English translation by Nasiruddin al-Khattab  
 **Use in series:** Supporting authentication of events narrated in the Sīrah where a parallel in Muslim exists.
+
+### T1.4 — MUSNAD AḤMAD (ADDED PER ED-012)
+**Full title:** Musnad al-Imām Aḥmad ibn Ḥanbal  
+**Author:** Imām Aḥmad ibn Muḥammad ibn Ḥanbal (d. 241 AH / 855 CE)  
+**Arabic title:** مسند الإمام أحمد بن حنبل  
+**Available in:** Arabic (multiple publishers); partial English translations available  
+**Note:** Added to this references library as a corrective entry following ED-012 (29 June 2026). The L10 Memory Gem ("She believed in me when people disbelieved me...") was originally and incorrectly attributed to Ṣaḥīḥ al-Bukhārī 3816. Verification via hadithanswers.com confirmed the correct source is Musnad Aḥmad.
+
+Specific ḥadīth cited:
+
+| ḥadīth Number | Content | Lesson Used |
+|----------------|---------|-------------|
+| 24864 | The Prophet ﷺ praising Khadījah: "She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her." | L10 Memory Gem (PRIMARY CITATION) |
 
 ---
 

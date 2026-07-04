@@ -143,11 +143,28 @@ This document tracks the major milestones in the OUR LEGACY project, from incept
 
 ---
 
-## PHASE 6 — VERSION 1.0 FREEZE (CURRENT — COMPLETE)
+## PHASE 6 — VERSION 1.0 FREEZE
 
 **Milestone:** Official v1.0 freeze, final documentation, 4-location backup
 **Date:** 29 June 2026
-**Status:** COMPLETE — FROZEN
+**Status:** v0.9 — AUDITED, CORRECTIONS REQUIRED AND APPLIED — awaiting corrective redeploy before final freeze
+
+**Source Audit Result (29 June 2026):**
+A source verification audit using Quran.com, Hadith Answers, and Shamela identified one critical error:
+- Bukhārī 3816 was incorrectly cited as the source for "She believed in me when people disbelieved..." — the correct source is Musnad Aḥmad.
+- All Qur'ān references: CORRECT
+- Bukhārī 3 (First Revelation): CORRECT
+- Ṣaḥīḥ Muslim references: need exact citations added
+- Ibn Hishām events: acceptable, but must be labelled as historical reports
+
+**Corrections applied to:**
+- apps/web/src/data/lessonEnrichmentData.ts (live app — needs redeploy)
+- 07 Research Archive/LESSON 10 RESEARCH ARCHIVE.md (Q7 corrected)
+- 08 References Library/SOURCE LIBRARY.md (T1-002 Bukhārī entry corrected)
+- 17 Examples/COMPANION EXAMPLE L10.md (Memory Gem corrected)
+- 09 Editorial Decisions/EDITORIAL DECISIONS LOG.md (ED-012 added)
+
+**Remaining action before v1.0 freeze:** Run corrective deploy (fix-source-citation.ps1) to push corrected lessonEnrichmentData.ts to the live app at sirajone-786.web.app.
 
 **Documents added in Phase 6:**
 
@@ -171,6 +188,42 @@ This document tracks the major milestones in the OUR LEGACY project, from incept
 
 ---
 
+## PHASE 7 — FRAMEWORK v1.1 FREEZE AND CORRECTIVE DEPLOYS
+
+**Milestone:** Two corrective app deploys (ED-012, ED-013) + Framework v1.1 documentation update  
+**Date:** 4 July 2026  
+**Status:** COMPLETE
+
+### Corrective Deploys (App)
+
+**v13-citation-fix (ED-012):**
+The L10 Memory Gem was found to cite Ṣaḥīḥ al-Bukhārī 3816 incorrectly. The correct source is Musnad Aḥmad, Ḥadīth 24864. A corrective deploy was written and executed. Git commit: `191b7f8`. Bundle: `index-ZYobQEZ4.js`.
+
+**v14-chapter-fix (ED-013):**
+A ghost chapter entry "Baḥīrā the Monk" in `BookDetail.tsx` had no `pageIndex` property, causing it to show "Soon" permanently. No standalone Baḥīrā lesson exists — the content is in L8. The ghost entry was removed and chapters 10–29 were renumbered to 9–28. Git commit: `9d02143`. Bundle: `index-Df5LRBgD.js`.
+
+### Framework Documents Added in Phase 7
+
+| Document | Folder | Purpose |
+|----------|--------|---------|
+| REFERENCE VAULT.md | 22 (new folder) | Master catalogue of all primary and secondary sources used across L1–L10 |
+| DEPLOYMENT EVIDENCE REGISTER.md | 11 | Tamper-proof permanent record of every production deploy (v1–v14) |
+| SOURCE VERIFICATION REGISTER.md | 08 | Per-citation verification status for every ḥadīth number, verse, and historical report |
+| LESSON MILESTONE TRACKER.md | 16 | 6-layer completion tracker for all 10 lessons (all ✅ SEALED as of Phase 7) |
+
+### Framework Documents Updated in Phase 7
+
+- **09 — EDITORIAL DECISIONS LOG:** ED-013 added (ghost chapter removal)
+- **13 — RELEASE HISTORY:** v13-citation-fix, v14-chapter-fix, Framework v1.1 entries added
+- **19 — VERSION HISTORY (this file):** Phase 7 added
+- **SIRAJONE MASTER HANDBOOK:** Version updated to v1.1; folder 22 added; SW version corrected; document count updated
+
+### Framework Folder Count After Phase 7
+- **23 folders** (00–22 numbered + ROOT)
+- **41 documents** (37 from v1.0 + 4 new in Phase 7)
+
+---
+
 ## FRAMEWORK VERSION NUMBERING
 
 The SIRAJONE EDUCATIONAL FRAMEWORK uses semantic versioning:
@@ -178,24 +231,24 @@ The SIRAJONE EDUCATIONAL FRAMEWORK uses semantic versioning:
 | Version | Date | Status | Description |
 |---------|------|--------|-------------|
 | v1.0 | 29 June 2026 | FROZEN | First formal release — 22 folders, 37 documents, all 10 lessons documented |
-| v1.1 | TBD | Planned | First update after Lesson 11 deploy |
+| v1.1 | 4 July 2026 | FROZEN | Phase 7 update — 23 folders, 41 documents; corrective deploys v13 and v14 documented |
 | v2.0 | TBD | Future | Volume I complete (~30 lessons) |
 | v3.0 | TBD | Future | Volume II begins (Companions series) |
 
-**Current framework version: v1.0 (FROZEN)**
-**Official release document:** See FRAMEWORK RELEASE v1.0.md (this folder)
+**Current framework version: v1.1 (FROZEN — 4 July 2026)**
+**Official release document:** See FRAMEWORK RELEASE v1.0.md (this folder) — v1.1 appended below
 **How to make changes:** See 21 — CHANGELOG RULES
 
 ---
 
 ## WHAT COMES NEXT
 
-Version 1.0 is frozen. The next work is Lesson 11 — The First Revelation.
+Version 1.1 is frozen. The next work is Lesson 11 — The First Revelation.
 
 **Lesson 11 plan:**
 - Primary source: Ṣaḥīḥ al-Bukhārī Ḥadīth 3 (ʿĀʾishah's narration)
 - Key content: Cave Ḥirāʾ, the embrace, Sūrat al-ʿAlaq (first 5 verses), Khadījah's response ("Wallāhi, lā yukhzīka Allāhu abadan"), Waraqah ibn Nawfal's recognition, the fatrah (gap before second Revelation)
-- SW version: `our-legacy-v13-lesson11`
-- Framework version after L11: v1.1
+- SW version: `our-legacy-v15-lesson11`
+- Framework version after L11: v1.2 (minor) or determined at time of freeze
 
 The framework archive is now the permanent operating manual for the project. It is referenced before each new lesson begins and updated with each deploy as v1.1, v1.2, etc.
