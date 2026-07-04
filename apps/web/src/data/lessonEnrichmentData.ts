@@ -4249,6 +4249,323 @@ const lesson10: LessonEnrichment = {
   },
 };
 
+
+const lesson11: LessonEnrichment = {
+  bookId: "sirah_journey",
+  partNumber: 11,
+  lessonTitle: "The Wisdom of Al-Amin -- The Rebuilding of the Ka'bah",
+
+  // -- Meta ------------------------------------------------------------------
+
+  estimatedReadingTime: {
+    readingMinutes: 38,
+    studyMinutes: 20,
+  },
+
+  recommendedUse: ["individual", "family", "classroom", "madrasa"],
+
+  // -- Opening ---------------------------------------------------------------
+
+  whyThisMattersToday:
+    "In an age where conflicts escalate because no one is willing to yield, and where wisdom is confused with either passivity or cleverness, this lesson presents a different understanding of both strength and restraint. The Prophet ﷺ at thirty-five resolved a conflict that was days away from civil war -- not through force, authority, or eloquence, but through a creative act of selfless wisdom that allowed every party to win. Then, for the rest of his life, he carried the knowledge that the Ka'bah was not on its complete Ibrahimic dimensions -- and chose not to correct it, because the moment was not right. This lesson teaches one of the most difficult virtues in the Islamic character: the wisdom to know that being right is not always sufficient reason to act. Hikmah is not cleverness. It is the long, patient, principled vision that accounts both for what is correct and for what the moment can bear.",
+
+  memoryGem:
+    "Were your people not so recently returned from kufr, I would have demolished the Ka'bah and rebuilt it on the foundations of Ibrahim -- for the Quraysh had reduced its area when they built it. -- The Prophet ﷺ to A'ishah bint Abi Bakr (may Allah be pleased with her), Sahih al-Bukhari 1583 / Sahih Muslim 1333a",
+
+  oneMinuteSummary:
+    "The Prophet was approximately thirty-five years old when a fire and subsequent flooding left the Ka'bah structurally weakened. The Quraysh decided to rebuild it, and imposed a strict condition: only earnings from lawful sources would be used. This noble principle had a consequence -- the semicircular area known as the Hijr, which stood on the original Ibrahimic foundations, was left outside the rebuilt walls because the funds ran short. When the rebuilding reached the level of the Black Stone, a crisis erupted: every tribe demanded the honour of placing the sacred stone in position. Over four to five days, tensions escalated to the point where some groups mixed blood in a basin and plunged their hands in as a war oath. An elder named Abu Umayyah ibn Mughirah proposed a resolution: let the first man to enter through the Sanctuary gate decide. The first man to enter was Muhammad ibn Abdillah -- al-Amin, the Trustworthy -- already known across Makkah for a lifetime of honest conduct. He asked for a cloth, placed the Black Stone on it, and had a representative from each tribe hold a corner. Then, with his own hands, he placed the Stone in its position. Every tribe participated; no tribe was diminished; no blood was shed. Years later, when A'ishah asked the Prophet why the Hijr was outside the Ka'bah, he replied with one of the most striking statements in the Sirah: he would have demolished it and rebuilt it on Ibrahim's exact foundations -- but chose not to, because the people were too newly out of kufr for such a change. He knew the right thing. He had the authority to do it. He chose not to. This conversation is preserved in Sahih al-Bukhari 1583 and Sahih Muslim 1333a.",
+
+  // -- Content ---------------------------------------------------------------
+
+  keyFacts: [
+    {
+      topic: "The Prophet's age at the Ka'bah rebuilding",
+      information:
+        "Approximately thirty-five years old, according to the classical Sirah (Sirat Ibn Hisham). This is five years before the first revelation, which came when he was forty. The rebuilding of the Ka'bah is the last major public event in the Prophet's pre-prophetic adulthood.",
+    },
+    {
+      topic: "The cause of the rebuilding",
+      information:
+        "A fire that broke out near the Ka'bah and a subsequent flood that swept through the valley of Makkah damaged the structure to the point where the Quraysh decided a complete rebuild was necessary. Sirah narrations mention that a woman burning incense near the Ka'bah may have caused the fire, which spread to its wooden roof. The flooding worsened the structural damage.",
+    },
+    {
+      topic: "The halal-money rule",
+      information:
+        "The Quraysh agreed that only earnings from lawful sources would be used in the Ka'bah's construction -- no money from usury (riba), no earnings from prostitution, and no wealth taken through oppression or injustice. This principle is preserved in Sirat Ibn Hisham and is Widely Accepted across Sirah scholarship.",
+    },
+    {
+      topic: "The Hijr and the Ibrahimic shortfall",
+      information:
+        "Because the halal-money rule left the Quraysh short of funds, the semicircular area to the northwest of the Ka'bah -- known as the Hijr (or Hatim) -- was left outside the rebuilt walls. This area stands on the original foundations of the Ka'bah as built by Ibrahim and Ismail alayhima us-salam. The Prophet confirmed this explicitly to A'ishah: 'for the Quraysh had reduced its area when they built it' (Sahih Muslim 1333a).",
+    },
+    {
+      topic: "The Black Stone dispute",
+      information:
+        "When the rebuilding reached the level of the Black Stone (al-Hajar al-Aswad), the four major tribal divisions of Quraysh each demanded the exclusive honour of returning it to its position. The dispute lasted four to five days and reached the point where some groups mixed blood in a basin and swore a war oath over it. Civil conflict among the Quraysh appeared imminent.",
+    },
+    {
+      topic: "Abu Umayyah's proposal",
+      information:
+        "Abu Umayyah ibn Mughirah al-Makhzumi -- described in the classical Sirah as the oldest or most respected elder present -- proposed a resolution: whoever entered through the Banu Shaybah gate first the following morning would be the arbiter. All parties agreed. The first man to enter was Muhammad ibn Abdillah. Every tribe accepted his arbitration immediately.",
+    },
+    {
+      topic: "The timing of the Memory Gem",
+      information:
+        "The conversation between the Prophet and A'ishah about the Hijr took place during the Madinan period of the Prophet's life -- years after the rebuilding and after A'ishah had joined his household. A'ishah, who was born after the Ka'bah rebuilding, asked the Prophet about the Hijr. His reply reveals that he had carried the knowledge of the Ka'bah's incomplete dimensions throughout his prophetic life and had consciously decided not to correct it.",
+    },
+  ],
+
+  whatWeLearn: [
+    {
+      event: "The halal-money rule resulting in the Hijr being left outside",
+      lesson:
+        "Wara' -- scrupulousness about lawful earnings -- sometimes requires accepting a smaller result than what is possible. The Quraysh's principle was correct. But it had a real consequence: the Ka'bah was built on reduced dimensions. The Islamic model of financial ethics teaches that the method of earning matters as much as the amount earned -- even when the purpose is sacred.",
+    },
+    {
+      event: "The Black Stone dispute resolved by the Prophet",
+      lesson:
+        "Hikmah -- wisdom -- finds solutions that transcend the original conflict. Every tribe wanted to win. The Prophet found a solution in which every tribe participated without any tribe being diminished. This is a higher level of problem-solving than declaring a victor. Wisdom, when it is operating fully, looks for the arrangement in which everyone emerges with dignity.",
+    },
+    {
+      event: "The Prophet being chosen as the first man through the gate",
+      lesson:
+        "Amanah -- trustworthiness -- means that your reputation arrives before you do. The Prophet was not chosen because he campaigned for the role or argued his case. He was chosen because when every tribe agreed to accept whoever walked through the gate, and the first man through was al-Amin, every tribe accepted immediately. A lifetime of honest conduct had built a reputation that resolved a crisis before a word was spoken.",
+    },
+    {
+      event: "The Prophet knowing the right thing but choosing not to act on it",
+      lesson:
+        "Hikmah at its highest is the wisdom to know when the right action is not the right moment. The Prophet knew the Ka'bah should be rebuilt on Ibrahimic dimensions. He had the religious authority and, after the conquest of Makkah, the political capacity to do it. He chose not to -- because the community's faith was new and the disruption would cost more than the gain. Knowing what is right and knowing when the conditions allow that right to be realised are two separate kinds of knowledge. Both are required.",
+    },
+    {
+      event: "A'ishah narrating the Memory Gem",
+      lesson:
+        "The hadith is narrated by A'ishah -- which means the Prophet shared this decision, his reasoning, and his restraint with his household in private conversation. He did not broadcast it. He did not seek recognition for the wisdom he had exercised decades earlier. He explained it when asked. This is the character of one who acts from principle and not from a desire for credit.",
+    },
+  ],
+
+  whyDidAllahAllowThis: {
+    question:
+      "Why did Allah arrange for the Prophet -- a man who had received no revelation, held no religious authority, and was not yet a prophet -- to be the one chosen to resolve the Black Stone dispute? Why not a tribal elder, a chief, or a religious figure of the Quraysh?",
+    reflection:
+      "Because Makkah needed to witness the character before it received the message. When Jibrail descended in the cave of Hira five years later, the people of Makkah did not need to ask what kind of man was claiming to receive divine revelation -- they had already seen him. They had seen him walk through the Sanctuary gate and be trusted, immediately and unanimously, by every tribe in the city. Al-Amin was not a title invented for the moment of the Black Stone. It was the accumulation of decades of consistent, honest, dignified conduct. Allah arranged that this quality -- this trustworthiness, this capacity for wisdom beyond personal interest -- be demonstrated publicly, before a watching city, before revelation began. The Sirah is not only a biography of a prophet. It is a record of how Allah prepared both the man and the world for what was coming.",
+    quranicConnection: {
+      arabic:
+        "إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِي بِبَكَّةَ مُبَارَكًا وَهُدؑى لِّلْعَالَمِينَ",
+      translation:
+        "Indeed, the first House [of worship] established for mankind was that at Makkah -- blessed and a guidance for the worlds.",
+      reference: "Surah Aal Imran, 3:96",
+    },
+  },
+
+  familyDiscussion: [
+    {
+      question:
+        "The Quraysh made a rule: only halal earnings could go into rebuilding the Ka'bah. This meant the Ka'bah ended up smaller than its Ibrahimic foundations -- the Hijr was left outside. Was the Quraysh right to keep that rule, even with that consequence? Have you ever made a principled decision that cost you something? Was it worth it?",
+      hint:
+        "Guide the conversation toward the idea that the integrity of the method matters -- not just the result. With younger children: 'If you were building something for Allah, would you use money that came from something haram? Even if it would make the building bigger and more beautiful?'",
+    },
+    {
+      question:
+        "The Prophet did not raise his hand, campaign for the role, or argue that he should decide. He simply walked in as the first man through the gate -- and every tribe accepted his decision immediately because of who he already was. What does this tell us about how reputation works? And what are we building, through our ordinary daily choices, in terms of how others see us?",
+      hint:
+        "Trust is built in ordinary, unsupervised moments -- not in crisis moments. Ask: 'What do the people who know us well trust us with? And is that the same as what we would want to be trusted with?'",
+    },
+    {
+      question:
+        "The Prophet told A'ishah that he would have rebuilt the Ka'bah on its Ibrahimic foundations -- but chose not to, because the people were too newly out of kufr for such a change. He knew the right thing. He had the authority. He chose to wait. Can you think of a time when you knew the right thing but chose to wait -- because the timing or the conditions were not right? What made you wait?",
+      hint:
+        "This is a question about the difference between knowing what is right and knowing when to act. For adults, this might connect to difficult conversations, professional decisions, or family situations. For younger children: 'Have you ever wanted to say something or do something but decided to wait? Why?'",
+    },
+    {
+      question:
+        "The Prophet shared his reasoning about the Hijr with A'ishah privately -- only when she asked. He had exercised this restraint for years without announcing it or seeking recognition for it. What does this tell us about the relationship between doing what is right and seeking credit for it?",
+      hint:
+        "The deepest wisdom operates quietly. Ask: 'Is there something you did -- or chose not to do -- because it was right, that you never told anyone about? How did that feel?'",
+    },
+  ],
+
+  familyApplication:
+    "This week, practise the wisdom of restraint in one area of your life. Identify a situation -- at home, at school, or with others -- where you know what the right thing to do is, but where the timing, the conditions, or the readiness of others may not yet be right. Do not act impulsively. Sit with the knowledge of what is right and ask: is now the moment, or is now the time to prepare the ground? At the end of the week, share with your family -- not necessarily what you decided to do, but how it felt to hold the tension between knowing what is right and choosing the right moment.",
+
+  quickReview: [
+    {
+      question: "How old was the Prophet when the Ka'bah was rebuilt?",
+      answer:
+        "Approximately thirty-five years old -- five years before the first revelation, according to the classical Sirah.",
+    },
+    {
+      question: "Why did the Quraysh leave the Hijr outside the Ka'bah's rebuilt walls?",
+      answer:
+        "Because of a principled rule that only halal earnings could be used in the construction. The rule left them short of funds, and rather than compromise the principle, they built the Ka'bah on reduced dimensions -- leaving the Hijr, which sits on the original Ibrahimic foundations, outside the wall.",
+    },
+    {
+      question: "What was the Black Stone dispute, and why was it serious?",
+      answer:
+        "When the rebuilding reached the level of the Black Stone, every tribe of Quraysh demanded the exclusive honour of placing it. The dispute lasted several days. Some groups swore a blood oath to fight for the right. Civil war among the Quraysh was close.",
+    },
+    {
+      question: "What was Abu Umayyah's proposal, and who accepted it?",
+      answer:
+        "Abu Umayyah ibn Mughirah proposed that the first man to enter through the Sanctuary gate would serve as the arbiter. All the tribal leaders agreed. The first man to enter was Muhammad ibn Abdillah -- al-Amin.",
+    },
+    {
+      question: "What was the Prophet's solution when he was chosen as the arbiter?",
+      answer:
+        "He asked for a cloth, placed the Black Stone on it, and had a representative of each tribe hold a corner. All tribes together carried the Stone to the wall. The Prophet then placed it in position with his own hands -- every tribe participated and no tribe was diminished.",
+    },
+    {
+      question: "What did the Prophet say to A'ishah about the Hijr? Where is this narrated?",
+      answer:
+        "He told her: 'Were your people not so recently returned from kufr, I would have demolished the Ka'bah and rebuilt it on the foundations of Ibrahim -- for the Quraysh had reduced its area.' This is recorded in Sahih al-Bukhari, Hadith 1583, and Sahih Muslim, Hadith 1333a -- both narrated by A'ishah.",
+    },
+  ],
+
+  // -- Resources -------------------------------------------------------------
+
+  exploreFurther: [
+    {
+      title: "Sahih al-Bukhari, Hadith 1583",
+      author: "Imam al-Bukhari",
+      type: "book",
+      note:
+        "The primary Tier One narration of the Prophet's statement about the Hijr, narrated by A'ishah. Contains the shorter wording: 'Were your people not so recently near to the Pre-Islamic period of ignorance, I would have done so.' The sub-narrator Abdullah ibn Umar adds the explicit connection to the Hijr.",
+    },
+    {
+      title: "Sahih Muslim, Hadith 1333a",
+      author: "Imam Muslim",
+      type: "book",
+      note:
+        "The more complete Tier One narration of the same statement, narrated by A'ishah. Explicitly states: 'I would have demolished the Ka'bah and rebuilt it on the foundations of Ibrahim -- for the Quraysh had reduced its area -- and I would have built a door in the rear.' Read alongside Bukhari 1583 for the complete picture.",
+    },
+    {
+      title: "Sirat Ibn Hisham",
+      author: "Ibn Hisham (drawing on Ibn Ishaq, d. 151 AH)",
+      type: "book",
+      note:
+        "The primary classical Sirah source for the complete Ka'bah rebuilding narrative: the fire and flood, the halal-money rule, the Byzantine craftsman Baqum, the Hijr shortfall, the Black Stone dispute, the blood pact, Abu Umayyah's proposal, and the Prophet's cloth solution.",
+    },
+    {
+      title: "Al-Rahiq al-Makhtum (The Sealed Nectar)",
+      author: "Safi al-Rahman al-Mubarakfuri",
+      type: "book",
+      note:
+        "The prize-winning modern Sirah. Covers the Ka'bah rebuilding clearly and accessibly, drawing on classical sources and placing the events in chronological context within the Prophet's pre-prophetic adulthood.",
+    },
+  ],
+
+  // -- Teacher and scholarly sections ----------------------------------------
+
+  teacherNotes: [
+    {
+      audience: "family",
+      heading: "Use the cloth solution as a family model",
+      body:
+        "When reading this lesson with your family, slow down at the cloth solution. The Prophet did not decide who was right -- he designed a situation in which every tribe could participate without losing. Ask your family: when we have conflicts at home, do we usually look for who is right or wrong? What would it look like to look instead for an arrangement in which everyone emerges with dignity? Let this question sit for a few days.",
+    },
+    {
+      audience: "classroom",
+      heading: "The Memory Gem as a case study in prophetic restraint",
+      body:
+        "In a classroom setting, the Memory Gem deserves careful attention. The Prophet did not correct the Ka'bah's dimensions during his lifetime -- even after the conquest of Makkah gave him the authority to do so. This was not weakness or neglect. It was a conscious, principled decision based on the spiritual readiness of the community. Ask students: what conditions would need to be true for an action to be both right and timely? This develops the classical concept of maslaha (public benefit) in Islamic ethics.",
+    },
+    {
+      audience: "madrasa",
+      heading: "Authenticity tiers: the rebuilding narrative versus the Memory Gem",
+      body:
+        "With older students, distinguish clearly between the two main elements of this lesson. The Ka'bah rebuilding narrative (fire, flood, halal-money rule, Hijr shortfall, Black Stone dispute, cloth solution) is from Sirat Ibn Hisham drawing on Ibn Ishaq -- Tier Two, Widely Accepted. The Memory Gem (Bukhari 1583 / Muslim 1333a) is Tier One -- the highest level of authentication, narrated by A'ishah in two of the most rigorously verified hadith collections in the world. Teach students to identify which claims rest on which tier of evidence, and why the distinction matters.",
+    },
+  ],
+
+  lessonReliabilitySummary: {
+    overallGrade: "Widely Accepted",
+    summary:
+      "This lesson contains content from two distinct tiers of evidence. The Ka'bah rebuilding narrative -- including the fire and flood damage, the halal-money rule, the Hijr shortfall, the Byzantine craftsman, the Black Stone dispute, the blood pact, Abu Umayyah's proposal, and the cloth solution -- is drawn from Sirat Ibn Hisham (drawing on Ibn Ishaq). This is Tier Two evidence, graded Widely Accepted. These events are consistent across all classical Sirah literature with no significant dispute about the core narrative. The Memory Gem -- the Prophet's statement to A'ishah about the Hijr -- is from Sahih al-Bukhari, Hadith 1583, and Sahih Muslim, Hadith 1333a: Tier One sources, graded Established. The hadith content (the Hijr shortfall, the Quraysh reducing the Ka'bah's area) in turn confirms the Sirah narrative. The Quranic verses used as virtue markers throughout the lesson are Tier One by definition.",
+  },
+
+  authenticationNotes: [
+    {
+      claim:
+        "The Ka'bah rebuilding narrative (fire, flood, halal-money rule, Hijr, Black Stone dispute, cloth solution)",
+      grade: "Widely Accepted",
+      sources: [
+        "Sirat Ibn Hisham (drawing on Ibn Ishaq, d. 151 AH)",
+        "Al-Rahiq al-Makhtum -- Mubarakpuri",
+      ],
+      explanation:
+        "These events are recorded in Ibn Hisham's Sirah, the primary classical biographical source. The core narrative is consistent across all major Sirah works. The cloth solution is reported widely and referenced in hadith commentaries. No significant scholarly dispute exists about the fundamental events. The Hijr shortfall is additionally confirmed by Sahih Muslim 1333a, which explicitly states the Quraysh had reduced the Ka'bah's area.",
+    },
+    {
+      claim: "The Prophet's statement about the Hijr to A'ishah (Memory Gem)",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 1583 (narrated by A'ishah radhiyallahu anha)",
+        "Sahih Muslim, Hadith 1333a (narrated by A'ishah radhiyallahu anha)",
+      ],
+      explanation:
+        "This is Tier One evidence -- the strongest category of authenticated narration. Bukhari 1583 contains the shorter, elliptical wording. Muslim 1333a contains the more complete version, explicitly naming the demolition, the Ibrahimic foundations, the Quraysh's reduction of the Ka'bah's area, and the door in the rear. Together they give a fully authenticated, complete account. There is no credible scholarly dispute about the authenticity of this narration.",
+    },
+    {
+      claim: "The halal-money principle and the Hijr shortfall",
+      grade: "Widely Accepted",
+      sources: [
+        "Sirat Ibn Hisham (drawing on Ibn Ishaq) for the halal-money rule",
+        "Sahih Muslim, Hadith 1333a for the explicit confirmation of the reduced dimensions",
+      ],
+      explanation:
+        "The halal-money rule as the reason for the shortfall is from the Sirah narrative tier (Ibn Hisham, Tier Two). The fact of the shortfall itself -- that the Ka'bah was built on reduced dimensions -- is confirmed by Tier One evidence in Sahih Muslim 1333a, where the Prophet explicitly says 'the Quraysh had reduced its area when they built it.' The Sirah-level explanation of why is Widely Accepted; the fact itself is Established.",
+    },
+  ],
+
+  // -- Timeline and connections -----------------------------------------------
+
+  lessonTimeline: [
+    {
+      year: "c. 605 CE",
+      label:
+        "A fire and subsequent flooding damage the Ka'bah -- the Quraysh decide to rebuild",
+    },
+    {
+      year: "c. 605 CE",
+      label:
+        "The halal-money rule established -- Byzantine craftsman Baqum brought from the Red Sea coast; the Hijr left outside the walls",
+    },
+    {
+      year: "c. 605 CE",
+      label:
+        "Black Stone dispute -- four tribal groups, blood pact, Abu Umayyah's proposal",
+    },
+    {
+      year: "c. 605 CE",
+      label:
+        "Al-Amin enters as first man through the gate -- cloth solution -- Prophet places the Black Stone with his own hands",
+    },
+    {
+      year: "Madinan period (622-632 CE)",
+      label:
+        "A'ishah asks the Prophet about the Hijr -- the Prophet reveals his restraint -- Memory Gem narrated (Bukhari 1583 / Muslim 1333a)",
+    },
+  ],
+
+  connections: {
+    timeline: ["c. 605 CE", "Madinan period"],
+    maps: ["makkah"],
+    characters: [
+      "A'ishah bint Abi Bakr",
+      "Abu Umayyah ibn Mughirah",
+    ],
+    references: [
+      "Sahih al-Bukhari -- Hadith 1583",
+      "Sahih Muslim -- Hadith 1333a",
+      "Sirat Ibn Hisham (Ka'bah rebuilding narrative)",
+      "Surah Aal Imran -- 3:96-97",
+      "Surah al-Baqarah -- 2:125",
+      "Surah al-Baqarah -- 2:127",
+      "Surah al-Nisa -- 4:58",
+      "Surah al-Baqarah -- 2:267",
+    ],
+  },
+};
+
 // ── Enrichment map ─────────────────────────────────────────────────────────────
 
 export const lessonEnrichmentData: LessonEnrichmentMap = {
@@ -4262,13 +4579,14 @@ export const lessonEnrichmentData: LessonEnrichmentMap = {
   "sirah_journey:8": lesson8,
   "sirah_journey:9": lesson9,
   "sirah_journey:10": lesson10,
+  "sirah_journey:11": lesson11,
 };
 
-// ── Accessor ───────────────────────────────────────────────────────────────────
+// ── Helper function ───────────────────────────────────────────────────────────
 
 export function getLessonEnrichment(
-  bookId: string,
+  lessonId: string,
   partNumber: number
 ): LessonEnrichment | undefined {
-  return lessonEnrichmentData[`${bookId}:${partNumber}`];
+  return lessonEnrichmentData[`${lessonId}:${partNumber}`];
 }

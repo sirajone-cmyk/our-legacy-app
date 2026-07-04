@@ -339,6 +339,14 @@ export const BOOK_ENRICHMENT: Record<string, BookEnrichment> = {
         appearsIn: "The Madanī Years · The Final Days",
         status: "Ṣaḥābiyyah — Mother of the Believers",
       },
+      {
+        name: "Abū Umayyah ibn al-Mughīrah",
+        arabicName: "أَبُو أُمَيَّة بْن الْمُغِيرَة",
+        relationship: "Elder of Quraysh — proposer of the cloth solution",
+        knownFor: "A respected elder of the Makhzūm clan of Quraysh, known for practical wisdom in communal affairs. When the tribes of Makkah stood on the edge of war over who would have the honour of placing the Black Stone in the rebuilt Kaʿbah (c. 605 CE), Abū Umayyah proposed the resolution that broke the impasse: let the first man to enter through the Sanctuary gate be the arbiter. The first man to enter was Muḥammad ibn ʿAbdillāh — al-Amīn. The Prophet ﷺ used a cloth to allow every tribe to share in the honour, placing the Stone himself. Abū Umayyah's solution prevented bloodshed and prepared the way for the Prophet's own wisdom. He is the maternal grandfather of Khālid ibn al-Walīd ؓ, one of the greatest military commanders in Islāmic history.",
+        appearsIn: "Marriage, Character and Trust — Lesson 11",
+        status: "Pre-Islāmic elder of Quraysh (Makhzūm clan)",
+      },
     ],
 
     references: [

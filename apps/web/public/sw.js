@@ -1,4 +1,4 @@
-const CACHE_NAME = "our-legacy-v14-chapter-fix";
+﻿const CACHE_NAME = "our-legacy-v15-lesson11";
 const APP_SHELL = ["/", "/index.html"];
 
 self.addEventListener("install", (event) => {

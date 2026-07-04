@@ -390,7 +390,7 @@ function buildPageText(page: ReaderPage): string {
     if (section.heading) parts.push(section.heading, ".");
     if (section.text) parts.push(...section.text);
   }
-  parts.push(page.reflection);
+  if (page.reflection) parts.push(page.reflection as string);
   return parts.join(" ");
 }
 

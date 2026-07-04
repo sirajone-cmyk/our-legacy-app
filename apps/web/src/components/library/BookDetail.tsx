@@ -132,6 +132,7 @@ export const SIRAH_CHAPTERS: ChapterEntry[] = [
     title: "Rebuilding of the Kaʿbah",
     description: "The Quraysh rebuild the House of Allāh. A dispute over the Black Stone. And Muḥammad ﷺ — before a single verse of Qurʾān — becomes the peacemaker.",
     minutes: 10,
+    pageIndex: 72,
   },
 
   // ── Revelation & The Makkī Years (c. 610–622 CE) ────────────────────────────
@@ -897,6 +898,7 @@ const BOOK_MAPS: Record<string, MapEntry[]> = {
         "Makkah is located in the Ḥijāz region of modern Saudi Arabia",
         "The Masjid al-Ḥarām surrounds the Kaʿbah — the most visited site on earth",
         "The Prophet ﷺ was born in the Year of the Elephant (~570 CE)",
+        "The Ḥijr (Ḥaṭīm) — the semicircular wall to the northwest — marks the original Ibrahīmic foundations of the Kaʿbah. When Quraysh rebuilt it (c. 605 CE), their lawful funds ran short; the Hijr was left outside the structure. The Prophet ﷺ told ʿĀʾishah ؓ he would have demolished and rebuilt it on the complete Ibrahīmic foundations — but chose not to, because the people were too newly out of kufr for such a change.",
       ],
     },
     {

@@ -66,7 +66,7 @@ export type SegmentPage = {
   hadith: SacredTextBox;
   explanation: string[];
   sections: ReaderSection[];
-  reflection: string;
+  reflection?: string;
   /** Optional: path/URL to a pre-recorded English audio file for listen-along mode */
   audioUrl?: string;
   /**
@@ -2258,18 +2258,262 @@ export const readerLessons: ReaderLesson[] = [
         nextLessonPreview: "For fifteen years, the Prophet had been drawn to the cave of Hira -- retreating from the noise of Makkah, from its idols and its transactions, into solitude and contemplation. He did not yet know what he was waiting for. One night in the year 610 CE, in that same cave, he found out. The next lesson begins there -- with a voice, an embrace, and five verses that changed the world forever.",
         discoveryNote: "Khadijah bint Khuwaylid is one of the most significant personalities in Islamic history. Her full profile -- lineage, children, and her place among the greatest women -- is in the Profiles tab. The trade route to Syria that the Prophet travelled before this marriage is the same northern road explored in the Maps tab under Sham.",
       },
+
+
+      // ─── LESSON 11: The Rebuilding of the Ka'bah ───────────────────────────
+      // Pages 72-78 | SW: our-legacy-v15-lesson11
+      // Primary virtue: Hikmah | Memory Gem: Bukhari 1583 / Muslim 1333a
+      // ────────────────────────────────────────────────────────────────────────
+
+      {
+        kind: "part-divider",
+        title: "The Wisdom of Al-Amin -- The Rebuilding of the Ka'bah",
+        subtitle: "Part 11",
+        description: [
+          "He was thirty-five years old. The most respected man in Makkah -- not because of his wealth or his title, but because of what every tribe in the city had observed of his character over two decades.",
+          "When the Ka'bah needed to be rebuilt and the clans of Quraysh stood on the edge of war over a single question of honour, the answer was already known before it was asked. It had been forming for thirty-five years.",
+          "This is the story of the last great public act before the cave. And of the wisdom he would carry in silence, for decades, after it was over."
+        ]
+      },
+      {
+        kind: "segment",
+        segmentNumber: 1,
+        minutes: 8,
+        chapterTitle: "The House That Needed Rebuilding",
+        heading: "Virtue: Tawqir -- Reverence for What Allah Has Made Sacred",
+        subLabel: "Virtue of Tawqir",
+        hadith: {
+          type: "ayah",
+          arabic: "\u0625\u0650\u0646\u064e\u0651 \u0623\u064e\u0648\u064e\u0651\u0644\u064e \u0628\u064e\u064a\u0652\u062a\u064d \u0648\u064f\u0636\u0650\u0639\u064e \u0644\u0650\u0644\u0646\u064e\u0651\u0627\u0633\u0650 \u0644\u064e\u0644\u064e\u0651\u0630\u0650\u064a \u0628\u0650\u0628\u064e\u0643\u064e\u0651\u0629\u064e \u0645\u064f\u0628\u064e\u0627\u0631\u064e\u0643\u064b\u0627 \u0648\u064e\u0647\u064f\u062f\u0611\u0649 \u0644\u0650\u0651\u0644\u0652\u0639\u064e\u0627\u0644\u064e\u0645\u0650\u064a\u0646\u064e",
+          translation: "Indeed, the first House [of worship] established for mankind was that at Makkah -- blessed and a guidance for the worlds.",
+          reference: "Surah Aal Imran, 3:96"
+        },
+        explanation: [
+          "The Ka'bah was the oldest house of worship on earth. It had stood since the time of Ibrahim and Ismail alayhima us-salam -- raised by the hands of the prophets, on foundations older than any civilisation that Quraysh could name. To touch it was to touch something that had been touched by the breath of the divine.",
+          "So when fire spread through its wooden roof, and flooding cracked its ancient walls, and the structure that had stood for centuries became unsafe to approach -- the Quraysh faced a task unlike any other. Not a construction project. A sacred obligation."
+        ],
+        sections: [
+          {
+            heading: "The Weight of What They Were About to Do",
+            text: [
+              "A fire had broken out near the Ka'bah -- some narrations in the Sirah mention that a woman burning incense nearby caused it to spread to the wooden roof. The flames did not consume the entire structure, but they weakened it. Then the rains came, and the flooding in the valley of Makkah worsened what the fire had begun. The walls cracked. The mortar between the ancient stones gave way.",
+              "The Quraysh looked at what remained and made a decision: it had to be rebuilt. But the decision came with a weight that no ordinary building project carries. This was not their house. They were stewards of it -- a trust held by the people of Makkah on behalf of humanity and its Lord.",
+              "That weight produced reverence. And reverence, in this case, produced principle."
+            ]
+          },
+          {
+            heading: "Before the First Stone Moved",
+            text: [
+              "Before a single stone was lifted, the Quraysh gathered and established a rule that would govern the entire project: only earnings from lawful sources would be used in the construction. No money from usury. No earnings from prostitution. No wealth taken through oppression, theft, or the violation of another's rights.",
+              "This was not a legal ruling issued by a judge. It was a collective moral decision made by a people who understood -- even before Islam -- that the house of Allah could not be built with what Allah had forbidden. The principle was honourable. It was also costly.",
+              "What it cost them would become one of the most important facts in the Sirah -- a fact the Prophet would carry for decades, explain to his wife in a private conversation, and whose full weight would only be understood years later."
+            ]
+          },
+          {
+            heading: "The Craftsman From the Sea",
+            text: [
+              "The Quraysh needed someone who could build a proper roof for the Ka'bah -- something the ancient structure had lacked. A skilled craftsman from outside Arabia named Bāqūm, who had been shipwrecked near the Red Sea coast and brought to Makkah, became the craftsman. He had the knowledge to build what the Quraysh could not build alone.",
+              "The construction began. Tribe by tribe, the Quraysh organised themselves to build. Each clan was assigned a section of the wall. The work proceeded with the care and reverence that the task demanded.",
+              "And then -- when they reached the level of the Black Stone -- everything stopped."
+            ]
+          }
+        ],
+        reflection: "Tawqir -- reverence -- changes how we approach a task. The Quraysh's principle (only halal earnings in the Ka'bah) was a statement of reverence before a single stone moved. They accepted a smaller Ka'bah rather than build it with what was forbidden. What does this tell us about how the method of doing a thing can be as sacred as the thing itself?"
+      },
+      {
+        kind: "segment",
+        segmentNumber: 2,
+        minutes: 8,
+        chapterTitle: "The Rules Before the Stones -- The Cost of Keeping Things Lawful",
+        heading: "Virtue: Wara' -- The Scrupulousness That Accepts a Smaller Result",
+        subLabel: "Virtue of Wara'",
+        hadith: {
+          type: "ayah",
+          arabic: "\u064a\u064e\u0627 \u0623\u064e\u064a\u064f\u0651\u0647\u064e\u0627 \u0627\u0644\u064e\u0651\u0630\u0650\u064a\u0646\u064e \u0622\u0645\u064e\u0646\u064f\u0648\u0627 \u0623\u064e\u0646\u0641\u0650\u0642\u064f\u0648\u0627 \u0645\u0650\u0646 \u0637\u064e\u064a\u0650\u0651\u0628\u064e\u0627\u062a\u0650 \u0645\u064e\u0627 \u0643\u064e\u0633\u064e\u0628\u0652\u062a\u064f\u0645\u0652",
+          translation: "O you who have believed, spend from the good things which you have earned.",
+          reference: "Surah al-Baqarah, 2:267"
+        },
+        explanation: [
+          "The halal-money rule had a consequence the Quraysh had not fully reckoned with: they did not have enough. When they counted what remained of their lawful wealth after the construction reached a certain height, they fell short.",
+          "The Ka'bah as Ibrahim and Ismail had built it was larger than what the Quraysh could now complete with the funds available. Something had to be left out. The question was: what?"
+        ],
+        sections: [
+          {
+            heading: "The Hijr",
+            text: [
+              "The semicircular area to the northwest of the Ka'bah -- today known as the Hijr or Hatim -- is the answer to that question. When the Quraysh ran out of funds, they built the Ka'bah on reduced dimensions. The northern section, which had stood within the original Ibrahimic structure, was left outside the rebuilt walls.",
+              "They built a low semicircular wall -- the Hatim -- to mark the boundary. Pilgrims walking around the Ka'bah today walk around this wall. The Hijr is part of the Ka'bah -- but it has been outside its built walls for fourteen hundred years, because in the year c. 605 CE, the Quraysh did not have enough halal money to build further.",
+              "This was the consequence of their principle. They had made a rule and kept it -- and keeping it meant accepting that the Ka'bah would be built smaller than it should have been."
+            ]
+          },
+          {
+            heading: "A Principle Made Visible",
+            text: [
+              "Wara' -- scrupulousness -- is the Islamic virtue of not merely avoiding the forbidden, but actively protecting the integrity of what one does. It means accepting a smaller result rather than compromising the quality of the means.",
+              "The Quraysh's decision was an act of wara' before the concept had a name in Islamic law. They could have used all available wealth -- lawful and otherwise -- and built a Ka'bah on its complete dimensions. No one would have known the difference in the stone. But they would have known.",
+              "They chose a smaller Ka'bah built with integrity over a complete Ka'bah built with compromise. The Prophet would remember this decision. He would tell A'ishah about it years later, in one of the most striking conversations in the entire Sirah."
+            ]
+          },
+          {
+            heading: "The Work Continued",
+            text: [
+              "With the funds they had, the Quraysh built. The walls rose. The structure took shape. The craftsman Bāqūm constructed the roof. Tribe by tribe, the Ka'bah came together.",
+              "And as it rose -- stone by stone, section by section -- a question grew alongside it. A question that no one had yet answered. A question that, when it finally broke open, would bring the entire city to the edge of war."
+            ]
+          }
+        ]
+      },
+      {
+        kind: "segment",
+        segmentNumber: 3,
+        minutes: 10,
+        chapterTitle: "Blood Pact and a Cloth -- The Test of the Title",
+        heading: "Virtue: Amanah -- The Trust That Has to Be Earned Before It Is Needed",
+        subLabel: "Virtue of Amanah",
+        hadith: {
+          type: "ayah",
+          arabic: "\u0625\u0650\u0646\u064e\u0651 \u0627\u0644\u0644\u064e\u0651\u0647\u064e \u064a\u064e\u0623\u0652\u0645\u064f\u0631\u064f\u0643\u064f\u0645\u0652 \u0623\u064e\u0646 \u062a\u064f\u0624\u064e\u062f\u064f\u0651\u0648\u0627 \u0627\u0644\u0652\u0623\u064e\u0645\u064e\u0627\u0646\u064e\u0627\u062a\u0650 \u0625\u0650\u0644\u064e\u0649\u0670 \u0623\u064e\u0647\u0652\u0644\u0650\u0647\u064e\u0627",
+          translation: "Indeed, Allah commands you to render trusts to whom they are due.",
+          reference: "Surah al-Nisa, 4:58"
+        },
+        explanation: [
+          "The Black Stone -- al-Hajar al-Aswad -- had descended from paradise. It had been part of the Ka'bah since the time of Ibrahim. To return it to its position in the Ka'bah's eastern corner was the single most honoured act in the entire rebuilding project.",
+          "And every tribe of Quraysh wanted to be the one to do it."
+        ],
+        sections: [
+          {
+            heading: "The Blood Pact",
+            text: [
+              "When the rebuilding reached the level of the Black Stone, construction stopped. Four days passed -- some accounts say five -- while the tribal leaders of Quraysh argued over who had the right to place the Stone.",
+              "The Banu Abd al-Dar and the Banu Adi formed a coalition. They brought a bowl. They mixed blood in it -- their own blood, the blood of the covenant -- and plunged their hands into it as a war oath: they would fight, and die, for the honour of placing the Black Stone. No tribe would take this from them.",
+              "The other clans of Quraysh were not about to yield either. What had begun as a construction project was now a question of tribal honour -- the thing that in Arabia was worth more than life. The entire city of Makkah was watching the edge of civil war form."
+            ]
+          },
+          {
+            heading: "The Gate Will Decide",
+            text: [
+              "On the fifth day, one of the elders spoke. He was Abu Umayyah ibn Mughirah al-Makhzumi -- described in the classical Sirah as the oldest or most respected man among those gathered. He proposed a solution that was simple and, in its simplicity, brilliant: let the next man to enter through the Banu Shaybah gate decide.",
+              "Everyone agreed. It was the kind of proposal that only works if every party trusts the outcome more than they trust their own chance of winning. Every tribe looked at the gate. Every tribe waited.",
+              "The gate opened."
+            ]
+          },
+          {
+            heading: "Al-Amin",
+            text: [
+              "The first man to walk through was Muhammad ibn Abdillah.",
+              "Al-Amīn. The Trustworthy. By this point in the Sīrah, the reader already knows how this title was built -- in the honest trade journeys to Syria, in the principled stand at the Ḥilf al-Fuḍūl, in the simple constancy of a man who kept every promise. It was not new on this day. It had been forming across thirty-five years of ordinary life. What was new was the moment that finally required it.",
+              "The tribes looked at him and knew immediately: this was the right answer. Not because he was powerful. Not because he was of the highest lineage. But because every tribe in the city could trust him equally -- which meant no tribe would be humiliated by his decision.",
+              "He had earned this moment without trying to earn it. He had simply been who he was, for thirty-five years."
+            ]
+          },
+          {
+            heading: "The Cloth",
+            text: [
+              "Muhammad asked for a cloth. He placed the Black Stone on it. Then he called the leader of each tribe to take hold of one of the corners or edges of the cloth.",
+              "Together -- four tribes, holding four corners -- they carried the Black Stone to the wall of the Ka'bah.",
+              "When they reached the wall, Muhammad reached down and placed the Black Stone in its position with his own hands.",
+              "Every tribe had participated. No tribe had been diminished. The blood pact was dissolved by a solution that no one in the city had thought of -- a solution that gave honour to all without taking honour from any.",
+              "This is what amanah produces: not just trustworthiness in the obvious moments, but a reputation that resolves crises before they begin."
+            ]
+          }
+        ],
+        reflection: "Muhammad was not chosen as the arbiter of the Black Stone dispute because he raised his hand, argued his case, or held authority over the other tribes. He was chosen because he walked through a gate and every tribe immediately recognised: this is the person we trust. Amanah is not just a virtue for crises -- it is built in the ordinary days before the crisis arrives. What are you building, through your daily conduct, in terms of how others trust you?"
+      },
+      {
+        kind: "segment",
+        segmentNumber: 4,
+        minutes: 10,
+        chapterTitle: "The Wisdom That Lasted -- What He Knew and What He Did Not Say",
+        heading: "Virtue: Hikmah -- The Wisdom That Sometimes Means Not Acting",
+        subLabel: "Virtue of Hikmah",
+        hadith: {
+          type: "hadith",
+          arabic: "\u0644\u064e\u0648\u0652\u0644\u064e\u0627 \u062d\u064e\u062f\u064e\u0627\u062b\u064e\u0629\u064f \u0639\u064e\u0647\u0652\u062f\u0650 \u0642\u064e\u0648\u0652\u0645\u0650\u0643\u0650 \u0628\u0650\u0627\u0644\u0652\u0643\u064f\u0641\u0652\u0631\u0650 \u0644\u064e\u0646\u064e\u0642\u064e\u0636\u0652\u062a\u064f \u0627\u0644\u0652\u0643\u064e\u0639\u0652\u0628\u064e\u0629\u064e \u0648\u064e\u0644\u064e\u062c\u064e\u0639\u064e\u0644\u0652\u062a\u064f\u0647\u064e\u0627 \u0639\u064e\u0644\u064e\u0649 \u0623\u064e\u0633\u064e\u0627\u0633\u0650 \u0625\u0650\u0628\u0652\u0631\u064e\u0627\u0647\u0650\u064a\u0645\u064e",
+          translation: "Were your people not so recently returned from kufr, I would have demolished the Ka'bah and rebuilt it on the foundations of Ibrahim.",
+          reference: "Sahih al-Bukhari 1583 / Sahih Muslim 1333a -- narrated by A'ishah (may Allah be pleased with her)"
+        },
+        explanation: [
+          "The rebuilding was complete. The Ka'bah stood again, repaired and restored, with its wooden roof and its whitewashed walls. Makkah celebrated. The tribal leaders of Quraysh were satisfied -- their honour had been preserved; the sacred house had been rebuilt.",
+          "No one in the city knew that the Ka'bah they were celebrating was not the Ka'bah that Ibrahim had built. It was smaller. The Hijr -- the semicircular area outside the northwest wall -- stood on the original Ibrahimic foundations, left outside because the halal money had run out.",
+          "The Prophet knew. He had participated in the rebuilding. He knew exactly where the original foundations had been. And he said nothing -- not because he did not care, but because he understood something that no one else in Makkah had yet grasped."
+        ],
+        sections: [
+          {
+            heading: "What He Knew",
+            text: [
+              "The Ka'bah that the Prophet helped rebuild was historically incomplete. It was not on the full dimensions that Ibrahim had established. There was a wall where there should have been open space, and open space -- the Hijr -- where there should have been wall.",
+              "The Prophet carried this knowledge. He did not share it with Makkah. He did not announce it. He did not begin a campaign to rebuild the Ka'bah on its correct dimensions. He held the knowledge quietly -- the way a person holds a truth whose time has not yet come.",
+              "This is one of the most striking examples of hikmah -- wisdom -- in the entire Sirah. Not the wisdom of solving a problem in the moment, but the wisdom of recognising when the moment for action has not yet arrived."
+            ]
+          },
+          {
+            heading: "Years Later",
+            text: [
+              "The revelation came. The years of prophethood passed. The Hijrah to Madinah. The battles. The treaty of Hudaybiyyah. The conquest of Makkah. And still, through all of it, the Ka'bah stood as the Quraysh had built it -- incomplete by Ibrahimic standards, but intact.",
+              "By the time of the Prophet's life in Madinah, A'ishah radhiyallahu anha had become his wife. One day, she asked him about the Hijr. Why was it outside the Ka'bah? What was the story of the semicircular wall?",
+              "The Prophet told her. He explained that it was on the original Ibrahimic foundations -- that the Ka'bah should extend to include the Hijr, that the Quraysh had reduced its dimensions when they rebuilt it because their halal funds ran out.",
+              "And then he said something that A'ishah preserved in two of the most authenticated hadith collections in the world."
+            ]
+          },
+          {
+            heading: "The Memory Gem",
+            text: [
+              "Sahih al-Bukhari 1583 preserves the Prophet's words in their shorter form: 'Were your people not so recently near to the Pre-Islamic period of ignorance, I would have done so.' The sub-narrator Abdullah ibn Umar makes the connection explicit: he was referring to the Hijr -- he would have demolished the Ka'bah and rebuilt it on Ibrahimic dimensions.",
+              "Sahih Muslim 1333a preserves the more complete wording: 'Were your people not so recently returned from kufr, I would have demolished the Ka'bah and rebuilt it on the foundations of Ibrahim -- for the Quraysh had reduced its area when they built it -- and I would have built a door in the rear.'",
+              "Together, these two Tier One narrations give us the complete picture. The Prophet, years after the rebuilding, is saying to his wife: I knew the Ka'bah was not on its correct dimensions. I knew what the correct thing to do was. And I chose not to do it.",
+              "The reason he gives is the reason wisdom gives: the people are not ready. The change would be too great, too soon, for a community whose faith is new and whose roots in kufr are still recent."
+            ]
+          },
+          {
+            heading: "Two Kinds of Wisdom",
+            text: [
+              "At thirty-five, the Prophet demonstrated the first kind of wisdom: finding a solution that transcended a conflict and gave honour to all parties. The cloth. The four corners. The placement of the Stone.",
+              "At fifty or fifty-five -- whenever this conversation with A'ishah took place -- he demonstrated the second kind: knowing the right thing and choosing not to do it, because the moment for it had not arrived. Knowing that wisdom is not always action. Sometimes it is the long, patient holding of a truth until the conditions are ready to receive it.",
+              "Hikmah is not cleverness. It is not speed. It is not even correctness alone. It is the combination of knowing what is right and knowing when -- and whether -- the moment allows that right to be realised."
+            ]
+          }
+        ],
+        reflection: "The Prophet carried the knowledge that the Ka'bah was not on its Ibrahimic dimensions for the rest of his prophetic life, and never acted on it -- because the moment was not right. Have you ever known the right thing to do but chosen to wait, or not act at all, because the conditions were not ready? What made you wait? And what does this story say about the difference between impulsive action on what is correct and wise action that accounts for what a moment can bear?"
+      },
+      {
+        kind: "reflection",
+        questions: [
+          "The Quraysh made a rule -- only halal money in the Ka'bah -- and kept it even when it cost them. The Ka'bah ended up smaller than its Ibrahimic dimensions because of that principle. Was the Quraysh right to keep the rule even with this consequence? And can you think of a decision in your own life where keeping a principle cost you something -- where the method was more important than the result?",
+          "The Prophet carried the knowledge of the Ka'bah's incomplete dimensions -- the buried Ibrahimic foundations, the Hijr left outside, the shortfall that piety had forced -- for decades, without announcing it, without using it for status or influence. He held it privately until A'ishah asked, and then he told her. What does this say about the relationship between possessing knowledge and needing others to know that you possess it? Is there something you carry quietly -- a right you are owed, a truth you know -- and what does holding it cost you, or give you?",
+          "The Prophet's cloth solution gave every tribe a share in the honour -- no tribe won at another's expense. Think of a conflict in your life -- at home, at work, or in your community -- where both sides feel they must win. What would a solution look like that gave honour to all parties? What would it require of the person who designed it?",
+          "The Prophet told A'ishah that he would have rebuilt the Ka'bah on Ibrahimic foundations -- but chose not to, because the people were too newly out of kufr. He knew the right thing. He chose to wait. Is there something in your own life where you know what is right but sense that the moment -- or the readiness of those around you -- is not yet there? What does the Prophet's restraint say about how to hold that tension?"
+        ],
+        actionPoint: "This week, practise one act of the second kind of wisdom -- the wisdom of not acting. Identify one situation where you know what the right thing to do is, but where the timing, the readiness of others, or the conditions are not yet right. Do not act impulsively. Sit with the knowledge of what is right, and ask: is now the moment, or is now the time to prepare the ground? At the end of the week, share with your family what you decided -- and why."
+      },
+      {
+        kind: "closing",
+        paragraphs: [
+          "He was thirty-five years old, and he walked through a gate that had been waiting for exactly who he was. Not who he claimed to be. Not who he was appointed to be. Who he had always been -- in the unsupervised spaces of his days, in the honesty of his trade, in the keeping of promises no one was watching him keep.",
+          "The Ka'bah was rebuilt. The Black Stone was placed. Makkah celebrated. And somewhere in the city, the man who had resolved the crisis with a cloth went home -- carrying a knowledge that no one else knew he was carrying. The Ka'bah was not complete. The Hijr was outside. The original Ibrahimic foundations were buried under a low wall, and the world did not know.",
+          "He did not say it. He did not announce it. He held it -- the way wisdom holds what it knows is true but cannot yet be acted upon -- for decades.",
+          "Years later, in a different city, in a different life, after revelation and prophethood and hijrah and battles and a world transformed, his wife would ask him about the Hijr. And he would tell her. And she would preserve it. And fifteen hundred years later, it would be in the most authenticated hadith collections in the world: Were your people not so recently returned from kufr, I would have demolished it and rebuilt it on the foundations of Ibrahim.",
+          "Before Allah chose His Messenger to carry revelation, He allowed Makkah to witness his wisdom, justice, and trustworthiness in public. When revelation came, the people already knew the character of the man receiving it. The Sirah is not only a biography of a prophet. It is a record of how Allah prepared both the man and the world for what was coming."
+        ],
+        duaArabic: "\u0627\u0644\u0644\u064e\u0651\u0647\u064f\u0645\u064e\u0651 \u0635\u064e\u0644\u0650\u0651 \u0639\u064e\u0644\u064e\u0649 \u0645\u064f\u062d\u064e\u0645\u064e\u0651\u062f\u064b \u0648\u064e\u0639\u064e\u0644\u064e\u0649 \u0622\u0644\u0650 \u0645\u064f\u062d\u064e\u0645\u064e\u0651\u062f\u064b \u0643\u064e\u0645\u064e\u0627 \u0635\u064e\u0644\u064e\u0651\u064a\u062a\u064e \u0639\u064e\u0644\u064e\u0649 \u0625\u0650\u0628\u0652\u0631\u064e\u0627\u0647\u0650\u064a\u0645\u064e \u0648\u064e\u0639\u064e\u0644\u064e\u0649 \u0622\u0644\u0650 \u0625\u0650\u0628\u0652\u0631\u064e\u0627\u0647\u0650\u064a\u0645\u064e \u0625\u0650\u0646\u064e\u0651\u0643\u064e \u062d\u064e\u0645\u0650\u064a\u062f\u064c \u0645\u064e\u062c\u0650\u064a\u062f\u064c",
+        duaTranslation: "O Allah, send blessings upon Muhammad and upon the family of Muhammad, as You sent blessings upon Ibrahim and upon the family of Ibrahim. Indeed You are Praiseworthy and Glorious. Amin.",
+        nextLessonPreview: "The Ka'bah was complete. Makkah had celebrated. But in the man they called al-Amin, something was intensifying. The cave of Hira was calling him more insistently. The questions the idols could not answer were pressing harder. The next lesson begins on the mountain -- with years of spiritual preparation, and a household that held him through all of it.",
+        discoveryNote: "The Hijr -- the semicircular area outside the Ka'bah -- is explored in the Maps tab under Makkah. Abu Umayyah ibn Mughirah, who proposed the gate solution, and A'ishah bint Abi Bakr, who narrated the Memory Gem, are both in the Profiles tab."
+      },
+
     ]
   }
 ];
 
-export function getReaderLessonById(lessonId: string) {
-  return readerLessons.find((lesson) => lesson.id === lessonId);
+// ── Helper functions ──────────────────────────────────────────────────────────
+
+export function getFeaturedReaderLesson(): ReaderLesson | undefined {
+  return readerLessons.find((l) => l.id === featuredReaderLessonId);
 }
 
-export function getFeaturedReaderLesson() {
-  return getReaderLessonById(featuredReaderLessonId) ?? readerLessons[0];
+export function getLessonCover(lesson: ReaderLesson): CoverPage | undefined {
+  return lesson.pages.find((p): p is CoverPage => p.kind === "cover");
 }
 
-export function getLessonCover(lesson: ReaderLesson) {
-  return lesson.pages.find((page): page is CoverPage => page.kind === "cover");
+export function getReaderLessonById(id: string): ReaderLesson | undefined {
+  return readerLessons.find((l) => l.id === id);
 }
