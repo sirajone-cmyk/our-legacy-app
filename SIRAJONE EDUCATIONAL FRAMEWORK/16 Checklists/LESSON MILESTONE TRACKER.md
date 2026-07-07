@@ -36,6 +36,20 @@ This tracker records the completion status of every lesson across all six requir
 
 ### Lesson Summary Table
 
+---
+
+## PHASE MILESTONES
+
+| Phase | Lessons | Theme | Status |
+|-------|---------|-------|--------|
+| **Phase One — Before Prophethood** | L1–L11 | Birth, childhood, character formation, and the pre-prophetic public life of the Prophet ﷺ | ✅ **COMPLETE — 6 July 2026** |
+| **Phase Two — Beginning of Revelation** | L12 onward | The spiritual search, the First Revelation, and the early years of prophethood | ▶ **IN PROGRESS — begins with L12** |
+
+**Phase One seal date:** 6 July 2026, with the deployment and sealing of L11 (The Rebuilding of the Kaʿbah).  
+**Phase Two begins:** L12 — Retreats to Cave Ḥirāʾ (planned).
+
+---
+
 | # | Title | PartDivider | Ch # | pageIndex | SW Deploy | All 6 Layers |
 |---|-------|-------------|------|-----------|-----------|--------------|
 | L1 | Introduction to Sīrah | Part 0 | Ch 1 | 0 | v8+ | ✅ SEALED |
@@ -48,9 +62,11 @@ This tracker records the completion status of every lesson across all six requir
 | L8 | The Journey to Shām | Part 8 | Ch 8 | 50 | v10+ | ✅ SEALED |
 | L9 | Al-Amīn — The Trustworthy | Part 9 | Ch 9 | 57 | v11+ | ✅ SEALED |
 | L10 | Khadījah — A Home Prepared by Allāh | Part 10 | Ch 10 | 65 | v12+ | ✅ SEALED |
-| L11 | First Revelation — Iqraʾ | — | Ch 11 | — | — | ❌ NOT STARTED |
+| L11 | The Wisdom of Al-Amīn — The Rebuilding of the Kaʿbah | Part 11 | Ch 12 | 72 | v15 | ✅ SEALED |
+| L12 | Retreats to Cave Ḥirāʾ | Part 12 | Ch 13 | — | — | ❌ NOT STARTED |
+| L13 | The First Revelation | Part 13 | Ch 14 | — | — | ❌ NOT STARTED |
 
-**Note on chapter numbering:** A ghost Chapter 9 entry ("Baḥīrā the Monk") was removed in v14-chapter-fix deploy (4 July 2026 — ED-013). All chapter numbers from Ch 9 onward shifted down by 1. The current numbering above reflects the post-fix state. See ED-013 in the Editorial Decisions Log.
+**Note on chapter numbering:** A ghost Chapter 9 entry ("Baḥīrā the Monk") was removed in v14-chapter-fix deploy (4 July 2026 — ED-013). All chapter numbers from Ch 9 onward shifted down by 1. The current numbering above reflects the post-fix state. L11 is Ch 12 in BookDetail.tsx (Ch 11 was the pre-content stub that had no pageIndex before v15 deployment). See ED-013 in the Editorial Decisions Log.
 
 **Note on Part numbering:** The PartDivider subtitle sequence skips "Part 2" — the reader content jumps from Part 1 (L2) directly to Part 3 (L3). This is correct and documented. sirah_journey:2 is not used in the export map.
 
@@ -272,27 +288,92 @@ This tracker records the completion status of every lesson across all six requir
 
 ---
 
-### Lesson 11 — First Revelation — Iqraʾ (PLANNED)
+### Lesson 11 — The Wisdom of Al-Amīn: The Rebuilding of the Kaʿbah
 
-**Title:** First Revelation — Iqraʾ  
-**PartDivider Subtitle:** Part 11 (planned)  
-**Chapter:** Ch 11 | **pageIndex:** 72 (planned)  
-**Companion Key:** sirah_journey:11 (planned)  
-**Primary Source:** Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (ʿĀʾishah's narration)  
-**Planned SW Version:** our-legacy-v15-lesson11
+**Title:** The Wisdom of Al-Amīn — The Rebuilding of the Kaʿbah  
+**PartDivider Subtitle:** Part 11  
+**Chapter:** Ch 12 (in BookDetail.tsx) | **pageIndex:** 72  
+**Companion Key:** sirah_journey:11  
+**Memory Gem:** Ṣaḥīḥ al-Bukhārī 1583 + Ṣaḥīḥ Muslim 1333a (ʿĀʾishah's narration about the Ḥijr)  
+**SW Version:** `our-legacy-v15-lesson11`  
+**Bundle:** `index-CHwaZm3u.js` (824,227 bytes)  
+**Deploy Date:** 5–6 July 2026  
+**Reader Review:** ✅ PASSED — 6 July 2026 (Section 17, L11 Research Archive)
+
+| Layer | Status | Notes |
+|-------|--------|-------|
+| 1. Reader Pages | ✅ | PartDivider (Part 11) + 4 segments + ReflectionPage + ClosingPage — pages 72–78 |
+| 2. Companion | ✅ | lesson11 at sirah_journey:11 — all 9 sections complete; Memory Gem Bukhārī 1583 + Muslim 1333a |
+| 3. Chapter Unlock | ✅ | Ch 12, pageIndex: 72 — confirmed live, no "Soon" badge |
+| 4. Discovery Note | ✅ | ClosingPage discoveryNote: Ḥijr → Maps (Makkah card), Abū Umayyah + ʿĀʾishah → Profiles |
+| 5. Research Archive | ✅ | LESSON 11 RESEARCH ARCHIVE.md — 17 sections including post-deploy reader review |
+| 6. Framework Docs | ✅ | RELEASE HISTORY updated (v15-lesson11); this Tracker updated; ED-014 issued |
+
+**SEAL STATUS: ✅ FULLY SEALED — 6 July 2026**
+
+**Reader Review Finding (ED-014):** Three minor wording observations noted (not errors). Decision: seal without correction — none affect comprehension or flow. Candidates for future multi-lesson prose polish pass.
+
+**Phase One seal:** L11 is the final lesson of Phase One — Before Prophethood (L1–L11). The sealing of L11 on 6 July 2026 marks the completion of Phase One.
+
+---
+
+### ✅ PLATFORM MILESTONE — Reader Experience v1.0
+
+**Type:** Platform milestone (not a lesson — no content layers)  
+**Date:** 7 July 2026  
+**SW Version:** `our-legacy-v16-reader-experience`  
+**JS Bundle:** `index-DhbwAEPe.js` | **CSS Bundle:** `index-BgKcku5-.css`  
+**Git Commit:** `ab8666a` — `feat(reader): Phase System + Milestone Card System v1.0`  
+**Verification:** 12/12 live QA checks PASSED — 7 July 2026
+
+| System | Status | Notes |
+|--------|--------|-------|
+| Phase System | ✅ FROZEN (6 July 2026) | 9-phase structure; `PHASE_JOURNEY` data; `getPhaseState()` logic in BookDetail.tsx |
+| Milestone Card System v1.0 | ✅ FROZEN (7 July 2026) | MC-01 (amber, Phase I complete) + MC-02 (indigo, Phase II opening) |
+| Reader Experience v1.0 | ✅ FROZEN (7 July 2026) | MilestoneCardView, session-split logic, handleMilestoneContinue |
+| Journey Tab | ✅ LIVE | BookDetail Journey tab — 9 phases, correct phase states, expandable entries |
+
+**Freeze declaration:** No structural reader changes (milestone cards, phase logic, Journey tab structure) are permitted without an Editorial Decision. See READER EXPERIENCE STANDARD.md (folder 23).
+
+---
+
+### Lesson 12 — Retreats to Cave Ḥirāʾ (PLANNED)
+
+**Title (working):** Retreats to Cave Ḥirāʾ — The Spiritual Search Before Revelation  
+**PartDivider Subtitle:** Part 12 (planned)  
+**Chapter:** Ch 13 (planned) | **pageIndex:** 79 (estimated — if 7-page lesson)  
+**Companion Key:** sirah_journey:12 (planned)  
+**Phase:** Phase Two — Beginning of Revelation  
+**Primary Source (anticipated):** Sīrat Ibn Hishām (Tier 2) + Ṣaḥīḥ al-Bukhārī 3 for transition context
 
 | Layer | Status | Notes |
 |-------|--------|-------|
 | 1. Reader Pages | ❌ | Not yet written |
 | 2. Companion | ❌ | Not yet written |
-| 3. Chapter Unlock | ❌ | Ch 11 exists in SIRAH_CHAPTERS with no pageIndex — shows "Soon" (correct) |
+| 3. Chapter Unlock | ❌ | Ch 13 stub exists in SIRAH_CHAPTERS with no pageIndex — shows "Soon" (correct) |
 | 4. Discovery Note | ❌ | Not yet written |
 | 5. Research Archive | ❌ | Not yet written |
-| 6. Framework Docs | ❌ | Planned; SW version to be determined |
+| 6. Framework Docs | ❌ | Planned |
 
 **SEAL STATUS: ❌ NOT STARTED**
 
-**First Revelation Rule (ED-002):** The scene inside Cave Ḥirāʾ — Jibrīl's descent, the embrace, the first five verses of Sūrat al-ʿAlaq — must NOT be narrated in any lesson prior to L11. The ClosingPage of L10 anticipates this event without narrating it.
+**Editorial boundary note:** L12 covers the years of spiritual retreat (ḥanīfiyyah, withdrawal from Makkah's idol culture, retreats to Ḥirāʾ) up to but NOT including the First Revelation. The First Revelation (Jibrīl's descent, the embrace, the five verses of Sūrat al-ʿAlaq) belongs exclusively to L13.
+
+---
+
+### Lesson 13 — The First Revelation (PLANNED)
+
+**Title (working):** The First Revelation — Iqraʾ  
+**Phase:** Phase Two — Beginning of Revelation  
+**Primary Source:** Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (ʿĀʾishah's narration) — Tier One
+
+| Layer | Status | Notes |
+|-------|--------|-------|
+| All layers | ❌ | Not yet started |
+
+**SEAL STATUS: ❌ NOT STARTED**
+
+**First Revelation Rule (ED-002):** The scene inside Cave Ḥirāʾ — Jibrīl's descent, the embrace, the first five verses of Sūrat al-ʿAlaq — must NOT be narrated in any lesson prior to L13. The ClosingPage of L11 anticipates the retreats to Ḥirāʾ without narrating any revelation. L12 will cover the retreats up to the moment of revelation. L13 narrates the revelation itself.
 
 ---
 
@@ -310,10 +391,12 @@ This tracker records the completion status of every lesson across all six requir
 | L8 | 50–56 | 7 | 50 |
 | L9 | 57–64 | 8 | 57 |
 | L10 | 65–71 | 7 | 65 |
-| **Total** | **0–71** | **72** | — |
+| L11 | 72–78 | 7 | 72 |
+| **Total** | **0–78** | **79** | — |
 
-**Progress denominator:** `saved / 71` (last page index = 71)  
-**libraryData.ts formula:** `Math.min(100, Math.round((saved / 71) * 100))`
+**Progress denominator:** `saved / 78` (last page index = 78)  
+**libraryData.ts formula:** `Math.min(100, Math.round((saved / 78) * 100))`  
+**Updated:** 6 July 2026 — L11 added (pages 72–78, denominator 71 → 78)
 
 ---
 
@@ -332,7 +415,9 @@ export const lessonEnrichmentMap: Record<string, LessonEnrichment> = {
   "sirah_journey:8":  lesson8,   // L8 — Journey to Shām
   "sirah_journey:9":  lesson9,   // L9 — Al-Amīn / Ḥilf al-Fuḍūl
   "sirah_journey:10": lesson10,  // L10 — Khadījah
-  // sirah_journey:11 — reserved for L11 (First Revelation)
+  "sirah_journey:11": lesson11,  // L11 — The Rebuilding of the Kaʿbah ✅ SEALED 6 July 2026
+  // sirah_journey:12 — reserved for L12 (Retreats to Cave Ḥirāʾ)
+  // sirah_journey:13 — reserved for L13 (First Revelation)
 };
 ```
 

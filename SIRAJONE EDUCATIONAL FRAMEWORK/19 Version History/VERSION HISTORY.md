@@ -180,6 +180,9 @@ A source verification audit using Quran.com, Hadith Answers, and Shamela identif
 - VERSION HISTORY.md (this file) — updated with Phase 6 record.
 - RELEASE HISTORY.md (folder 13) — updated with v1.0 freeze entry.
 
+**Git commit (framework-only):** `f9ba094` — `docs: freeze SirajOne Educational Framework v1.1`  
+**Commit range:** `9d02143..f9ba094 main -> main` — 41 objects pushed  
+
 **Archive actions completed:**
 - ZIP snapshot created: `SirajOne_Educational_Framework_v1.0_2026-06-29.zip`
 - Google Drive upload: all 37 documents + ZIP in `SirajOne/Educational Framework/Version 1.0/`
@@ -224,6 +227,100 @@ A ghost chapter entry "Baḥīrā the Monk" in `BookDetail.tsx` had no `pageInde
 
 ---
 
+---
+
+## PHASE 8 — LESSON 11 DEPLOY AND PHASE ONE COMPLETION
+
+**Milestone:** Lesson 11 deployed, verified, reader-reviewed, and sealed. Phase One of the Sīrah series complete.  
+**Date:** 5–6 July 2026  
+**Status:** COMPLETE
+
+### App Deploy: v15-lesson11
+
+**Lesson Added:** L11 — The Wisdom of Al-Amīn: The Rebuilding of the Kaʿbah  
+**SW Cache Name:** `our-legacy-v15-lesson11`  
+**Bundle:** `index-CHwaZm3u.js` (824,227 bytes)  
+**Pages after deploy:** 79 (indices 0–78)  
+**Progress denominator:** 78  
+**Companion:** `sirah_journey:11` — all 9 sections complete  
+**Memory Gem:** Ṣaḥīḥ al-Bukhārī 1583 + Ṣaḥīḥ Muslim 1333a (ʿĀʾishah's narration about the Ḥijr) — both Tier One VERIFIED
+
+**Deploy Complications Resolved:**
+Three independent failures were resolved in a corrective deploy script (`lesson11-corrective-deploy.ps1`):
+1. Script inaccessibility (sandbox path vs. Windows path) — resolved
+2. PowerShell 5.1 encoding failure (em dash U+2014 → byte 0x94 cascade parse error) — resolved with UTF-8 BOM and ASCII-only script content
+3. TypeScript TS2345 in EbookReader.tsx — resolved with `as string` type assertion
+
+**Verification:** 25/25 live checks PASSED  
+**Reader Review (6 July 2026):** ✅ PASSED — lesson sealed without corrections (see ED-014)
+
+### ✅ PHASE ONE COMPLETE — Before Prophethood (L1–L11)
+
+**Phase One** encompasses the entire pre-prophetic period: birth, childhood, the years of formation, and the last great public act before the cave. With the sealing of L11 on 6 July 2026, Phase One is complete.
+
+**Phase Two** begins with L12: Retreats to Cave Ḥirāʾ — the spiritual search that precedes the First Revelation.
+
+| Phase | Lessons | Sealed Date |
+|-------|---------|-------------|
+| Phase One — Before Prophethood | L1–L11 | 6 July 2026 |
+| Phase Two — Beginning of Revelation | L12 onward | In progress |
+
+### Framework Documents Updated in Phase 8
+
+- **07 Research Archive — LESSON 11 RESEARCH ARCHIVE.md:** Section 17 (Post-Deploy Reader Review) added
+- **09 Editorial Decisions — EDITORIAL DECISIONS LOG.md:** ED-014 added (L11 wording observations; seal without correction)
+- **13 Release History — RELEASE HISTORY.md:** v15-lesson11 entry + Phase Milestones table added
+- **16 Checklists — LESSON MILESTONE TRACKER.md:** L11 sealed; L12/L13 planned entries added; page table updated (0–78); export map updated; Phase One/Two milestone table added
+- **19 Version History — VERSION HISTORY.md (this file):** Phase 8 added
+
+---
+
+## PHASE 9 — READER EXPERIENCE v1.0 FREEZE
+
+**Milestone:** Phase System, Milestone Card System, and Reader Experience v1.0 deployed and permanently frozen.  
+**Date:** 7 July 2026  
+**Status:** COMPLETE
+
+### App Deploy: v16-reader-experience
+
+**Feature:** Reader Experience v1.0 — Phase System + Milestone Card System  
+**SW Cache Name:** `our-legacy-v16-reader-experience`  
+**JS Bundle:** `index-DhbwAEPe.js`  
+**CSS Bundle:** `index-BgKcku5-.css`  
+**Git Commit:** `ab8666a` — `feat(reader): Phase System + Milestone Card System v1.0`  
+**Commit Range:** `da6fce8..ab8666a main -> main`  
+**Deploy Script:** `deploy-reader-experience-v1.ps1`
+
+**Components deployed:**
+- `readerContent.ts`: `MilestoneCardPage` type, MC-01 (Phase I completion card), `MILESTONE_OPENING_CARDS` (MC-02)
+- `EbookReader.tsx`: `MilestoneCardView` component, session-split logic (`mc01Read`/`mc01Session`), `handleMilestoneContinue`
+- `BookDetail.tsx`: Journey tab (9-phase map, `getPhaseState()`, `PHASE_JOURNEY` data)
+- `milestone-cards.css`: Phase accent CSS vars, mc-card full-screen layout, night mode support
+- `book-detail.css`: `bd-journey-*` CSS for Journey tab
+- `main.tsx`: `milestone-cards.css` import
+
+**Verification:** 12/12 live QA checks PASSED — 7 July 2026
+
+### Frozen Systems
+
+| System | Frozen Date | Notes |
+|--------|------------|-------|
+| Phase System | 6 July 2026 | 9-phase structure — no structural changes permitted |
+| Milestone Card System v1.0 | 7 July 2026 | MC-01 (amber) + MC-02 (indigo); no new cards without Editorial Decision |
+| Reader Experience v1.0 | 7 July 2026 | No reader changes without an Editorial Decision |
+| Phase I Content (L1–L11) | 6 July 2026 | All 11 lessons permanently sealed |
+
+### Framework Documents Updated in Phase 9
+
+- **13 Release History — RELEASE HISTORY.md:** v16-reader-experience entry added; planned v16/v17 renumbered to v17/v18
+- **16 Checklists — LESSON MILESTONE TRACKER.md:** Reader Experience v1.0 platform milestone entry added
+- **11 Deployment and Technical Workflow — DEPLOYMENT EVIDENCE REGISTER.md:** v15-lesson11 entry completed; v16-reader-experience entry added; Quick Reference updated
+- **23 Phase System — READER EXPERIENCE STANDARD.md:** Freeze declaration section added
+- **SIRAJONE MASTER HANDBOOK:** L11 status corrected; SW version updated to v16; Reader Experience status added; next step updated to L12
+- **19 Version History — VERSION HISTORY.md (this file):** Phase 9 added
+
+---
+
 ## FRAMEWORK VERSION NUMBERING
 
 The SIRAJONE EDUCATIONAL FRAMEWORK uses semantic versioning:
@@ -232,23 +329,24 @@ The SIRAJONE EDUCATIONAL FRAMEWORK uses semantic versioning:
 |---------|------|--------|-------------|
 | v1.0 | 29 June 2026 | FROZEN | First formal release — 22 folders, 37 documents, all 10 lessons documented |
 | v1.1 | 4 July 2026 | FROZEN | Phase 7 update — 23 folders, 41 documents; corrective deploys v13 and v14 documented |
+| v1.2 | 6 July 2026 | FROZEN | Phase 8 update — L11 sealed; Phase One complete; L12/L13 planning entries added |
+| v1.3 | 7 July 2026 | CURRENT | Phase 9 update — Reader Experience v1.0 frozen; Phase System + Milestone Cards frozen |
 | v2.0 | TBD | Future | Volume I complete (~30 lessons) |
 | v3.0 | TBD | Future | Volume II begins (Companions series) |
 
-**Current framework version: v1.1 (FROZEN — 4 July 2026)**
-**Official release document:** See FRAMEWORK RELEASE v1.0.md (this folder) — v1.1 appended below
+**Current framework version: v1.3 (7 July 2026)**
+**Official release document:** See FRAMEWORK RELEASE v1.0.md (this folder) — v1.1/v1.2/v1.3 appended below
 **How to make changes:** See 21 — CHANGELOG RULES
 
 ---
 
 ## WHAT COMES NEXT
 
-Version 1.1 is frozen. The next work is Lesson 11 — The First Revelation.
+Version 1.3 is current. Reader Experience v1.0 is frozen. The next work is Lesson 12 — Retreats to Cave Ḥirāʾ.
 
-**Lesson 11 plan:**
-- Primary source: Ṣaḥīḥ al-Bukhārī Ḥadīth 3 (ʿĀʾishah's narration)
-- Key content: Cave Ḥirāʾ, the embrace, Sūrat al-ʿAlaq (first 5 verses), Khadījah's response ("Wallāhi, lā yukhzīka Allāhu abadan"), Waraqah ibn Nawfal's recognition, the fatrah (gap before second Revelation)
-- SW version: `our-legacy-v15-lesson11`
-- Framework version after L11: v1.2 (minor) or determined at time of freeze
+**Lesson 12 plan:**
+- Content: The spiritual search that precedes the First Revelation — the Prophet's retreat to Cave Ḥirāʾ
+- SW version: `our-legacy-v17-lesson12` (planned)
+- Framework version after L12: v1.4 (minor) or determined at time of freeze
 
-The framework archive is now the permanent operating manual for the project. It is referenced before each new lesson begins and updated with each deploy as v1.1, v1.2, etc.
+The framework archive is now the permanent operating manual for the project. It is referenced before each new lesson begins and updated with each deploy as v1.1, v1.2, v1.3, etc.

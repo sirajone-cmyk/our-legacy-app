@@ -53,6 +53,9 @@ All Qurʾānic citations are verified against Quran.com (King Fahd Complex trans
 | Q-006 | 9:119 | L10 (Segment 1 virtue verse) | Sūrat al-Tawbah — "O you who believe, fear Allāh and be with the truthful" | ✅ VERIFIED |
 | Q-007 | 30:21 | L10 (Segment 2 virtue verse) | Sūrat al-Rūm — "And among His signs is that He created for you from yourselves mates..." | ✅ VERIFIED |
 | Q-008 | 2:187 | L10 (Segment 3 virtue verse) | Sūrat al-Baqarah — "They are a garment for you and you are a garment for them" | ✅ VERIFIED |
+| Q-009 | 2:125 | L11 (Ibrahimic Ka'bah context) | "And We charged Ibrāhīm and Ismāʿīl: Purify My House for those who perform ṭawāf..." | 🔲 PENDING — to be verified at lesson writing |
+| Q-010 | 2:127 | L11 (Ibrahimic foundations) | "And [recall] when Ibrāhīm was raising the foundations of the House and [with him] Ismāʿīl..." | 🔲 PENDING — to be verified at lesson writing |
+| Q-011 | 3:96–97 | L11 (Ka'bah's antiquity and sanctity) | "Indeed, the first House [of worship] established for mankind was that at Makkah — blessed and a guidance for the worlds..." | 🔲 PENDING — to be verified at lesson writing |
 
 ---
 
@@ -63,7 +66,8 @@ All Qurʾānic citations are verified against Quran.com (King Fahd Complex trans
 | B-001 | 52 | L5 Memory Gem (joint with Muslim 1599) | "Indeed, in the body there is a piece of flesh — if it is sound, the whole body is sound; and if it is corrupt, the whole body is corrupt. Indeed, it is the heart." | ✅ VERIFIED |
 | B-002 | 3816 | L10 context | ʿĀʾishah's account of the Prophet's frequent mention of Khadījah, sending portions of slaughtered sheep to her friends, and her palace of Qaṣab. This is NOT the Memory Gem source. | ✅ VERIFIED (distinct from Memory Gem) |
 | B-003 | 3818 | L10 (cross-reference only) | ʿĀʾishah's remark about Khadījah; the Prophet's shorter-form defence: "Indeed she was, indeed she was. I had my children with her." Same event as Musnad Aḥmad 24864 — shorter wording. | ✅ VERIFIED |
-| B-004 | 3 | Reserved for L11 | ʿĀʾishah's narration of the First Revelation — Jibrīl's descent in Cave Ḥirāʾ, the embrace, the first five verses of Sūrat al-ʿAlaq. PRIMARY SOURCE for L11. | ⚠️ PARTIAL (known; full verification to be done at L11 writing stage) |
+| B-004 | 3 | Reserved for L13 | ʿĀʾishah's narration of the First Revelation — Jibrīl's descent in Cave Ḥirāʾ, the embrace, the first five verses of Sūrat al-ʿAlaq. PRIMARY SOURCE for L13. | ⚠️ PARTIAL (known; full verification to be done at L13 writing stage) |
+| B-005 | 1583 | L11 Memory Gem (joint with Muslim 1333a) | The Prophet ﷺ to ʿĀʾishah ؓ: "Were it not for the fact that your people are close to the Pre-Islamic Period of ignorance, I would have done so [demolished the Ka'bah and rebuilt it on Ibrāhīm's foundations]." Sub-narrator ʿAbdullāh ibn ʿUmar confirms the Ḥijr connection. Kitāb al-Ḥajj, Chapter 42, Book 25 Ḥadīth 69. | ✅ VERIFIED — Sunnah.com 4 July 2026 |
 
 **Critical distinction (ED-012):** Bukhārī 3816 ≠ source of the L10 Memory Gem. The Memory Gem wording ("She believed in me when people disbelieved me...") is from Musnad Aḥmad 24864. Bukhārī 3818 = same event in shorter form. See ED-012 for full record.
 
@@ -75,6 +79,7 @@ All Qurʾānic citations are verified against Quran.com (King Fahd Complex trans
 |--------|----------|---------|---------|----------|
 | M-001 | 1599 | L5 Memory Gem (joint with Bukhārī 52) | Ḥadīth of the heart — same narration as Bukhārī 52, Muslim's isnad. | ✅ VERIFIED |
 | M-002 | 2430 | L10 (Companion context) | The Prophet named Khadījah among the four greatest women who ever lived. | ⚠️ PARTIAL — event confirmed; exact number referenced in Companion but full text not read back |
+| M-003 | 1333a | L11 Memory Gem (joint with Bukhārī 1583) | The Prophet ﷺ to ʿĀʾishah ؓ: "Had your people not been unbelievers in the recent past, I would have demolished the Ka'bah and would have rebuilt it on the foundation (laid) by Ibrāhīm; for when the Quraysh had built the Ka'bah, they reduced its (area), and I would also have built (a door) in the rear." More complete wording than Bukhārī 1583. Kitāb al-Ḥajj, Chapter 69, Book 15 Ḥadīth 444. | ✅ VERIFIED — Sunnah.com 4 July 2026 |
 
 ---
 
@@ -110,6 +115,7 @@ Historical reports from Ibn Hishām's Sīrah (via Ibn Isḥāq) are classified a
 | IH-006 | Ḥilf al-Fuḍūl — The Pact of the Virtuous | L9 | The cheated Yemeni merchant; the covenant at Ibn Judʿān's house | 📖 HISTORICAL |
 | IH-007 | Marriage of Khadījah and the Prophet ﷺ | L10 | Marriage proposal; Nafīsah; the nikāḥ | 📖 HISTORICAL |
 | IH-008 | The Prophet's title Al-Amīn | L9 | How the title was earned through years of character | 📖 HISTORICAL |
+| IH-009 | The Rebuilding of the Kaʿbah — complete narrative | L11 | Fire + flood damage; snake/eagle episode; ḥalāl-money rule; Byzantine carpenter Bāqūm; tribal division; Black Stone dispute; blood pact; Abū Umayyah's proposal; cloth solution; Ka'bah complete with Ḥijr outside | 📖 HISTORICAL |
 
 ---
 
@@ -132,7 +138,16 @@ The following are in the app but have not been fully read-back verified against 
 |--------|--------|--------|-----------------|
 | M-002 | Ṣaḥīḥ Muslim 2430 | L10 | Read back full text of ḥadīth 2430 to confirm it names Khadījah among the four greatest women |
 | T-001 | Jāmiʿ al-Tirmidhī 3620 | L8 | Read back full text and confirm the paraphrased Memory Gem reflects the narration accurately |
-| B-004 | Ṣaḥīḥ al-Bukhārī 3 | L11 | Full verification required before L11 writing begins |
+| B-004 | Ṣaḥīḥ al-Bukhārī 3 | L13 | Full verification required before L13 (First Revelation) writing begins |
+| Q-009 | Qurʾān 2:125 | L11 | Verify at Quran.com before use in lesson |
+| Q-010 | Qurʾān 2:127 | L11 | Verify at Quran.com before use in lesson |
+| Q-011 | Qurʾān 3:96–97 | L11 | Verify at Quran.com before use in lesson |
+
+**Resolved (previously pending, now verified):**
+| Ref ID | Source | Resolved | Notes |
+|--------|--------|----------|-------|
+| B-005 | Ṣaḥīḥ al-Bukhārī 1583 | ✅ 4 July 2026 | L11 Memory Gem — Sunnah.com confirmed |
+| M-003 | Ṣaḥīḥ Muslim 1333a | ✅ 4 July 2026 | L11 Memory Gem — Sunnah.com confirmed |
 
 ---
 

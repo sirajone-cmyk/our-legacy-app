@@ -282,7 +282,7 @@ The `archive-sync.ps1` script at the root of OneDrive handles the OneDrive-to-De
 
 ## PART 13 — CURRENT PROJECT STATE
 
-### Lessons Complete (as of June 2026)
+### Lessons Complete (as of 7 July 2026)
 
 | Lesson | Title | Status |
 |--------|-------|--------|
@@ -295,30 +295,45 @@ The `archive-sync.ps1` script at the root of OneDrive handles the OneDrive-to-De
 | L7 | ʿAbd al-Muṭṭalib and the Years of Guardianship | Written / Built / Deployed / Verified / Complete |
 | L8 | The Journey to Shām | Written / Built / Deployed / Verified / Complete |
 | L9 | Ḥilf al-Fuḍūl — The Pact of the Virtuous | Written / Built / Deployed / Verified / Complete |
-| L10 | Khadījah — A Home Prepared by Allah | Written / Built / Deployed / Verified / Complete |
-| L11 | The First Revelation | NOT STARTED |
+| L10 | Khadījah — A Home Prepared by Allāh | Written / Built / Deployed / Verified / Complete |
+| L11 | The Wisdom of Al-Amīn — The Rebuilding of the Kaʿbah | Written / Built / Deployed / Verified / **SEALED 6 July 2026** |
+
+**Phase One (L1–L11) — Before Prophethood: COMPLETE AND SEALED**
+
+### Reader Experience Status (7 July 2026)
+
+| System | Status |
+|--------|--------|
+| Phase System (9 phases) | ✅ FROZEN — 6 July 2026 |
+| Milestone Card System v1.0 | ✅ FROZEN — 7 July 2026 |
+| Reader Experience v1.0 | ✅ FROZEN — 7 July 2026 |
+| Journey Tab | ✅ LIVE — BookDetail Journey tab |
+| Phase I Content (L1–L11) | ✅ SEALED — no changes permitted |
 
 ### Technical State
 - Live URL: https://sirajone-786.web.app
-- SW Version: our-legacy-v14-chapter-fix
-- Bundle: index-Df5LRBgD.js (git commit: 9d02143)
-- Total pages: 72 (indices 0–71)
-- Progress denominator: 71
-- All 10 Companions live and verified
+- SW Version: `our-legacy-v16-reader-experience`
+- JS Bundle: `index-DhbwAEPe.js` | CSS Bundle: `index-BgKcku5-.css`
+- Git Commit: `ab8666a`
+- Total pages: 79 (indices 0–78)
+- Progress denominator: 78
+- All 11 Companions live and verified
 - ED-012 correction live (Musnad Aḥmad 24864 confirmed as L10 Memory Gem source)
 - ED-013 correction live (ghost Baḥīrā chapter removed; chapters renumbered 10–29 → 9–28)
+- ED-014: L11 reader review — sealed without correction (6 July 2026)
 
 ---
 
 ## PART 14 — FUTURE ROADMAP
 
 ### Immediate Next Step
-Write Lesson 11 — The First Revelation.
-Primary source: Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (ʿĀʾishah's narration).
-Key content: Cave Ḥirāʾ, the embrace, the first five verses, Khadījah's response, Waraqah ibn Nawfal, the fatrah.
+Write Lesson 12 — Retreats to Cave Ḥirāʾ.
+Content: The spiritual search that precedes the First Revelation — the Prophet's ﷺ years of retreat and ḥanīfiyyah.
+Editorial boundary: L12 covers retreats up to but NOT including the First Revelation. The First Revelation (Jibrīl's descent, the embrace, Sūrat al-ʿAlaq) belongs exclusively to L13 (ED-002).
+Planned SW: `our-legacy-v17-lesson12`
 
-### Near-Term (L11–L15)
-- Continue the Meccan period through the Hijrah.
+### Near-Term (L12–L15)
+- Continue Phase Two — Beginning of Revelation (L12 onward).
 - Write Research Archives for L2–L9 (documentation gap, not blocking).
 - Expand the Profiles and Maps tabs as more lesson content is added.
 
@@ -337,10 +352,18 @@ Key content: Cave Ḥirāʾ, the embrace, the first five verses, Khadījah's res
 ## PART 15 — FRAMEWORK VERSION INFORMATION
 
 **SIRAJONE EDUCATIONAL FRAMEWORK**
-Version: 1.1 — FROZEN
-Release Date: 4 July 2026 (v1.0: 29 June 2026)
+Version: 1.3 — CURRENT
+Release Date: 7 July 2026 (v1.0: 29 June 2026 | v1.1: 4 July 2026 | v1.2: 6 July 2026)
 
-**What Version 1.1 Contains:**
+**What Version 1.3 Contains:**
+- 23 numbered folders (00–22) + ROOT
+- All v1.2 content plus: Phase System specification (folder 23 — 4 new documents), Reader Experience v1.0 freeze, Milestone Card System v1.0, Reader Experience Standard, Phase System Specification, Milestone Card Archive, Transition Writing Guide; all version registers updated to reflect v16-reader-experience deploy
+
+**What Version 1.2 Contained:**
+- 23 numbered folders (00–22) + ROOT
+- L11 sealed; Phase One complete; L12/L13 planning entries added
+
+**What Version 1.1 Contained:**
 - 23 numbered folders (00–22) + ROOT
 - 41 documents (including this Master Handbook)
 - All v1.0 content plus: Reference Vault (folder 22), Deployment Evidence Register, Source Verification Register, Lesson Milestone Tracker; ED-013 documented; all version registers updated

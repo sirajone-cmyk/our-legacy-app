@@ -238,3 +238,31 @@ This distinction must be preserved in all citations.
 
 **Authority:** Project founder  
 **Consequences:** The SIRAH_CHAPTERS array must never have a stub entry without a corresponding lesson in `readerContent.ts`. Before adding a new chapter entry, confirm the lesson content exists first. The Lesson Milestone Tracker (16 Checklists) reflects the correct chapter numbering post-ED-013.
+
+---
+
+### ED-014 — Lesson 11 Reader Review: Three Minor Wording Observations, Decision to Seal Without Correction
+**Date:** 6 July 2026  
+**Lesson(s) Affected:** L11 — The Rebuilding of the Kaʿbah  
+**Type:** Reader experience review — post-deploy  
+**SW Version at review:** `our-legacy-v15-lesson11` | Bundle `index-CHwaZm3u.js`
+
+**Context:** After successful deployment and 25/25 live verification, a full reader experience review was conducted — reading all 7 pages (72–78) and the Companion as a first-time reader, not as a developer. The review found no flow problems, no repeated ideas, no abrupt transitions, and no comprehension gaps. Three minor wording observations were noted.
+
+**Observation 1:** Segment 1, "The Craftsman From the Sea" — the word "craftsman" appears in two adjacent sentences: "A skilled craftsman from outside Arabia named Bāqūm... became the craftsman." Minor redundancy.
+
+**Observation 2:** Segment 3, "The Cloth" — "to take hold of one of the corners or edges of the cloth" — "or edges" is imprecise; the cloth has four corners, one per tribal representative. The Companion's own quickReview correctly says "hold a corner."
+
+**Observation 3:** Closing page, paragraph 2 — "carrying a knowledge that no one else knew he was carrying" — the word "carrying" appears twice within the same clause, audible on re-reading.
+
+**Alternatives Considered:**
+1. Correct all three observations before sealing (minor edits, no re-deploy required — the corrected source files would be in OneDrive only until the next full lesson deploy).
+2. Seal without correction and record observations here for future maintenance pass.
+3. Correct only Observation 3 (the most audible) and seal.
+
+**Decision: Seal without correction (Option 2).**
+
+**Why:** All three observations are below the threshold for a corrective deploy. None produce confusion, misattribution, or factual inaccuracy. None affect the reader's comprehension or emotional experience of the lesson — the post-deploy review independently confirmed that the lesson reads as a complete, publishable work. The corrections would be cosmetic prose polish, and the appropriate moment for cosmetic polish is a future maintenance pass covering multiple lessons simultaneously, not a single-lesson correction deploy.
+
+**Authority:** Project founder  
+**Consequences:** The three observations are logged here and in Section 17 of the L11 Research Archive. They are candidates for a future multi-lesson polish pass (not a dedicated deploy). No code change required before beginning L12.

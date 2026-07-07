@@ -150,23 +150,56 @@ Each entry contains:
 
 ---
 
-### v15-lesson11 — Lesson 11 (PLANNED)
+### v15-lesson11 — Lesson 11: The Wisdom of Al-Amīn
 
-**SW Cache Name (planned):** `our-legacy-v15-lesson11`  
-**Bundle Hash:** TBD  
-**Git Commit:** TBD  
-**Date:** TBD — after Framework v1.1 freeze  
-**Trigger:** New lesson — Lesson 11 (First Revelation — Iqraʾ)  
+**SW Cache Name:** `our-legacy-v15-lesson11`  
+**Bundle:** `index-CHwaZm3u.js` (824,227 bytes)  
+**Git Commit:** see git log (lesson11 corrective deploy)  
+**Date:** 5–6 July 2026  
+**Trigger:** New lesson — Lesson 11: The Wisdom of Al-Amīn: The Rebuilding of the Kaʿbah
 
-**What will be deployed:**
-- New PartDividerPage (Part 11, pageIndex 72) + segments + Reflection + Closing in readerContent.ts
-- BookDetail.tsx: Chapter 11 unlocked with pageIndex: 72
-- lessonEnrichmentData.ts: sirah_journey:11 Companion added
-- libraryData.ts: progress denominator updated (71 → new value)
-- sw.js: bumped to v15  
+**What was deployed:**
+- New PartDividerPage (Part 11, pageIndex 72) + 4 segments + Reflection + Closing in readerContent.ts
+- BookDetail.tsx: Chapter 12 unlocked with pageIndex: 72
+- lessonEnrichmentData.ts: sirah_journey:11 Companion added (all 9 sections)
+- libraryData.ts: progress denominator updated (71 → 78)
+- sw.js: bumped from v14-chapter-fix to v15-lesson11
 
-**Primary source:** Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (ʿĀʾishah's narration of the First Revelation)  
-**First Revelation Rule:** The scene in Cave Ḥirāʾ — Jibrīl's descent, the embrace, the first 5 verses — must not appear in any earlier lesson (ED-002).
+**Verification:** 25/25 live checks PASSED  
+**Reader Review (ED-014):** ✅ PASSED — sealed without correction, 6 July 2026
+
+**Deploy complications resolved:**
+1. Script inaccessibility (sandbox path vs. Windows path) — resolved
+2. PowerShell 5.1 encoding failure (em dash → parse error) — resolved with UTF-8 BOM + ASCII-only content
+3. TypeScript TS2345 in EbookReader.tsx — resolved with `as string` type assertion
+
+---
+
+### v16-reader-experience — Reader Experience v1.0
+
+**SW Cache Name:** `our-legacy-v16-reader-experience`  
+**JS Bundle:** `index-DhbwAEPe.js`  
+**CSS Bundle:** `index-BgKcku5-.css`  
+**Git Commit:** `ab8666a`  
+**Commit Range:** `da6fce8..ab8666a main -> main`  
+**Date:** 7 July 2026  
+**Trigger:** Platform milestone — Phase System + Milestone Card System v1.0  
+**Deploy Script:** `deploy-reader-experience-v1.ps1`
+
+**What was deployed:**
+- `readerContent.ts`: `MilestoneCardPage` type, MC-01 (Phase I completion card), `MILESTONE_OPENING_CARDS` (MC-02)
+- `EbookReader.tsx`: `MilestoneCardView`, session-split logic (`mc01Read`/`mc01Session`), `handleMilestoneContinue`
+- `BookDetail.tsx`: Journey tab — 9-phase map, `getPhaseState()`, `PHASE_JOURNEY` data
+- `milestone-cards.css`: Phase accent CSS vars, mc-card full-screen layout, night mode
+- `book-detail.css`: `bd-journey-*` CSS for Journey tab
+- `main.tsx`: `milestone-cards.css` import
+
+**Verification:** 12/12 live QA checks PASSED — 7 July 2026
+
+**Frozen systems (this deploy):**
+- Phase System: FROZEN 6 July 2026
+- Milestone Card System v1.0: FROZEN 7 July 2026
+- Reader Experience v1.0: FROZEN 7 July 2026
 
 ---
 
@@ -179,9 +212,10 @@ Each entry contains:
 | v12-lesson10 | index-Ba11uaJw | (see git log) | June 2026 | L10 deploy |
 | v13-citation-fix | index-ZYobQEZ4 | 191b7f8 | 4 July 2026 | ED-012 correction |
 | v14-chapter-fix | index-Df5LRBgD | 9d02143 | 4 July 2026 | Ghost chapter fix |
-| v15-lesson11 | TBD | TBD | Planned | L11 deploy |
+| v15-lesson11 | index-CHwaZm3u | (see git log) | 5–6 July 2026 | L11 deploy |
+| v16-reader-experience | index-DhbwAEPe | ab8666a | 7 July 2026 | Reader Experience v1.0 |
 
-**Current live version:** `our-legacy-v14-chapter-fix`  
-**Current live bundle:** `index-Df5LRBgD.js`  
-**Current git HEAD:** `9d02143`  
+**Current live version:** `our-legacy-v16-reader-experience`  
+**Current live bundle:** `index-DhbwAEPe.js`  
+**Current git HEAD:** `ab8666a`  
 **Live site:** https://sirajone-786.web.app

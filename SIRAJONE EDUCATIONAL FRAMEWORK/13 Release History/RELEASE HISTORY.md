@@ -169,6 +169,8 @@ See **09 — EDITORIAL DECISIONS LOG, ED-013** for full record.
 **Date:** 4 July 2026  
 **Type:** Framework documentation update — no app deploy required  
 **Framework Version:** v1.1  
+**Git Commit:** `f9ba094` — `docs: freeze SirajOne Educational Framework v1.1 -- add Reference Vault, Deployment Evidence Register, Source Verification Register, Lesson Milestone Tracker, ED-013`  
+**Commit range:** `9d02143..f9ba094 main -> main` (41 objects pushed)  
 
 **What was added:**
 - New folder 22: REFERENCE VAULT (master source catalogue)
@@ -187,19 +189,106 @@ See **09 — EDITORIAL DECISIONS LOG, ED-013** for full record.
 
 ---
 
+### Release v15-lesson11 — Lesson 11 (The Rebuilding of the Kaʿbah)
+**Date:** 5–6 July 2026  
+**SW Cache Name:** `our-legacy-v15-lesson11`  
+**Bundle:** `index-CHwaZm3u.js` (824,227 bytes)  
+**Git Commit:** `feat: Lesson 11 - The Rebuilding of the Kabah + L11 Companion + Chapter 12 unlock + SW v15`  
+**Deploy Script:** `lesson11-corrective-deploy.ps1` at C:\Dev\SirajOne\OUR_LEGACY_APP
+
+**Lesson Added:** Lesson 11 — The Wisdom of Al-Amīn: The Rebuilding of the Kaʿbah  
+**Companion Added:** `sirah_journey:11` — L11 Companion  
+**Chapter Unlocked:** Chapter 12 (pageIndex: 72)  
+**Pages After Release:** 79 (indices 0–78)  
+**Progress Denominator:** 78  
+
+**Phase Milestone: ✅ Phase One Complete — Before Prophethood (L1–L11)**  
+L11 is the final lesson of Phase One. The sealing of L11 on 6 July 2026 marks the completion of the entire pre-prophetic period of the Sīrah series.
+
+**Content Summary:**
+- Part Divider (Part 11): "He was thirty-five years old. The most respected man in Makkah..."
+- Segment 1: The House That Needed Rebuilding — Virtue: Tawqīr (Reverence) — Sūrah Āl ʿImrān 3:96
+- Segment 2: The Rules Before the Stones — Virtue: Waraʿ (Scrupulousness) — Sūrah al-Baqarah 2:267
+- Segment 3: Blood Pact and a Cloth — Virtue: Amānah (Trustworthiness) — Sūrah al-Nisāʾ 4:58
+- Segment 4: The Wisdom That Lasted — Virtue: Ḥikmah (Wisdom) — Memory Gem: Bukhārī 1583 + Muslim 1333a
+- Memory Gem: "Were your people not so recently returned from kufr, I would have demolished the Ka'bah and rebuilt it on the foundations of Ibrahim." — Ṣaḥīḥ al-Bukhārī 1583 / Ṣaḥīḥ Muslim 1333a
+- Discovery Note: Ḥijr → Maps (Makkah card); Abū Umayyah + ʿĀʾishah → Profiles
+- Next Lesson Preview: "The cave of Hira was calling him more insistently..."
+
+**Issues Encountered:**
+1. Original `lesson11-deploy.ps1` had three independent failures: (a) script written to inaccessible sandbox folder; (b) PowerShell 5.1 encoding failure (em dash U+2014 → byte 0x94 in Windows-1252, causing cascade parse errors); (c) SW regex mismatch (double-quote delimiter vs single-quote pattern). See corrective deploy writeup in DEPLOYMENT WORKFLOW.
+2. TypeScript TS2345 error in EbookReader.tsx (introduced by first failed deploy syncing a stale OneDrive version). Fixed with `as string` type assertion before corrective deploy.
+3. Browser SW cache serving stale v14 bundle after deploy. Resolved by forced page reload.
+
+**Verification Result:** 25/25 live checks PASSED  
+**Reader Review (6 July 2026):** PASSED — lesson sealed. Three minor prose observations noted (ED-014); decision to seal without correction.
+
+---
+
+## PHASE MILESTONES
+
+| Phase | Lessons | Sealed Date |
+|-------|---------|-------------|
+| Phase One — Before Prophethood | L1–L11 | 6 July 2026 |
+| Phase Two — Beginning of Revelation | L12 onward | In progress |
+
+---
+
+### Release v16-reader-experience — Reader Experience v1.0 (Phase System + Milestone Cards)
+**Date:** 7 July 2026  
+**SW Cache Name:** `our-legacy-v16-reader-experience`  
+**Bundle:** `index-DhbwAEPe.js` / `index-BgKcku5-.css`  
+**Git Commit:** `ab8666a` — `feat(reader): Phase System + Milestone Card System v1.0`  
+**Full commit range:** `da6fce8..ab8666a main -> main`  
+**Deploy Script:** `deploy-reader-experience-v1.ps1` at C:\Dev\SirajOne\OUR_LEGACY_APP
+
+**Type:** Feature deploy — Reader Experience v1.0  
+**Trigger:** Phase A — Complete Reader Experience (Phase System + Milestone Cards)
+
+**What was added:**
+- `readerContent.ts`: `MilestoneCardPage` type; MC-01 completion card as final page of sirah_journey lesson; `MILESTONE_OPENING_CARDS` export with MC-02 opening card
+- `EbookReader.tsx`: `MilestoneCardView` component; session-split logic (`effectivePage` useMemo using dual localStorage/sessionStorage); `handleMilestoneContinue`; touch/keyboard suppression on milestone cards; full nav chrome hidden when `isMilestoneCard`
+- `BookDetail.tsx`: Journey tab with `PHASE_JOURNEY` data (9 phases), `getPhaseState()` function (reads `our_legacy_mc_read:*` from localStorage), `JourneyTab` component with expand/collapse per phase
+- `milestone-cards.css` (new file): Phase accent variables `--mc-phase-1` through `--mc-phase-9`; `.mc-card` layout; `.mc-rule`; `.mc-card__coming-soon`; night mode variants; `.book-reader-app.mc-active` suppressions
+- `book-detail.css`: `bd-journey-*` CSS for all 3 phase states (complete/current/future), expanded card, night mode
+- `main.tsx`: `import "./styles/milestone-cards.css"` added
+
+**Milestone Cards Deployed:**
+- MC-01 (completion): PHASE ONE COMPLETE · Before Prophethood · Lessons 1–11 · Phase 1 amber accent (`#b8740a`)
+- MC-02 (opening): PHASE TWO · The Descent of Light · Coming Soon (L12 not yet written) · Phase 2 indigo accent (`#2c3875`)
+
+**Pages After Release:** 80 (indices 0–79, MC-01 is index 79 — virtual; not in numbered page count)  
+**No lesson content added.** No Companion changes. Phase I content sealed.
+
+**Verification Result:** 12/12 PASS — 7 July 2026  
+See QA checklist: MC-01 ✅, Continue exit ✅, MC-02 session-split ✅, Journey tab ✅, Progress ✅, Continue Reading ✅, Bookmarks ✅, Mobile ✅, Desktop ✅, Offline ✅, Console errors ✅, TypeScript ✅
+
+**Frozen systems:**
+- Phase System: FROZEN (6 July 2026)
+- Milestone Card System v1.0: FROZEN (7 July 2026)
+- Reader Experience v1.0: FROZEN (7 July 2026)
+
+---
+
 ## UPCOMING RELEASES (PLANNED)
 
-### Release v15-lesson11 — Lesson 11 (First Revelation)
+### Release v17-lesson12 — Lesson 12 (Retreats to Cave Ḥirāʾ)
 **Status:** Not yet written  
-**SW Cache Name (planned):** `our-legacy-v15-lesson11`  
+**Phase:** Phase Two — Beginning of Revelation  
+**SW Cache Name (planned):** `our-legacy-v17-lesson12`  
 **Planned Content:**
-- The First Revelation in Cave Ḥirāʾ
-- Bukhārī 3 (ʿĀʾishah's narration) as the primary source
-- Jibrīl's embrace and the five verses of Surah al-ʿAlaq
-- Khadījah's response: "Wallāhi, lā yukhzīka Allāhu abadan"
-- Waraqah ibn Nawfal's recognition
-- The fatrah (gap before the second Revelation)
-**Pages After Release (estimated):** 79 (indices 0–78, if 4-segment lesson)
-**Progress Denominator (estimated):** 78
-**Chapter to Unlock:** Chapter 12 (pageIndex: 72)
-**Companion Key:** `sirah_journey:11`
+- The years of spiritual withdrawal (ḥanīfiyyah practice, retreat from idol culture)
+- The Prophet's ﷺ retreats to Cave Ḥirāʾ — Mount al-Nūr, months of seclusion
+- Khadījah's role: provisioning, waiting, steadfastness
+- The spiritual search before revelation — the questions the idols could not answer
+- **Editorial boundary:** ends before First Revelation (which belongs to L13)
+**Pages After Release (estimated):** 86 (indices 0–85, if 7-page lesson)
+**Progress Denominator (estimated):** 85
+**Chapter to Unlock:** Chapter 13 (pageIndex: 79)
+**Companion Key:** `sirah_journey:12`
+
+### Release v18-lesson13 — Lesson 13 (The First Revelation)
+**Status:** Not yet written  
+**Primary Source:** Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (ʿĀʾishah's narration) — Tier One  
+**Content:** Jibrīl's descent, the embrace, Iqraʾ, return to Khadījah, Waraqah ibn Nawfal  
+**Companion Key:** `sirah_journey:13`
