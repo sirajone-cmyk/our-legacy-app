@@ -18,9 +18,11 @@ import {
   ChevronLeft,
   ChevronRight,
   Clock,
+  Compass,
   List,
   MapPin,
   ScrollText,
+  X,
   User,
 } from "lucide-react";
 import React, { useMemo, useState } from "react";
@@ -389,7 +391,230 @@ const SIRAH_ERA_GROUPS: Array<{ label: string; period: string; from: number; to:
 
 // ── Tab type ──────────────────────────────────────────────────────────────────
 
-type DetailTab = "chapters" | "timeline" | "maps" | "profiles" | "references";
+type DetailTab = "chapters" | "journey" | "timeline" | "maps" | "profiles" | "references";
+
+// ── Phase Journey data ────────────────────────────────────────────────────────
+//
+// Source: PHASE SYSTEM SPECIFICATION.md §3 (frozen 6 July 2026)
+// Accent colours: PHASE SYSTEM SPECIFICATION.md §7
+// This is a MAP — not a tracker. Never show percentages, counts, or metrics.
+
+type PhaseState = "complete" | "current" | "future";
+
+type PhaseJourneyEntry = {
+  phase: number;
+  name: string;
+  subtitle: string;
+  /** CSS variable name (defined in milestone-cards.css) */
+  accentVar: string;
+  /** localStorage key that marks this phase as complete */
+  completionKey: string;
+  /** MC card text shown when user taps a completed phase */
+  completionCardBody: string[];
+  completionCardHeading: string;
+  completionCardSubheading: string;
+};
+
+const PHASE_JOURNEY: PhaseJourneyEntry[] = [
+  {
+    phase: 1,
+    name: "Before Prophethood",
+    subtitle: "The making of a man · Lessons 1–11",
+    accentVar: "--mc-phase-1",
+    completionKey: "our_legacy_mc_read:MC-01",
+    completionCardHeading: "PHASE ONE COMPLETE",
+    completionCardSubheading: "Before Prophethood · Lessons 1–11",
+    completionCardBody: [
+      "He never claimed a title for himself.\nThe city gave him one without being asked:\nAl-Amīn — The Trustworthy.",
+      "For thirty-five years, Allah was preparing him.\nFor thirty-five years, he did not know\nwhat he was being prepared for.",
+      "Five more years. Then the mountain."
+    ]
+  },
+  {
+    phase: 2,
+    name: "The Descent of Light",
+    subtitle: "The night the world changed",
+    accentVar: "--mc-phase-2",
+    completionKey: "our_legacy_mc_read:MC-03",
+    completionCardHeading: "PHASE TWO COMPLETE",
+    completionCardSubheading: "The Descent of Light",
+    completionCardBody: []
+  },
+  {
+    phase: 3,
+    name: "The Open Call",
+    subtitle: "Arise and warn",
+    accentVar: "--mc-phase-3",
+    completionKey: "our_legacy_mc_read:MC-04",
+    completionCardHeading: "PHASE THREE COMPLETE",
+    completionCardSubheading: "The Open Call",
+    completionCardBody: []
+  },
+  {
+    phase: 4,
+    name: "The Hardest Years",
+    subtitle: "Loss, trial, and the Night Journey",
+    accentVar: "--mc-phase-4",
+    completionKey: "our_legacy_mc_read:MC-05",
+    completionCardHeading: "PHASE FOUR COMPLETE",
+    completionCardSubheading: "The Hardest Years",
+    completionCardBody: []
+  },
+  {
+    phase: 5,
+    name: "The Hijrah",
+    subtitle: "Everything left behind",
+    accentVar: "--mc-phase-5",
+    completionKey: "our_legacy_mc_read:MC-07",
+    completionCardHeading: "PHASE FIVE COMPLETE",
+    completionCardSubheading: "The Hijrah",
+    completionCardBody: []
+  },
+  {
+    phase: 6,
+    name: "Building a New World",
+    subtitle: "A mosque, a constitution, a calendar",
+    accentVar: "--mc-phase-6",
+    completionKey: "our_legacy_mc_read:MC-08",
+    completionCardHeading: "PHASE SIX COMPLETE",
+    completionCardSubheading: "Building a New World",
+    completionCardBody: []
+  },
+  {
+    phase: 7,
+    name: "The Years of Trial",
+    subtitle: "Battles, mistakes, and Ḥudaybiyyah",
+    accentVar: "--mc-phase-7",
+    completionKey: "our_legacy_mc_read:MC-09",
+    completionCardHeading: "PHASE SEVEN COMPLETE",
+    completionCardSubheading: "The Years of Trial",
+    completionCardBody: []
+  },
+  {
+    phase: 8,
+    name: "The Opening",
+    subtitle: "The gates were opening",
+    accentVar: "--mc-phase-8",
+    completionKey: "our_legacy_mc_read:MC-10",
+    completionCardHeading: "PHASE EIGHT COMPLETE",
+    completionCardSubheading: "The Opening",
+    completionCardBody: []
+  },
+  {
+    phase: 9,
+    name: "The Farewell",
+    subtitle: "The completion of the message",
+    accentVar: "--mc-phase-9",
+    completionKey: "our_legacy_mc_read:MC-12",
+    completionCardHeading: "THE SĪRAH COMPLETE",
+    completionCardSubheading: "OUR LEGACY · The Full Journey",
+    completionCardBody: []
+  }
+];
+
+function getPhaseState(entry: PhaseJourneyEntry, lessonKey?: string): PhaseState {
+  // Phase is complete when its localStorage completion key is set
+  const isComplete = localStorage.getItem(entry.completionKey) === "1";
+  if (isComplete) return "complete";
+
+  // Phase I is current if the reader has started (savedPage >= 2, first lesson page)
+  if (entry.phase === 1 && lessonKey) {
+    const savedPage = Number(localStorage.getItem(`our_legacy_reader_page:${lessonKey}`) ?? "-1");
+    if (savedPage >= 2) return "current"; // passed the cover + part-divider
+  }
+  // TODO: phases 2–9 current detection will be added when those lessons are written
+
+  return "future";
+}
+
+// ── Journey Tab component ─────────────────────────────────────────────────────
+
+function JourneyTab({ lessonKey }: { lessonKey?: string }) {
+  const [expandedPhase, setExpandedPhase] = useState<number | null>(null);
+
+  const handlePhaseClick = (entry: PhaseJourneyEntry, state: PhaseState) => {
+    if (state !== "complete") return;
+    setExpandedPhase(expandedPhase === entry.phase ? null : entry.phase);
+  };
+
+  return (
+    <section className="bd-tab-body bd-journey" aria-label="Phase journey map">
+      <p className="bd-journey-eyebrow">The Journey</p>
+      <p className="bd-journey-note">
+        Nine phases. One life. Each phase opens when the previous one is read.
+      </p>
+
+      <ol className="bd-journey-list" role="list">
+        {PHASE_JOURNEY.map((entry) => {
+          const state = getPhaseState(entry, lessonKey);
+          const isExpanded = expandedPhase === entry.phase;
+
+          return (
+            <li
+              key={entry.phase}
+              className={`bd-journey-item bd-journey-item--${state}`}
+              style={{ "--journey-accent": `var(${entry.accentVar})` } as React.CSSProperties}
+            >
+              <div
+                className="bd-journey-header"
+                role={state === "complete" ? "button" : undefined}
+                tabIndex={state === "complete" ? 0 : undefined}
+                aria-expanded={state === "complete" ? isExpanded : undefined}
+                onClick={() => handlePhaseClick(entry, state)}
+                onKeyDown={(e) => {
+                  if (state === "complete" && (e.key === "Enter" || e.key === " ")) {
+                    e.preventDefault();
+                    handlePhaseClick(entry, state);
+                  }
+                }}
+              >
+                <div className="bd-journey-num-col" aria-hidden="true">
+                  <span className="bd-journey-num">{entry.phase}</span>
+                  {state === "complete" && (
+                    <span className="bd-journey-complete-dot" aria-hidden="true" />
+                  )}
+                </div>
+                <div className="bd-journey-text">
+                  <p className="bd-journey-name">{entry.name}</p>
+                  <p className="bd-journey-subtitle">{entry.subtitle}</p>
+                </div>
+                {state === "complete" && (
+                  <div className="bd-journey-chevron" aria-hidden="true">
+                    {isExpanded ? <X size={14} /> : <ChevronRight size={14} />}
+                  </div>
+                )}
+              </div>
+
+              {/* Completion Card reveal — shown when tapping a completed phase */}
+              {state === "complete" && isExpanded && entry.completionCardBody.length > 0 && (
+                <div className="bd-journey-card" aria-label={`${entry.completionCardHeading} — phase summary`}>
+                  <div className="bd-journey-card-rule" aria-hidden="true" />
+                  <p className="bd-journey-card-heading">{entry.completionCardHeading}</p>
+                  <p className="bd-journey-card-subheading">{entry.completionCardSubheading}</p>
+                  {entry.completionCardBody.map((paragraph, i) => (
+                    <p key={i} className="bd-journey-card-body">
+                      {paragraph.split("\n").map((line, j, arr) =>
+                        j < arr.length - 1 ? <span key={j}>{line}<br /></span> : <span key={j}>{line}</span>
+                      )}
+                    </p>
+                  ))}
+                  <div className="bd-journey-card-rule" aria-hidden="true" />
+                </div>
+              )}
+
+              {/* State indicator for non-complete phases */}
+              {state === "current" && (
+                <div className="bd-journey-state-badge" aria-label="Currently reading this phase">
+                  Reading now
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  );
+}
 
 // ── Arabic initials map ───────────────────────────────────────────────────────
 
@@ -457,20 +682,27 @@ function TabBar({
   active,
   onSelect,
   hasProfiles,
+  hasJourney,
 }: {
   active: DetailTab;
   onSelect: (t: DetailTab) => void;
   hasProfiles: boolean;
+  hasJourney: boolean;
 }) {
   const allTabs: Array<{ id: DetailTab; label: string; icon: React.ElementType }> = [
     { id: "chapters",   label: "Chapters",   icon: List },
+    { id: "journey",    label: "Journey",    icon: Compass },
     { id: "timeline",   label: "Timeline",   icon: Clock },
     { id: "maps",       label: "Maps",       icon: MapPin },
     { id: "profiles",   label: "Profiles",   icon: User },
     { id: "references", label: "References", icon: BookOpen },
   ];
 
-  const tabs = hasProfiles ? allTabs : allTabs.filter((t) => t.id !== "profiles");
+  const tabs = allTabs.filter((t) => {
+    if (t.id === "profiles" && !hasProfiles) return false;
+    if (t.id === "journey"  && !hasJourney)  return false;
+    return true;
+  });
 
   return (
     <nav className="bd-tabs" aria-label="Book sections">
@@ -1447,6 +1679,8 @@ type BookDetailProps = {
 export function BookDetail({ book, onBack, onOpenChapter, onOpenMap: _onOpenMap }: BookDetailProps) {
   const enrichment = useMemo(() => getBookEnrichment(book.id), [book.id]);
   const hasProfiles = Boolean(enrichment?.characterProfiles?.length);
+  // Journey tab: only for the Sīrah series book (phase system lives there)
+  const hasJourney = book.id === "sirah-prophet-001";
 
   const [activeTab, setActiveTab] = useState<DetailTab>("chapters");
   const chapters = useMemo(() => getChaptersForBook(book.id), [book.id]);
@@ -1483,7 +1717,7 @@ export function BookDetail({ book, onBack, onOpenChapter, onOpenMap: _onOpenMap 
         )}
       </div>
 
-      <TabBar active={activeTab} onSelect={setActiveTab} hasProfiles={hasProfiles} />
+      <TabBar active={activeTab} onSelect={setActiveTab} hasProfiles={hasProfiles} hasJourney={hasJourney} />
 
       {activeTab === "chapters" && (
         <section className="bd-tab-body" aria-label="Chapter list">
@@ -1542,6 +1776,10 @@ export function BookDetail({ book, onBack, onOpenChapter, onOpenMap: _onOpenMap 
             </div>
           )}
         </section>
+      )}
+
+      {activeTab === "journey" && hasJourney && (
+        <JourneyTab lessonKey={book.lessonKey} />
       )}
 
       {activeTab === "timeline" && (

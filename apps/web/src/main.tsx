@@ -22,6 +22,7 @@ import "./styles/library.css";
 import "./styles/reader-enhanced.css";
 import "./styles/book-detail.css";
 import "./styles/lesson-guide.css";
+import "./styles/milestone-cards.css";
 
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>

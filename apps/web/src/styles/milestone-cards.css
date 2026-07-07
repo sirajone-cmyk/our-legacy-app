@@ -1,0 +1,265 @@
+/**
+ * OUR LEGACY — Milestone Card System
+ * Phase transition cards: full-screen, two horizontal rules, phase accent tint.
+ *
+ * Spec: PHASE SYSTEM SPECIFICATION.md §7 · MILESTONE CARD ARCHIVE.md v1.1
+ * Milestone Card System v1.0 FROZEN 7 July 2026.
+ *
+ * Design rules (FROZEN — do not alter without a specification revision):
+ * 1. Full-screen — takes the entire viewport, no nav chrome visible
+ * 2. Two thin horizontal rules: one above the heading, one above the footer
+ * 3. Phase accent tint — very subtle background wash, not dominant
+ * 4. No decoration — no icons, no patterns, no rounded panels
+ * 5. Continue prompt: right-aligned, smallest type in the system
+ * 6. Typography: EB Garamond throughout — same register as the reader
+ */
+
+/* ── Phase Accent Colour Variables ──────────────────────────────────────────── */
+:root {
+  --mc-phase-1: #b8740a;   /* warm amber — Before Prophethood */
+  --mc-phase-2: #2c3875;   /* deep indigo — The Descent of Light */
+  --mc-phase-3: #8b4c38;   /* terracotta — The Open Call */
+  --mc-phase-4: #55334f;   /* deep plum — The Hardest Years */
+  --mc-phase-5: #8a6b2e;   /* desert brass — The Hijrah */
+  --mc-phase-6: #2e6f5b;   /* verdant green — Building a New World */
+  --mc-phase-7: #2c4a6e;   /* steel blue — The Years of Trial */
+  --mc-phase-8: #2e6b6a;   /* teal-gold — The Opening */
+  --mc-phase-9: #8a7b68;   /* ivory/warm grey — The Farewell */
+}
+
+/* ── Reader App: mc-active state ─────────────────────────────────────────────
+ * When showing a milestone card, the main reader app gets mc-active.
+ * This allows hiding reader-specific chrome (handled in JSX) and
+ * applying the phase tint to the root container. */
+
+.book-reader-app.mc-active {
+  background: var(--paper);
+}
+
+/* ── Reading Stage: full-height on milestone cards ──────────────────────────── */
+.book-reader-app.mc-active .book-reading-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* ── Milestone Card Root ──────────────────────────────────────────────────────
+ * Full-screen, vertically centred, phase-tinted background. */
+
+.mc-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100dvh;
+  background: color-mix(in srgb, var(--mc-accent, var(--mc-phase-1)) 6%, var(--paper));
+  font-family: var(--font-serif);
+  transition: background 0.4s ease;
+}
+
+/* ── Card Inner: constrained width, vertically padded ───────────────────────── */
+.mc-card__inner {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 480px;
+  padding: var(--sp-16) var(--sp-8);
+  gap: 0;
+}
+
+@media (max-width: 480px) {
+  .mc-card__inner {
+    padding: var(--sp-12) var(--sp-6);
+  }
+}
+
+/* ── Horizontal Rules ────────────────────────────────────────────────────────
+ * Two thin lines — one above the header, one above the footer.
+ * Coloured with the phase accent at reduced opacity. */
+
+.mc-rule {
+  width: 100%;
+  height: 1px;
+  background: color-mix(in srgb, var(--mc-accent, var(--mc-phase-1)) 35%, transparent);
+  margin: 0;
+  flex-shrink: 0;
+}
+
+/* ── Header: heading and subheading ─────────────────────────────────────────── */
+
+.mc-card__header {
+  padding: var(--sp-8) 0 var(--sp-6);
+  text-align: center;
+}
+
+.mc-card__heading {
+  font-family: var(--font-serif);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--mc-accent, var(--mc-phase-1)) 90%, var(--ink));
+  margin: 0 0 var(--sp-2);
+  line-height: var(--leading-tight);
+}
+
+.mc-card__subheading {
+  font-family: var(--font-serif);
+  font-size: var(--text-sm);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--muted);
+  margin: 0;
+  line-height: var(--leading-snug);
+}
+
+/* ── Body: paragraphs and quotation ─────────────────────────────────────────── */
+
+.mc-card__body {
+  padding: var(--sp-8) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+}
+
+.mc-card__paragraph {
+  font-family: var(--font-serif);
+  font-size: var(--text-md);
+  line-height: var(--leading-relaxed);
+  color: var(--ink);
+  margin: 0;
+  text-align: center;
+}
+
+/* ── Quotation block ─────────────────────────────────────────────────────────
+ * Used for authenticated hadith and sīrah narrations.
+ * Indented, restrained — never ornate. */
+
+.mc-card__quotation {
+  margin: var(--sp-2) 0 0;
+  padding: var(--sp-4) var(--sp-6);
+  border-left: 2px solid color-mix(in srgb, var(--mc-accent, var(--mc-phase-1)) 40%, transparent);
+  text-align: left;
+}
+
+.mc-card__quotation p {
+  font-family: var(--font-serif);
+  font-size: var(--text-base);
+  line-height: var(--leading-relaxed);
+  color: var(--ink);
+  margin: 0 0 var(--sp-1);
+  font-style: italic;
+}
+
+.mc-card__quotation p:last-of-type {
+  margin-bottom: 0;
+}
+
+.mc-card__attribution {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: var(--text-xs);
+  font-style: normal;
+  color: var(--muted);
+  margin-top: var(--sp-3);
+  letter-spacing: 0.04em;
+}
+
+/* ── Footer: continue prompt ─────────────────────────────────────────────────
+ * Right-aligned, smallest type in the system.
+ * Per spec: "Continue prompt right-aligned, smallest type." */
+
+.mc-card__footer {
+  padding: var(--sp-6) 0 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.mc-card__continue {
+  all: unset;
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: var(--text-sm);
+  font-weight: 400;
+  font-style: italic;
+  color: color-mix(in srgb, var(--mc-accent, var(--mc-phase-1)) 90%, var(--ink));
+  letter-spacing: 0.04em;
+  padding: var(--sp-2) 0;
+  line-height: 1;
+  transition: opacity 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mc-card__continue:hover,
+.mc-card__continue:focus-visible {
+  opacity: 0.7;
+  outline: none;
+}
+
+.mc-card__continue:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ── Coming Soon state ───────────────────────────────────────────────────────
+ * Shown when the Opening Card's paired lesson doesn't exist yet. */
+
+.mc-card__coming-soon {
+  font-family: var(--font-serif);
+  font-size: var(--text-xs);
+  font-style: italic;
+  color: var(--dust);
+  letter-spacing: 0.08em;
+  user-select: none;
+}
+
+/* ── Night mode ──────────────────────────────────────────────────────────────
+ * Milestone cards inherit the reader's night class. */
+
+.book-reader-app.night .mc-card {
+  background: color-mix(in srgb, var(--mc-accent, var(--mc-phase-1)) 8%, var(--night));
+}
+
+.book-reader-app.night .mc-card__heading {
+  color: color-mix(in srgb, var(--mc-accent, var(--mc-phase-1)) 80%, #fff);
+}
+
+.book-reader-app.night .mc-card__subheading {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.book-reader-app.night .mc-card__paragraph {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.book-reader-app.night .mc-card__quotation p {
+  color: rgba(255, 255, 255, 0.80);
+}
+
+.book-reader-app.night .mc-card__attribution {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.book-reader-app.night .mc-card__continue {
+  color: color-mix(in srgb, var(--mc-accent, var(--mc-phase-1)) 80%, #fff);
+}
+
+.book-reader-app.night .mc-rule {
+  background: color-mix(in srgb, var(--mc-accent, var(--mc-phase-1)) 30%, transparent);
+}
+
+/* ── Phase-specific backgrounds (backup if CSS custom properties not supported) ─ */
+.mc-card.mc-phase-1 { --mc-accent: var(--mc-phase-1); }
+.mc-card.mc-phase-2 { --mc-accent: var(--mc-phase-2); }
+.mc-card.mc-phase-3 { --mc-accent: var(--mc-phase-3); }
+.mc-card.mc-phase-4 { --mc-accent: var(--mc-phase-4); }
+.mc-card.mc-phase-5 { --mc-accent: var(--mc-phase-5); }
+.mc-card.mc-phase-6 { --mc-accent: var(--mc-phase-6); }
+.mc-card.mc-phase-7 { --mc-accent: var(--mc-phase-7); }
+.mc-card.mc-phase-8 { --mc-accent: var(--mc-phase-8); }
+.mc-card.mc-phase-9 { --mc-accent: var(--mc-phase-9); }

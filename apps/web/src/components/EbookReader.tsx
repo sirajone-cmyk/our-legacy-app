@@ -22,8 +22,8 @@ import {
 } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties } from "react";
-import { getLessonCover } from "../data/readerContent";
-import type { ReaderLesson, ReaderPage, ReaderSection, SacredTextBox } from "../data/readerContent";
+import { getLessonCover, MILESTONE_OPENING_CARDS } from "../data/readerContent";
+import type { MilestoneCardPage, ReaderLesson, ReaderPage, ReaderSection, SacredTextBox } from "../data/readerContent";
 import { getLessonEnrichment } from "../data/lessonEnrichmentData";
 
 // ── Part number detection ──────────────────────────────────────────────────────
@@ -57,6 +57,7 @@ function pageTitle(page: ReaderPage) {
   if (page.kind === "segment") return `Segment ${page.segmentNumber}`;
   if (page.kind === "reflection") return "Reflection";
   if (page.kind === "completion") return "Complete";
+  if (page.kind === "milestone-card") return page.heading;
   return "Closing";
 }
 
@@ -66,6 +67,7 @@ function pageSubtitle(page: ReaderPage) {
   if (page.kind === "segment") return page.chapterTitle;
   if (page.kind === "reflection") return "Discussion Questions & Action Point";
   if (page.kind === "completion") return "Volume I";
+  if (page.kind === "milestone-card") return page.subheading;
   return "Duʿāʾ & Conclusion";
 }
 
@@ -73,6 +75,7 @@ function pageIcon(page: ReaderPage) {
   if (page.kind === "reflection") return MessageCircle;
   if (page.kind === "closing") return Heart;
   if (page.kind === "completion") return Star;
+  if (page.kind === "milestone-card") return Star;
   return BookOpen;
 }
 
@@ -82,6 +85,7 @@ function pageIndicator(page: ReaderPage, index: number, total: number) {
   if (page.kind === "segment") return `Part ${page.segmentNumber} · ${index + 1}/${total}`;
   if (page.kind === "reflection") return `Reflection · ${index + 1}/${total}`;
   if (page.kind === "completion") return `Volume I Complete · ${index + 1}/${total}`;
+  if (page.kind === "milestone-card") return `Phase ${page.phase} · ${index + 1}/${total}`;
   return `Closing · ${index + 1}/${total}`;
 }
 
@@ -340,6 +344,89 @@ function CompletionPageView({
   );
 }
 
+/**
+ * Full-screen milestone card view.
+ *
+ * Spec: PHASE SYSTEM SPECIFICATION.md §7 + MILESTONE CARD ARCHIVE.md v1.1
+ * - Full-screen, two thin horizontal rules, phase accent tint, no decoration.
+ * - Continue prompt right-aligned, smallest type.
+ * - No nav chrome — footer nav, progress bar, and read-aloud are hidden by caller.
+ *
+ * Completion Cards: onContinue exits to library (not forward navigation).
+ * Opening Cards: onContinue advances to next lesson when available.
+ */
+function MilestoneCardView({
+  page,
+  onContinue,
+  isNextLessonAvailable,
+}: {
+  page: MilestoneCardPage;
+  onContinue: () => void;
+  /** For opening cards: true when the next real lesson page follows this slot */
+  isNextLessonAvailable: boolean;
+}) {
+  const showComingSoon = page.cardType === "opening" && !isNextLessonAvailable;
+
+  return (
+    <article
+      className={`mc-card mc-card--${page.cardType} mc-phase-${page.phase}`}
+      style={{ "--mc-accent": `var(${page.accentVar})` } as CSSProperties}
+      aria-label={page.heading}
+    >
+      <div className="mc-card__inner">
+        <div className="mc-rule" aria-hidden="true" />
+
+        <header className="mc-card__header">
+          <p className="mc-card__heading">{page.heading}</p>
+          <p className="mc-card__subheading">{page.subheading}</p>
+        </header>
+
+        <div className="mc-card__body">
+          {page.body.map((paragraph, i) => (
+            <p key={i} className="mc-card__paragraph">
+              {paragraph.split("\n").map((line, j, arr) =>
+                j < arr.length - 1 ? (
+                  <span key={j}>{line}<br /></span>
+                ) : (
+                  <span key={j}>{line}</span>
+                )
+              )}
+            </p>
+          ))}
+          {page.quotation && (
+            <blockquote className="mc-card__quotation">
+              {page.quotation.lines.map((line, i) => (
+                <p key={i}>{line}</p>
+              ))}
+              {page.quotation.attribution && (
+                <cite className="mc-card__attribution">{page.quotation.attribution}</cite>
+              )}
+            </blockquote>
+          )}
+        </div>
+
+        <div className="mc-rule" aria-hidden="true" />
+
+        <footer className="mc-card__footer">
+          {showComingSoon ? (
+            <span className="mc-card__coming-soon" aria-label="Lesson coming soon">
+              Coming Soon
+            </span>
+          ) : (
+            <button
+              className="mc-card__continue"
+              onClick={onContinue}
+              type="button"
+            >
+              {page.continueLabel}
+            </button>
+          )}
+        </footer>
+      </div>
+    </article>
+  );
+}
+
 function ReaderPageView({
   page,
   onBegin,
@@ -356,7 +443,7 @@ function ReaderPageView({
   if (page.kind === "segment") return <SegmentPage page={page} />;
   if (page.kind === "reflection") return <ReflectionPage page={page} hasGuide={hasGuide} onViewGuide={onViewGuide} />;
   if (page.kind === "closing") return <ClosingPage page={page} />;
-  return null; // "completion" is rendered by the stage directly via CompletionPageView
+  return null; // "completion" and "milestone-card" are rendered by the stage directly
 }
 
 // ── Read-aloud helpers ─────────────────────────────────────────────────────────
@@ -382,6 +469,11 @@ function buildPageText(page: ReaderPage): string {
   }
   if (page.kind === "completion") {
     return `${page.title}. ${page.paragraphs.join(" ")} ${page.duaTranslation} Coming next. ${page.nextLessonPreview}`;
+  }
+  if (page.kind === "milestone-card") {
+    const bodyText = page.body.join(" ");
+    const quotationText = page.quotation ? page.quotation.lines.join(" ") : "";
+    return [page.heading, page.subheading, bodyText, quotationText].filter(Boolean).join(" ");
   }
   // segment
   const parts: string[] = [page.chapterTitle, "."];
@@ -795,7 +887,42 @@ export function EbookReader({
   // ── Derived values ────────────────────────────────────────────────────────────
   const total = lesson.pages.length;
   const safeIndex = Math.max(0, Math.min(pageIndex, total - 1));
-  const page = lesson.pages[safeIndex] ?? lesson.pages[0];
+  const rawPage = (lesson.pages[safeIndex] ?? lesson.pages[0]) as ReaderPage;
+
+  /**
+   * Session-split logic — Both-Card transitions (I→II, IV→V, VIII→IX).
+   *
+   * When a Completion Card is navigated to, EbookReader sets:
+   *   localStorage `our_legacy_mc_read:${cardId}` = '1'   (permanent)
+   *   sessionStorage `our_legacy_mc_session:${cardId}` = '1'  (session only)
+   *
+   * On the next render at the same page index:
+   *   - If mc_read IS set AND mc_session IS NOT set → new session → show Opening Card
+   *   - Otherwise → show Completion Card as normal
+   *
+   * The Opening Card is stored in MILESTONE_OPENING_CARDS (not the pages array).
+   * This ensures "Begin Lesson N ›" always points correctly to the real next page.
+   */
+  const effectivePage = useMemo((): ReaderPage => {
+    if (
+      rawPage?.kind !== "milestone-card" ||
+      rawPage.cardType !== "completion" ||
+      !rawPage.pairedOpeningCardId
+    ) {
+      return rawPage;
+    }
+    const wasRead = localStorage.getItem(`our_legacy_mc_read:${rawPage.cardId}`) === "1";
+    const sameSession = sessionStorage.getItem(`our_legacy_mc_session:${rawPage.cardId}`) === "1";
+    if (wasRead && !sameSession) {
+      const opening = MILESTONE_OPENING_CARDS[rawPage.pairedOpeningCardId];
+      if (opening) return opening;
+    }
+    return rawPage;
+  }, [rawPage]);
+
+  // Alias for readability throughout render
+  const page = effectivePage;
+
   const progressPct = useMemo(() => Math.round(((safeIndex + 1) / total) * 100), [safeIndex, total]);
 
   // Detect part number from nearest preceding part-divider (used for Lesson Companion)
@@ -853,9 +980,23 @@ export function EbookReader({
     return () => stage.removeEventListener("scroll", onScroll);
   }, [safeIndex, scrollKey]);
 
+  // ── Milestone Card session-split markers ──────────────────────────────────────
+  // When a Completion Card is displayed, mark it as read.
+  // localStorage mark survives browser close (permanent).
+  // sessionStorage mark is cleared when the browser/tab closes (session only).
+  // The combination drives the session-split Opening Card display on next session.
+  useEffect(() => {
+    const p = rawPage; // use rawPage — we want to mark the card that IS at this index
+    if (p?.kind !== "milestone-card" || p.cardType !== "completion") return;
+    localStorage.setItem(`our_legacy_mc_read:${p.cardId}`, "1");
+    sessionStorage.setItem(`our_legacy_mc_session:${p.cardId}`, "1");
+  }, [rawPage]);
+
   // Keyboard navigation
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
+      // Milestone cards are navigated only via their own button — suppress arrow keys
+      if (page.kind === "milestone-card") return;
       if (event.key === "ArrowRight") {
         setPageIndex((current) => {
           const next = Math.min(total - 1, current + 1);
@@ -873,7 +1014,7 @@ export function EbookReader({
     };
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [total, onComplete]);
+  }, [total, onComplete, page]);
 
   // ── Navigation ────────────────────────────────────────────────────────────────
 
@@ -903,14 +1044,45 @@ export function EbookReader({
     scrollToTop();
   };
 
+  // ── Milestone card continue handler ──────────────────────────────────────────
+  //
+  // Completion Cards: "Continue ›" exits to library (onBack), not goForward.
+  //   The reader saves pageIndex at the MC slot. Next session shows the Opening Card.
+  // Opening Cards: "Begin Lesson N ›" advances to the next real lesson page.
+  //   If no real lesson page follows (L12 not yet written), the button shows "Coming Soon"
+  //   and this handler is never called.
+  // Combined / Series Final: continue goes forward as normal.
+
+  const isNextRealPageAvailable = (() => {
+    const next = lesson.pages[safeIndex + 1];
+    return Boolean(next && next.kind !== "milestone-card");
+  })();
+
+  const handleMilestoneContinue = () => {
+    if (page.kind !== "milestone-card") return;
+    if (page.cardType === "completion") {
+      // Exit to library — Opening Card appears next session
+      onBack?.();
+    } else if (page.cardType === "opening") {
+      // Advance to next lesson (isNextRealPageAvailable guards the button render)
+      goForward();
+    } else {
+      // Combined or Series Final: continue forward
+      goForward();
+    }
+  };
+
   // ── Touch swipe (horizontal only — refs avoid re-renders) ─────────────────
 
   const handleTouchStart = (event: React.TouchEvent) => {
+    // Disable swipe on milestone cards — they have their own Continue button
+    if (page.kind === "milestone-card") return;
     touchStartX.current = event.touches[0]?.clientX ?? null;
     touchStartY.current = event.touches[0]?.clientY ?? null;
   };
 
   const handleTouchEnd = (event: React.TouchEvent) => {
+    if (page.kind === "milestone-card") return;
     if (touchStartX.current === null || touchStartY.current === null) return;
     const deltaX = (event.changedTouches[0]?.clientX ?? 0) - touchStartX.current;
     const deltaY = (event.changedTouches[0]?.clientY ?? 0) - touchStartY.current;
@@ -926,6 +1098,7 @@ export function EbookReader({
 
   if (!page) return null;
 
+  const isMilestoneCard = page.kind === "milestone-card";
   const audioUrl = page.kind === "segment" ? (page.audioUrl ?? null) : null;
   const audioTitle = page.kind === "segment" ? page.chapterTitle : "";
 
@@ -934,7 +1107,8 @@ export function EbookReader({
     nightMode ? "night" : "",
     audioUrl ? "has-audio" : "",
     "has-read-aloud",
-    distractionFree ? "df" : ""
+    distractionFree ? "df" : "",
+    isMilestoneCard ? `mc-active mc-phase-${(page as MilestoneCardPage).phase}` : ""
   ].filter(Boolean).join(" ");
 
   return (
@@ -942,7 +1116,8 @@ export function EbookReader({
       className={readerClass}
       style={{ "--book-font-scale": fontScale } as CSSProperties}
     >
-      {onBack && (
+      {/* Floating back and menu buttons are hidden on milestone cards (no nav chrome) */}
+      {onBack && !isMilestoneCard && (
         <button
           className="book-floating-back"
           onClick={onBack}
@@ -952,48 +1127,58 @@ export function EbookReader({
           <ChevronLeft size={20} />
         </button>
       )}
-      <button
-        className="book-floating-menu"
-        onClick={() => setContentsOpen(true)}
-        type="button"
-        aria-label="Open table of contents"
-      >
-        <Menu size={22} />
-      </button>
+      {!isMilestoneCard && (
+        <button
+          className="book-floating-menu"
+          onClick={() => setContentsOpen(true)}
+          type="button"
+          aria-label="Open table of contents"
+        >
+          <Menu size={22} />
+        </button>
+      )}
 
-      <div className="book-floating-tools">
-        <button
-          onClick={() => setFontScale((value) => (value >= 1.14 ? 0.94 : value + 0.1))}
-          type="button"
-          aria-label="Adjust text size"
-        >
-          <Type size={19} />
-        </button>
-        <button
-          onClick={() => setNightMode((value) => !value)}
-          type="button"
-          aria-label="Toggle night mode"
-        >
-          {nightMode ? <Sun size={19} /> : <Moon size={19} />}
-        </button>
-        <button
-          onClick={() => setDistractionFree((v) => !v)}
-          type="button"
-          aria-label={distractionFree ? "Exit focus mode" : "Enter focus mode"}
-          className={distractionFree ? "active" : undefined}
-        >
-          {distractionFree ? <Minimize2 size={19} /> : <Maximize2 size={19} />}
-        </button>
-      </div>
+      {!isMilestoneCard && (
+        <div className="book-floating-tools">
+          <button
+            onClick={() => setFontScale((value) => (value >= 1.14 ? 0.94 : value + 0.1))}
+            type="button"
+            aria-label="Adjust text size"
+          >
+            <Type size={19} />
+          </button>
+          <button
+            onClick={() => setNightMode((value) => !value)}
+            type="button"
+            aria-label="Toggle night mode"
+          >
+            {nightMode ? <Sun size={19} /> : <Moon size={19} />}
+          </button>
+          <button
+            onClick={() => setDistractionFree((v) => !v)}
+            type="button"
+            aria-label={distractionFree ? "Exit focus mode" : "Enter focus mode"}
+            className={distractionFree ? "active" : undefined}
+          >
+            {distractionFree ? <Minimize2 size={19} /> : <Maximize2 size={19} />}
+          </button>
+        </div>
+      )}
 
       <section
         ref={stageRef}
         className="book-reading-stage"
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
-        onClick={distractionFree ? () => setDistractionFree(false) : undefined}
+        onClick={distractionFree && !isMilestoneCard ? () => setDistractionFree(false) : undefined}
       >
-        {page.kind === "completion" ? (
+        {isMilestoneCard ? (
+          <MilestoneCardView
+            page={page as MilestoneCardPage}
+            onContinue={handleMilestoneContinue}
+            isNextLessonAvailable={isNextRealPageAvailable}
+          />
+        ) : page.kind === "completion" ? (
           <CompletionPageView
             page={page}
             onBack={onBack}
@@ -1012,26 +1197,31 @@ export function EbookReader({
         )}
       </section>
 
-      <ReadAloudBar page={page} nightMode={nightMode} />
+      {/* Read-aloud and audio player are hidden on milestone cards */}
+      {!isMilestoneCard && <ReadAloudBar page={page} nightMode={nightMode} />}
+      {!isMilestoneCard && audioUrl && <StickyAudioPlayer url={audioUrl} title={audioTitle} />}
 
-      {audioUrl && <StickyAudioPlayer url={audioUrl} title={audioTitle} />}
+      {/* Footer nav and progress bar are hidden on milestone cards (no nav chrome) */}
+      {!isMilestoneCard && (
+        <footer className="book-reader-nav">
+          <button disabled={safeIndex === 0} onClick={goBack} type="button" aria-label="Previous page">
+            <ChevronLeft size={24} />
+          </button>
+          <button onClick={() => setContentsOpen(true)} type="button" aria-label="Open contents">
+            <Menu size={20} />
+          </button>
+          <span>{pageIndicator(page, safeIndex, total)}</span>
+          <button disabled={safeIndex === total - 1} onClick={goForward} type="button" aria-label="Next page">
+            <ChevronRight size={24} />
+          </button>
+        </footer>
+      )}
 
-      <footer className="book-reader-nav">
-        <button disabled={safeIndex === 0} onClick={goBack} type="button" aria-label="Previous page">
-          <ChevronLeft size={24} />
-        </button>
-        <button onClick={() => setContentsOpen(true)} type="button" aria-label="Open contents">
-          <Menu size={20} />
-        </button>
-        <span>{pageIndicator(page, safeIndex, total)}</span>
-        <button disabled={safeIndex === total - 1} onClick={goForward} type="button" aria-label="Next page">
-          <ChevronRight size={24} />
-        </button>
-      </footer>
-
-      <div className="book-progress-track" aria-label={`${progressPct}% complete`}>
-        <span style={{ width: `${progressPct}%` }} />
-      </div>
+      {!isMilestoneCard && (
+        <div className="book-progress-track" aria-label={`${progressPct}% complete`}>
+          <span style={{ width: `${progressPct}%` }} />
+        </div>
+      )}
 
       {contentsOpen && (
         <div className="book-contents-backdrop" onClick={() => setContentsOpen(false)}>
@@ -1047,6 +1237,15 @@ export function EbookReader({
             </header>
             <nav>
               {lesson.pages.map((item, index) => {
+                // Opening cards with a paired completion card are virtual renders —
+                // they are navigated to via session-split, not directly from the TOC.
+                if (
+                  item.kind === "milestone-card" &&
+                  item.cardType === "opening" &&
+                  item.pairedCompletionCardId
+                ) {
+                  return null;
+                }
                 const Icon = pageIcon(item);
                 return (
                   <button

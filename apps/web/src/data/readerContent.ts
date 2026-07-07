@@ -110,7 +110,55 @@ export type CompletionPage = {
   nextLessonPreview: string;
 };
 
-export type ReaderPage = CoverPage | SegmentPage | ReflectionPage | ClosingPage | PartDividerPage | CompletionPage;
+/**
+ * A Phase System milestone card — full-screen, phase-accented, no nav chrome.
+ * Appears at phase transitions per PHASE SYSTEM SPECIFICATION.md and
+ * MILESTONE CARD ARCHIVE.md (Milestone Card System v1.0, frozen 7 July 2026).
+ *
+ * Session-split cards (cardType "completion" | "opening"):
+ *   - "completion" Completion Cards: shown at end of the closing lesson's session.
+ *     Sets localStorage key `our_legacy_mc_read:${cardId}` and
+ *     sessionStorage key `our_legacy_mc_session:${cardId}`.
+ *   - "opening" Opening Cards: shown at START of the NEXT session.
+ *     Displayed only when: mc_read for the paired Completion Card IS set
+ *     AND mc_session for the paired Completion Card is NOT set (new session).
+ *
+ * Non-split cards (cardType "combined" | "series-final"):
+ *   Shown immediately in the same session; no session detection required.
+ */
+export type MilestoneCardPage = {
+  kind: "milestone-card";
+  /** Unique card identifier matching MILESTONE CARD ARCHIVE.md (e.g. "MC-01") */
+  cardId: string;
+  /** Card function within the phase system */
+  cardType: "completion" | "opening" | "combined" | "series-final";
+  /** Phase number (1–9) — determines accent colour */
+  phase: number;
+  /** CSS custom property name for the phase accent colour (e.g. --mc-phase-1) */
+  accentVar: string;
+  /** Heading — e.g. "PHASE ONE COMPLETE" or "PHASE THREE COMPLETE · PHASE FOUR BEGINS" */
+  heading: string;
+  /** Sub-heading — e.g. "Before Prophethood · Lessons 1–11" */
+  subheading: string;
+  /** Body paragraphs (each string is one paragraph/stanza; line breaks within use \n) */
+  body: string[];
+  /** Optional quotation block (hadith or sīrah narration only — all verified) */
+  quotation?: {
+    lines: string[];
+    attribution?: string;
+  };
+  /** Continue button label */
+  continueLabel: string;
+  /**
+   * For Both-Card transitions only:
+   * - Completion Cards: pairedOpeningCardId identifies the Opening Card shown next session.
+   * - Opening Cards: pairedCompletionCardId identifies the Completion Card from last session.
+   */
+  pairedCompletionCardId?: string;
+  pairedOpeningCardId?: string;
+};
+
+export type ReaderPage = CoverPage | SegmentPage | ReflectionPage | ClosingPage | PartDividerPage | CompletionPage | MilestoneCardPage;
 
 export type ReaderLesson = {
   id: string;
@@ -2494,17 +2542,107 @@ export const readerLessons: ReaderLesson[] = [
           "Years later, in a different city, in a different life, after revelation and prophethood and hijrah and battles and a world transformed, his wife would ask him about the Hijr. And he would tell her. And she would preserve it. And fifteen hundred years later, it would be in the most authenticated hadith collections in the world: Were your people not so recently returned from kufr, I would have demolished it and rebuilt it on the foundations of Ibrahim.",
           "Before Allah chose His Messenger to carry revelation, He allowed Makkah to witness his wisdom, justice, and trustworthiness in public. When revelation came, the people already knew the character of the man receiving it. The Sirah is not only a biography of a prophet. It is a record of how Allah prepared both the man and the world for what was coming."
         ],
-        duaArabic: "\u0627\u0644\u0644\u064e\u0651\u0647\u064f\u0645\u064e\u0651 \u0635\u064e\u0644\u0650\u0651 \u0639\u064e\u0644\u064e\u0649 \u0645\u064f\u062d\u064e\u0645\u064e\u0651\u062f\u064b \u0648\u064e\u0639\u064e\u0644\u064e\u0649 \u0622\u0644\u0650 \u0645\u064f\u062d\u064e\u0645\u064e\u0651\u062f\u064b \u0643\u064e\u0645\u064e\u0627 \u0635\u064e\u0644\u064e\u0651\u064a\u062a\u064e \u0639\u064e\u0644\u064e\u0649 \u0625\u0650\u0628\u0652\u0631\u064e\u0627\u0647\u0650\u064a\u0645\u064e \u0648\u064e\u0639\u064e\u0644\u064e\u0649 \u0622\u0644\u0650 \u0625\u0650\u0628\u0652\u0631\u064e\u0627\u0647\u0650\u064a\u0645\u064e \u0625\u0650\u0646\u064e\u0651\u0643\u064e \u062d\u064e\u0645\u0650\u064a\u062f\u064c \u0645\u064e\u062c\u0650\u064a\u062f\u064c",
+        duaArabic: "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدً وَعَلَى آلِ مُحَمَّدً كَمَا صَلَّيتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
         duaTranslation: "O Allah, send blessings upon Muhammad and upon the family of Muhammad, as You sent blessings upon Ibrahim and upon the family of Ibrahim. Indeed You are Praiseworthy and Glorious. Amin.",
-        nextLessonPreview: "The Ka'bah was complete. Makkah had celebrated. But in the man they called al-Amin, something was intensifying. The cave of Hira was calling him more insistently. The questions the idols could not answer were pressing harder. The next lesson begins on the mountain -- with years of spiritual preparation, and a household that held him through all of it.",
-        discoveryNote: "The Hijr -- the semicircular area outside the Ka'bah -- is explored in the Maps tab under Makkah. Abu Umayyah ibn Mughirah, who proposed the gate solution, and A'ishah bint Abi Bakr, who narrated the Memory Gem, are both in the Profiles tab."
+        nextLessonPreview: "The Kaʿbah was complete. Makkah had celebrated. But in the man they called al-Amin, something was intensifying. The cave of Hira was calling him more insistently. The questions the idols could not answer were pressing harder. The next lesson begins on the mountain -- with years of spiritual preparation, and a household that held him through all of it.",
+        discoveryNote: "The Hijr -- the semicircular area outside the Kaʿbah -- is explored in the Maps tab under Makkah. Abu Umayyah ibn Mughirah, who proposed the gate solution, and Aʾishah bint Abi Bakr, who narrated the Memory Gem, are both in the Profiles tab."
       },
+
+      // ── PHASE I → II BOTH-CARD TRANSITION ────────────────────────────────────
+      // MC-01 appears at end of Lesson 11 (same session).
+      // MC-02 appears at START of the next session (session-split).
+      // See: MILESTONE CARD ARCHIVE.md v1.1 · PHASE SYSTEM SPECIFICATION.md §4
+      // Milestone Card System v1.0 FROZEN 7 July 2026.
+      {
+        kind: "milestone-card",
+        cardId: "MC-01",
+        cardType: "completion",
+        phase: 1,
+        accentVar: "--mc-phase-1",
+        heading: "PHASE ONE COMPLETE",
+        subheading: "Before Prophethood · Lessons 1–11",
+        body: [
+          "He never claimed a title for himself.\nThe city gave him one without being asked:\nAl-Amīn — The Trustworthy.",
+          "For thirty-five years, Allah was preparing him.\nFor thirty-five years, he did not know\nwhat he was being prepared for.",
+          "Five more years. Then the mountain."
+        ],
+        continueLabel: "Continue ›",
+        pairedOpeningCardId: "MC-02"
+      } satisfies MilestoneCardPage,
+
 
     ]
   }
 ];
 
-// ── Helper functions ──────────────────────────────────────────────────────────
+// ── Milestone Opening Cards ──────────────────────────────────────────
+//
+// Opening Cards for Both-Card (session-split) transitions.
+// These are NOT in the lesson pages array — they are rendered virtually
+// at the paired Completion Card's index when a new session is detected.
+//
+// EbookReader renders the opening card instead of the completion card when:
+//   localStorage `our_legacy_mc_read:${completionCardId}` IS set (card was read)
+//   AND sessionStorage `our_legacy_mc_session:${completionCardId}` is NOT set (new session)
+//
+// When the paired lesson (e.g. Lesson 12) is added to the pages array,
+// the Opening Card's "Begin Lesson N ›" button becomes active automatically —
+//   it navigates to safeIndex + 1, which will be the new lesson's cover page.
+//
+// Source: MILESTONE CARD ARCHIVE.md v1.1 · PHASE SYSTEM SPECIFICATION.md §4
+// Milestone Card System v1.0 FROZEN 7 July 2026.
+
+export const MILESTONE_OPENING_CARDS: Record<string, MilestoneCardPage> = {
+  /** MC-02 — Phase II Opening Card (paired with MC-01) */
+  "MC-02": {
+    kind: "milestone-card",
+    cardId: "MC-02",
+    cardType: "opening",
+    phase: 2,
+    accentVar: "--mc-phase-2",
+    heading: "PHASE TWO",
+    subheading: "The Descent of Light · The Night the World Changed",
+    body: [
+      "He began going to the mountain alone.\nNights became weeks. Weeks became months.\nHe was not looking for what found him."
+    ],
+    continueLabel: "Begin Lesson 12 ›",
+    pairedCompletionCardId: "MC-01"
+  },
+  /** MC-06 — Phase V Opening Card (paired with MC-05) — data held for future use */
+  "MC-06": {
+    kind: "milestone-card",
+    cardId: "MC-06",
+    cardType: "opening",
+    phase: 5,
+    accentVar: "--mc-phase-5",
+    heading: "PHASE FIVE",
+    subheading: "The Hijrah · Everything Left Behind",
+    body: [
+      "The city that raised him had decided to kill him.\nHe left in the night, without looking back.",
+      "This is the crossing that the Islamic calendar\ncounts from."
+    ],
+    continueLabel: "Begin Lesson [N] ›",
+    pairedCompletionCardId: "MC-05"
+  },
+  /** MC-11 — Phase IX Opening Card (paired with MC-10) — data held for future use */
+  "MC-11": {
+    kind: "milestone-card",
+    cardId: "MC-11",
+    cardType: "opening",
+    phase: 9,
+    accentVar: "--mc-phase-9",
+    heading: "PHASE NINE",
+    subheading: "The Farewell · The Completion of the Message",
+    body: [
+      "He was near the end of what he had come to do.\nOne gathering remained —\nthe largest of his life.",
+      "Everything he needed to say,\nhe would say on that mountain."
+    ],
+    continueLabel: "Begin Lesson [N] ›",
+    pairedCompletionCardId: "MC-10"
+  }
+};
+
+// ── Helper functions ────────────────────────────────────────────
 
 export function getFeaturedReaderLesson(): ReaderLesson | undefined {
   return readerLessons.find((l) => l.id === featuredReaderLessonId);
