@@ -1111,8 +1111,8 @@ export function getBookProgress(bookId: string): number {
   if (book?.lessonKey) {
     const saved = getSavedReaderPage(book.lessonKey);
     if (saved === null) return 0;
-    // sirah_journey: 79 pages total (indices 0-78) as of Lesson 11
-    return Math.min(100, Math.round((saved / 78) * 100));
+    // sirah_journey: 85 pages total (indices 0-84) as of Lesson 12
+    return Math.min(100, Math.round((saved / 84) * 100));
   }
   // Legacy fallback for books without reader content
   const currentPage = Number(localStorage.getItem(`our_legacy_book_${bookId}_page`) ?? "0");

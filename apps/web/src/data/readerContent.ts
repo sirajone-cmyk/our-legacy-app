@@ -2570,30 +2570,207 @@ export const readerLessons: ReaderLesson[] = [
         pairedOpeningCardId: "MC-02"
       } satisfies MilestoneCardPage,
 
+      // ── LESSON 12 — Cave Ḥirāʾ ────────────────────────────────────────────────
+      // Pages: indices 80–85 (Part Divider, Segments 1–3, Reflection, Closing)
+      // ED-002 BOUNDARY: Lesson ends before Jibrīl appears.
+      // Boundary phrase: «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ»
 
+      {
+        kind: "part-divider",
+        title: "Cave Ḥirāʾ — Before the Word, the Silence",
+        subtitle: "Part 12",
+        description: [
+          "He was approximately forty years old. Makkah knew him as al-Amīn — the Trustworthy. He had a wife, a home, children, and a reputation built from decades of honest dealing. And then, something changed. Not in his circumstances. In his heart.",
+          "Allāh made seclusion beloved to him. He began going to the mountain alone. He carried provisions up the long, steep path to a small cave in the mountain of Ḥirāʾ, northeast of Makkah. There, in the darkness and silence, he worshipped — taḥannuth, which the ḥadīth explains as al-taʿabbud: devotion to Allāh. Then he came back to his wife. Then he went again.",
+          "This lesson is the story of a preparation. Not announced. Not dramatic. Built from repeated, unglamorous acts of worship in a place where no one was watching. It ends before what came next — because what came next belongs to Lesson 13. This lesson belongs to the years of silence before the voice.",
+        ],
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 1,
+        minutes: 10,
+        chapterTitle: "The First Preparation — Dreams That Came Like Dawn",
+        heading: "Virtue: Yaqīn — The Certainty That Cannot Be Doubted",
+        subLabel: "Virtue of Yaqīn",
+        hadith: {
+          type: "hadith",
+          arabic: "أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ ﷺ مِنَ الْوَحْيِ الرُّؤْيَا الصَّالِحَةُ فِي النَّوْمِ، فَكَانَ لَا يَرَى رُؤْيَا إِلَّا جَاءَتْ مِثْلَ فَلَقِ الصُّبْحِ",
+          translation: "The first thing with which the revelation to Allāh's Messenger ﷺ commenced was the righteous dream in sleep. He would not see a dream except that it would come like the brightness of dawn.",
+          reference: "Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (narrated by ʿĀʾishah رضي الله عنها)",
+        },
+        explanation: [
+          "Before the cave. Before the mountain. Before any exterior sign that something was about to change — it began in his sleep.",
+          "ʿĀʾishah رضي الله عنها — his wife and one of the greatest narrators of his life — recorded how the preparation for revelation began. Not with an angel descending in daylight. Not with a voice from the sky. With dreams that came true.",
+        ],        sections: [
+          {
+            heading: "The First Form of Revelation",
+            text: [
+              "The ḥadīth is precise: «أَوَّلُ مَا بُدِئَ بِهِ» — the first thing with which it began. This is not incidental. It means something. Allāh began with the interior world before moving to the exterior one. The Prophet ﷺ was approximately forty years old, living the same life that Makkah had always known — merchant, husband, arbitrator, trusted neighbour. Nothing had changed outwardly. But inside, quietly, something had begun.",
+              "Dreams began to come. And not ordinary dreams — these were dreams that fulfilled. Every morning confirmed the previous night: what had come in sleep came true in waking. Again and again. With perfect accuracy.",
+              "The source says this continued. It was not one dream. It was a sustained, repeated experience of interior truthfulness — a training of the heart to receive what was real, before the weight of what was coming would arrive.",
+            ],
+          },
+          {
+            heading: "Like the Break of Dawn",
+            text: [
+              "ʿĀʾishah رضي الله عنها does not simply say the dreams came true. She says they came true «مِثْلَ فَلَقِ الصُّبْحِ» — like the breaking of dawn. This is the simile the ḥadīth itself preserves. It is not an editorial addition. It is the original wording of a woman who lived alongside this man and wanted to describe, precisely, what the quality of these dreams was.",
+              "Falaq al-ṣubḥ — the splitting of the horizon at dawn. Not the gradual brightening of morning. Not the uncertain half-light of dusk. The absolute moment of the sun's first appearance. Unmistakable. Complete. Leaving nothing in doubt.",
+              "This is what the dreams were. Not 'mostly' true. Not 'approximately' accurate. Like the dawn — no grey area, no ambiguity, no question about whether what came in the night was real.",
+            ],
+          },
+          {
+            heading: "The Sequence the Ḥadīth Preserves",
+            text: [
+              "ʿĀʾishah's narration opens with the dreams. Not the cave. Not the seclusion. The dreams come first, and the word used to mark the next stage — «ثُمَّ» (thumma) — is the Arabic for 'then.' A strong sequential connector. What follows next was not simultaneous. It came after.",
+              "Allāh did not send His Prophet to a cave and then give him certainty. He gave him certainty — in the form of true dreams — and then, after that foundation had been laid, He made something else beloved to him. The sequence is part of the teaching.",
+              "Yaqīn — true certainty — does not arrive by argument. It is not a conclusion reached by reasoning. It is a quality of experience, a settled knowing that does not shake because it has been confirmed again and again. The Prophet ﷺ carried this quality into the cave. The dreams had already trained it in him.",
+            ],
+          },
+        ],
+        reflection: "The ḥadīth tells us that prophethood began with true dreams. This means that the interior world — the world of sleep and vision — was the first classroom of divine preparation. What does this say about the inner life? And do we give any serious attention, in our own lives, to the quality of what happens inside us before it happens outside?",
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 2,
+        minutes: 10,
+        chapterTitle: "Seclusion Made Beloved — The Divine Arrangement",
+        heading: "Virtue: Ikhbāt — The Humility of the Surrendered Heart",
+        subLabel: "Virtue of Ikhbāt",
+        hadith: {
+          type: "hadith",
+          arabic: "ثُمَّ حُبِّبَ إِلَيْهِ الْخَلَاءُ، فَكَانَ يَخْلُو بِغَارِ حِرَاءٍ فَيَتَحَنَّثُ فِيهِ — وَهُوَ التَّعَبُّدُ — اللَّيَالِيَ ذَوَاتِ الْعَدَدِ",
+          translation: "Then seclusion was made beloved to him. He used to seclude himself in Cave Ḥirāʾ and engage in taḥannuth — which is worship — for a number of nights.",
+          reference: "Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (narrated by ʿĀʾishah رضي الله عنها)",
+        },
+        explanation: [
+          "«حُبِّبَ إِلَيْهِ الْخَلَاءُ». Seclusion was made beloved to him. The verb is passive. This is not a coincidence of Arabic grammar. It is the text's theological declaration.",
+          "He did not decide to love solitude. He did not reason his way to the conclusion that withdrawal would be good for him. The love of seclusion was placed in him. It was Allāh's act — the same divine arrangement that would later send Jibrīl ʿalayhi us-salām would first send the love of quiet into a heart that was ready to hold it.",
+        ],
+        sections: [
+          {
+            heading: "The Passive Verb and What It Means",
+            text: [
+              "«حُبِّبَ» — passive voice. The root is ḥ-b-b, love. But it is not 'he loved.' It is 'it was made beloved.' The subject of the action is not named. In Arabic theology and commentary, when the agent of a passive verb is divine, the source is understood from context. Allāh made seclusion beloved to His Prophet.",
+              "This distinction is not a grammatical curiosity. It changes everything. A man who decides to seek solitude is on a personal quest. A man to whom solitude was given is responding to a divine arrangement. The Prophet ﷺ was not a spiritual seeker in the human sense. He was a man to whom Allāh gave a love — and who followed it faithfully.",
+              "Ikhbāt is the virtue of a heart that does not resist what Allāh places in it. It is not passive resignation. It is active, faithful surrender — following what the heart has been given without demanding to understand it fully first.",
+            ],
+          },
+          {
+            heading: "Cave Ḥirāʾ and the Meaning of Taḥannuth",
+            text: [
+              "The ḥadīth names the place: غَارِ حِرَاءٍ — Cave Ḥirāʾ, in the mountain of Ḥirāʾ northeast of Makkah. And it names what he did there: «يَتَحَنَّثُ فِيهِ». Then, immediately, it explains the word itself: «وَهُوَ التَّعَبُّدُ». Taḥannuth — that is, worship.",
+              "The ḥadīth provides its own glossary. No external source is needed to define taḥannuth. The word means worship — al-taʿabbud. Devotion to Allāh. The narration stops there, and so must we.",
+              "There is wisdom in this restraint. The source does not name what form the worship took. No specific acts are described. No additional details are given. To add specifics where the source gives none is to claim knowledge that was not given. This lesson teaches exactly what was given.",
+            ],
+          },
+          {
+            heading: "Nights of a Number Left Unspecified",
+            text: [
+              "«اللَّيَالِيَ ذَوَاتِ الْعَدَدِ» — nights of a certain number. The Arabic construction deliberately withholds the number. This is not an omission by ʿĀʾishah — it is the authentic form of the narration. The exact duration of each retreat is not established in any authenticated source.",
+              "Scholars of the Sīrah have estimated the overall period of the retreats at approximately six months, based on chronological reasoning. This is a scholarly calculation, not an established fact from a primary source. When duration is mentioned, it is mentioned as such.",
+              "What the source does establish is the habitual nature of the retreats. The verb tenses in the ḥadīth confirm repetition. He went. He stayed. He came back. He went again. The duration of each retreat was not fixed. The pattern was.",
+            ],
+          },
+        ],
+        reflection: "The word «حُبِّبَ» — 'it was made beloved' — appears in one of the most important narrations in the entire Sīrah. Allāh gave His Prophet the love of solitude before He gave him the mission. What does this teach us about how Allāh prepares those He chooses? And is there something in your own life that you love — that you did not choose to love — that might be worth paying attention to?",
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 3,
+        minutes: 10,
+        chapterTitle: "The Mountain, the Cave, and the Return",
+        heading: "Virtue: Murābaṭah — Constancy in the Face of the Ordinary",
+        subLabel: "Virtue of Murābaṭah",
+        hadith: {
+          type: "hadith",
+          arabic: "ثُمَّ يَرْجِعُ إِلَى خَدِيجَةَ فَيَتَزَوَّدُ لِمِثْلِهَا",
+          translation: "Then he would return to Khadījah and take provisions for a similar period.",
+          reference: "Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (narrated by ʿĀʾishah رضي الله عنها)",
+        },
+        explanation: [
+          "The retreat had a rhythm. He went. He worshipped. He returned. He collected provisions. He went again. The ḥadīth preserves this as a repeated cycle — not a single event, not one extended stay, but a pattern that was sustained.",
+          "This is how extraordinary preparation is built: through ordinary repetition. Not one tremendous sacrifice but many ordinary returns. The Prophet ﷺ in Cave Ḥirāʾ was not performing a single dramatic act of devotion. He was developing a habit — a constancy — that would be required for everything that came after.",
+        ],
+        sections: [
+          {
+            heading: "The Climb, the Cave, the Provisions",
+            text: [
+              "The mountain of Ḥirāʾ rises above Makkah. The climb to the cave is steep. He carried food with him before each retreat. The ḥadīth tells us these are simple, established facts: provisions taken from home, a steep ascent, a small cave, nights spent in worship.",
+              "There is nothing glamorous about this picture. It is physical, effortful, and repeated. The greatest prophet in history was walking up a mountain with food, climbing into a small cave, and sitting alone in the dark. Night after night. Return after return.",
+              "Murābaṭah — steadfastness, constancy, staying at one's post — is built exactly this way. Not through a single extraordinary act, but through faithful repetition of ordinary, unglamorous effort. The cave was Allāh's arrangement. The climbing was the Prophet's response.",
+            ],
+          },
+          {
+            heading: "Khadījah — Named in Ṣaḥīḥ al-Bukhārī",
+            text: [
+              "The ḥadīth names her: «ثُمَّ يَرْجِعُ إِلَى خَدِيجَةَ». He returned to Khadījah. Her name appears in Bukhārī 3 — in the narration that describes the pre-revelation retreats. She is not a background detail. She is the named source of provisions, the person to whom he returned.",
+              "She prepared what he needed. She provided for a husband whose retreats she could not yet fully explain. She did this not once but many times, across a period whose full significance she did not yet know. Her faithfulness preceded her knowledge of what she was supporting.",
+              "This is the virtue of Wafāʾ — the loyalty and faithfulness that sustains another person through a preparation whose destination has not yet been announced. Khadījah did not wait to understand. She gave what was needed, and trusted what she had observed through fifteen years of living alongside this man.",
+            ],
+          },
+          {
+            heading: "Ramaḍān — The Threshold",
+            text: [
+              "Allāh ﷻ has told us, in His Book, that the Qurʾān was revealed in the month of Ramaḍān: «شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ» (al-Baqarah, 2:185). This connects directly to the final retreat. The last time the Prophet ﷺ ascended to Cave Ḥirāʾ carrying provisions — that was a Ramaḍān.",
+              "He did not know, when he began that particular retreat, that it would be different from all the others. The climbing was the same. The provisions were the same. The cave was the same. Only what came next was different.",
+              "«حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ». Until the Truth came to him while he was in Cave Ḥirāʾ. This lesson ends here.",
+            ],
+          },
+        ],
+        reflection: "The Prophet ﷺ went back to Cave Ḥirāʾ again and again. The climbing was hard. The provisions were ordinary. There was no audience, no recognition, no visible outcome. This is what murābaṭah looks like from the outside: invisible, unglamorous, sustained. What is the equivalent in your life — the thing you return to faithfully, with no audience, because it has been placed in your heart to do?",
+      },
+
+      {
+        kind: "reflection",
+        questions: [
+          "The ḥadīth tells us that seclusion was 'made beloved' to the Prophet ﷺ — it was placed in his heart by Allāh, not chosen by him out of personal inclination. Think of something in your life that you did not choose but found yourself drawn to — a quality, a responsibility, a path. Is it possible that what feels like your preference is sometimes Allāh's arrangement? How does that thought change how you hold the things you love?",
+          "The Prophet ﷺ returned to Khadījah for provisions, and she gave them willingly — before she understood the full significance of what she was supporting. She was faithful before she had the full picture. Think of someone in your life — a parent, spouse, teacher, friend — who supported you through a preparation whose purpose they did not fully understand. What did their faithfulness give you?",
+          "Taḥannuth — worship — is all the ḥadīth tells us. We do not know what he said, what he recited, how long each night felt. The source preserves the fact without filling in the details. There is a lesson in that silence. When you reflect on your own worship — your ṣalāh, your dhikr, your private moments with Allāh — do you focus on the outward form or the interior reality? What would it mean to simply be present in the cave of your own worship, without knowing exactly what you are being prepared for?"
+        ],
+        actionPoint: "This week, choose one act of worship that you will do consistently — not because of a visible outcome, but because it has been placed in your heart to do. Repeat it each day without announcing it. At the end of the week, ask yourself: did it become more natural? Did anything shift inside? Share your observation with your family — not the act itself, but what the consistency felt like."
+      },
+
+      {
+        kind: "closing",
+        paragraphs: [
+          "He was approximately forty years old. He had been making this climb for years — up the mountain, into the narrow cave, alone in the dark — carrying provisions from his wife and returning to her when they ran out. Night after night of a number the ḥadīth deliberately leaves unspecified. The repetition is the lesson.",
+          "Allāh did not send him to the cave. Allāh made the cave beloved to him. The distinction is everything. He was not following an instruction he had received. He was following something placed in his heart — a love for seclusion, for worship, for the silence of a place where the world's noise did not reach. He went because something in him needed to go.",
+          "His dreams had been coming true with the clarity of dawn. That was how it began — in the interior world, in sleep. Then the love of seclusion. Then the mountain. Then the cave. Then the nights of worship. Then Khadījah, faithful and present, preparing provisions for a husband whose retreats she could not yet fully explain. The preparation was complete before its purpose was announced.",
+          "He carried provisions. He climbed. He sat in the cave in the dark. He worshipped. He came back down. He collected more provisions. He climbed again. This is not the biography of a mystic in a trance. This is the biography of an ordinary man — a man who was known in his city for his honesty in trade, his fairness in dispute, his trustworthiness in every dealing — who was being prepared, quietly, for something the world had never seen before.",
+          "«حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ». Until the Truth came to him while he was in Cave Ḥirāʾ."
+        ],
+        duaArabic: "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+        duaTranslation: "O Allāh, send blessings upon Muḥammad and upon the family of Muḥammad, as You sent blessings upon Ibrāhīm and upon the family of Ibrāhīm. Indeed You are Praiseworthy and Glorious. Āmīn.",
+        nextLessonPreview: "He was in Cave Ḥirāʾ when the Truth came to him. What happened next — the embrace, the command, the first words ever revealed — belongs to Lesson 13.",
+        discoveryNote: "Cave Ḥirāʾ and the mountain of Ḥirāʾ are explored in the Maps tab. Khadījah bint Khuwaylid — named in Ṣaḥīḥ al-Bukhārī 3 as the one who provided provisions for these retreats — is in the Profiles tab."
+      },
     ]
   }
 ];
 
-// ── Milestone Opening Cards ──────────────────────────────────────────
-//
-// Opening Cards for Both-Card (session-split) transitions.
-// These are NOT in the lesson pages array — they are rendered virtually
-// at the paired Completion Card's index when a new session is detected.
-//
-// EbookReader renders the opening card instead of the completion card when:
-//   localStorage `our_legacy_mc_read:${completionCardId}` IS set (card was read)
-//   AND sessionStorage `our_legacy_mc_session:${completionCardId}` is NOT set (new session)
-//
-// When the paired lesson (e.g. Lesson 12) is added to the pages array,
-// the Opening Card's "Begin Lesson N ›" button becomes active automatically —
-//   it navigates to safeIndex + 1, which will be the new lesson's cover page.
-//
-// Source: MILESTONE CARD ARCHIVE.md v1.1 · PHASE SYSTEM SPECIFICATION.md §4
-// Milestone Card System v1.0 FROZEN 7 July 2026.
+// ── Helper functions ──────────────────────────────────────────────────────────
+
+export function getFeaturedReaderLesson(): ReaderLesson | undefined {
+  return readerLessons.find(l => l.id === featuredReaderLessonId);
+}
+
+export function getReaderLessonById(id: string): ReaderLesson | undefined {
+  return readerLessons.find(l => l.id === id);
+}
+
+export function getLessonCover(lesson: ReaderLesson): CoverPage | undefined {
+  return lesson.pages.find((p): p is CoverPage => p.kind === "cover");
+}
+
+// ── Milestone Opening Cards ───────────────────────────────────────────────────
+// Opening cards live here (not in the pages array) because they render at
+// session-start rather than at a fixed page index.
+// See: MILESTONE CARD ARCHIVE.md v1.1 · PHASE SYSTEM SPECIFICATION.md §4
 
 export const MILESTONE_OPENING_CARDS: Record<string, MilestoneCardPage> = {
-  /** MC-02 — Phase II Opening Card (paired with MC-01) */
   "MC-02": {
     kind: "milestone-card",
     cardId: "MC-02",
@@ -2603,55 +2780,9 @@ export const MILESTONE_OPENING_CARDS: Record<string, MilestoneCardPage> = {
     heading: "PHASE TWO",
     subheading: "The Descent of Light · The Night the World Changed",
     body: [
-      "He began going to the mountain alone.\nNights became weeks. Weeks became months.\nHe was not looking for what found him."
+      "He began going to the mountain alone.\nNights became weeks. Weeks became months.\nHe was not looking for what found him.",
     ],
     continueLabel: "Begin Lesson 12 ›",
-    pairedCompletionCardId: "MC-01"
-  },
-  /** MC-06 — Phase V Opening Card (paired with MC-05) — data held for future use */
-  "MC-06": {
-    kind: "milestone-card",
-    cardId: "MC-06",
-    cardType: "opening",
-    phase: 5,
-    accentVar: "--mc-phase-5",
-    heading: "PHASE FIVE",
-    subheading: "The Hijrah · Everything Left Behind",
-    body: [
-      "The city that raised him had decided to kill him.\nHe left in the night, without looking back.",
-      "This is the crossing that the Islamic calendar\ncounts from."
-    ],
-    continueLabel: "Begin Lesson [N] ›",
-    pairedCompletionCardId: "MC-05"
-  },
-  /** MC-11 — Phase IX Opening Card (paired with MC-10) — data held for future use */
-  "MC-11": {
-    kind: "milestone-card",
-    cardId: "MC-11",
-    cardType: "opening",
-    phase: 9,
-    accentVar: "--mc-phase-9",
-    heading: "PHASE NINE",
-    subheading: "The Farewell · The Completion of the Message",
-    body: [
-      "He was near the end of what he had come to do.\nOne gathering remained —\nthe largest of his life.",
-      "Everything he needed to say,\nhe would say on that mountain."
-    ],
-    continueLabel: "Begin Lesson [N] ›",
-    pairedCompletionCardId: "MC-10"
-  }
+    pairedCompletionCardId: "MC-01",
+  } satisfies MilestoneCardPage,
 };
-
-// ── Helper functions ────────────────────────────────────────────
-
-export function getFeaturedReaderLesson(): ReaderLesson | undefined {
-  return readerLessons.find((l) => l.id === featuredReaderLessonId);
-}
-
-export function getLessonCover(lesson: ReaderLesson): CoverPage | undefined {
-  return lesson.pages.find((p): p is CoverPage => p.kind === "cover");
-}
-
-export function getReaderLessonById(id: string): ReaderLesson | undefined {
-  return readerLessons.find((l) => l.id === id);
-}

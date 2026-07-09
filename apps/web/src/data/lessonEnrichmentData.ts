@@ -4566,6 +4566,343 @@ const lesson11: LessonEnrichment = {
   },
 };
 
+// ── Lesson 12 — Cave Ḥirāʾ — Before the Word, the Silence ───────────────────
+
+const lesson12: LessonEnrichment = {
+  bookId: "sirah_journey",
+  partNumber: 12,
+  lessonTitle: "Cave Hira -- Before the Word, the Silence",
+
+  // -- Meta ------------------------------------------------------------------
+
+  estimatedReadingTime: {
+    readingMinutes: 35,
+    studyMinutes: 20,
+  },
+
+  recommendedUse: ["individual", "family", "classroom", "madrasa"],
+
+  // -- Opening ---------------------------------------------------------------
+
+  whyThisMattersToday:
+    "We live in an age that is afraid of silence. Every moment is filled -- notifications, noise, distraction, commentary. This lesson stands as a direct correction. Before Allah gave His Prophet a mission, He gave him years of quiet. The cave was not chosen by the Prophet -- it was placed in his heart. This matters for Muslim families today because we are raising children who have never experienced sustained interior quiet -- and who therefore cannot hear the voice of their own fitrah, let alone the guidance that comes from beyond it. This lesson does not romanticise the cave. It presents what the sources actually say: that Allah arranged the love of seclusion in His Prophet's heart, that the Prophet responded with faithfulness and repetition, and that Khadijah was there -- providing, supporting, present -- before she knew what she was supporting. Every Muslim family that reads this lesson together is asking: what is Allah arranging in the hearts of the people we love? And are we creating the conditions in which those arrangements can be heard?",
+
+  memoryGem:
+    '"The righteous dream [al-ru\'ya al-saliha] is one part in forty-six parts of prophethood." ' +
+    "-- The Prophet \u{FDFA}, Sahih al-Bukhari, Hadith 6986",
+
+  oneMinuteSummary:
+    "The first signs of the Prophet's prophetic preparation were not public. They were intimate and interior -- true dreams that came with the clarity of dawn. Then, in a sequence the hadith preserves with the word 'thumma' -- then, after the dreams -- seclusion was made beloved to him. The Arabic carries a passive verb: «hubiba ilayhi al-khala'». Seclusion was placed in his heart. He did not choose it; Allah arranged it. He began travelling to Cave Hira -- in the mountain of Hira above Makkah -- carrying provisions from home for nights whose number the hadith deliberately leaves unspecified. There he engaged in worship -- tahannuth, which the hadith itself explains as al-ta'abbud -- then returned to Khadijah for more provisions. This cycle repeated. The final retreat was in the month of Ramadan. Allah was preparing His Prophet with silence before He spoke. This lesson ends at the threshold: «hatta ja'ahu al-haqq wa huwa fi ghar Hira» -- until the Truth came to him while he was in Cave Hira.",
+
+  // -- Content ---------------------------------------------------------------
+
+  keyFacts: [
+    {
+      topic: "How the prophetic preparation began",
+      information:
+        "The very first form of divine preparation was true righteous dreams -- al-ruya al-saliha. A'ishah's narration in Sahih al-Bukhari 3 opens: 'The first things with which the Messenger of Allah began receiving divine revelation were true dreams in his sleep.' The source itself leads with dreams -- not with the cave, not with seclusion. The sequence matters: the interior preparation preceded the exterior one.",
+    },
+    {
+      topic: "The quality of the true dreams",
+      information:
+        "The hadith records their quality precisely: they 'came true like the break of dawn' -- mithl falaq al-subh. Not approximately, not mostly -- like the absolute clarity of the moment dawn breaks. This simile is the hadith's own language (Bukhari 3). The accuracy of these dreams was complete and unmistakable. They are also graded: Sahih al-Bukhari 6986 records that 'the righteous dream is one part in forty-six parts of prophethood.'",
+    },
+    {
+      topic: "Seclusion was made beloved to him -- Allah's act",
+      information:
+        "After the dreams, the hadith uses 'thumma' -- 'then' -- to mark the next stage: «hubiba ilayhi al-khala'». Seclusion was made beloved to him. The verb is passive: a divine act, not a personal decision. The Prophet did not decide to withdraw from the world. Seclusion was placed in his heart by Allah. This distinction is theological -- it removes any implication that the retreats were a self-directed spiritual search.",
+    },
+    {
+      topic: "Cave Hira and the meaning of tahannuth",
+      information:
+        "He went to Cave Hira, in the mountain of Hira above Makkah. The hadith names the cave specifically. There he engaged in tahannuth -- and the hadith itself immediately explains this word: 'wa huwa al-ta'abbud' -- that is, worship or devotion. No further specification of what that worship consisted of is found in any authenticated source. The lesson teaches what the source teaches: tahannuth = al-ta'abbud. Nothing more.",
+    },
+    {
+      topic: "Duration -- nights of unspecified number",
+      information:
+        "The hadith says he remained in the cave 'for a number of nights' -- the number is left unspecified. No Tier One or Tier Two source names the exact duration of each retreat or the total period. Some scholars have estimated a period of approximately six months based on chronological reasoning, but this is scholarly derivation and must be presented as such -- never as an established fact.",
+    },
+    {
+      topic: "Provisions and the pattern of return",
+      information:
+        "He took provisions with him from home before each retreat. When the provisions ran out, he returned to Khadijah bint Khuwaylid -- who is named directly in Sahih al-Bukhari 3 -- and took provisions for a similar period. The habitual verb tense in the Arabic confirms this was a repeated cycle, not a single event. The physical, practical nature of the preparation is built into the source itself.",
+    },
+    {
+      topic: "The final retreat and the month of Ramadan",
+      information:
+        "The Quran establishes that revelation came in the month of Ramadan: «Shahr Ramadan alladhi unzila fihi al-Quran» (Surah al-Baqarah, 2:185). This connects directly to the closing of this lesson -- the final retreat was the retreat from which the Prophet did not return the same. This lesson names Ramadan as the month and stops there. What happened in that final retreat belongs to Lesson 13.",
+    },
+  ],
+
+  whatWeLearn: [
+    {
+      event: "True dreams coming before the cave retreats",
+      lesson:
+        "Yaqin -- certainty. Allah begins His preparation interiorly, quietly, before any outward event. The dreams were real, unmistakable, and precise -- like the clarity of dawn. For the Muslim family, yaqin is not certainty produced by argument. It is certainty produced by experience of what Allah actually does. This lesson shows it beginning, for the greatest of all creation, in the quiet of sleep.",
+    },
+    {
+      event: "Seclusion being made beloved to him -- the passive verb hubiba",
+      lesson:
+        "Ikhbat -- humble surrender to what Allah places in the heart. The Prophet did not debate the calling or question it. What Allah made beloved, he followed. This is the deepest form of submission: not obedience to a command one fully understands, but faithful responsiveness to a divine arrangement in one's own heart. The family application is direct: are we teaching our children to recognise what Allah places in their hearts -- and to follow it faithfully?",
+    },
+    {
+      event: "The repeated cycle of cave, provisions, and return",
+      lesson:
+        "Murabatah -- steadfastness, constancy, holding a position over time. The retreats were not a single dramatic event. They were repeated, physical, and ordinary. He carried food. He climbed. He descended. He returned. He went again. The extraordinary preparation of the greatest prophet in history was built on faithful repetition of an unglamorous routine. This is the Islamic model of spiritual formation: not peaks and intensity, but consistency.",
+    },
+    {
+      event: "Khadijah providing provisions throughout the period of retreat",
+      lesson:
+        "Wafa' -- faithfulness and loyalty to those given into one's trust. Khadijah is named in Sahih al-Bukhari 3. She was there throughout a period whose full purpose she did not yet know. She provided. She supported. She was present. Her faithfulness preceded the announcement of the mission. For families today: the people who will support us most faithfully in our most significant work are often those who have already shown faithfulness in the ordinary -- before the significance was announced.",
+    },
+  ],
+
+  whyDidAllahAllowThis: {
+    question:
+      "Why did Allah prepare His Prophet with years of silence and seclusion before sending revelation? Why not revelation first -- and preparation after?",
+    reflection:
+      "Because the message that was coming required a heart that had been emptied of noise before it could receive the Word. The Prophet who would carry the Quran needed to be formed before the Quran came. Allah does not send a book before He forms the character that will carry it. The cave was not a pause in the story. The cave was the story's foundation -- the weight-bearing preparation on which everything that followed was built. The same principle runs through the entire Sirah: before the public mission came the private formation; before the word came the silence; before the forty years of declaration came forty years of trustworthy, truthful, ordinary living. Nothing in the divine plan is wasted. The years of apparent waiting were years of actual preparation.",
+    quranicConnection: {
+      arabic:
+        "شهْرُ رمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ هُدًى لِّلنَّاسِ",
+      translation:
+        "The month of Ramadan -- in which the Quran was revealed as guidance for mankind.",
+      reference: "Surah al-Baqarah, 2:185",
+    },
+  },
+
+  familyDiscussion: [
+    {
+      question:
+        "Allah made seclusion beloved to the Prophet -- he did not choose it on his own. Have you ever felt drawn to something -- a subject, a practice, a way of spending time -- that you did not deliberately choose? Looking back, do you think that could have been something Allah was arranging?",
+      hint:
+        "Guide the family toward noticing their own fitrah -- the natural inclinations Allah has built into each person. With younger children: 'Is there something you love doing that you don't really know why you love it?' The aim is to cultivate attentiveness to the heart, not to suggest every inclination is divine.",
+    },
+    {
+      question:
+        "The Prophet went back to Cave Hira again and again. He carried provisions. He climbed. He came home. He went again. There was no single dramatic moment -- just repetition. Is there something in your life that requires this kind of faithful, unglamorous repetition? What makes it hard to keep going back?",
+      hint:
+        "This is about murabatah -- holding a position over time. For adults: salah, tilawah, a teaching commitment. For children: memorisation, a skill, a habit of kindness. The question is not 'are you doing it?' but 'what keeps you going back when it is not exciting?'",
+    },
+    {
+      question:
+        "Khadijah provided for the Prophet throughout his retreats -- she is named in Sahih al-Bukhari 3, before revelation had even begun. She did not yet know the full significance of what she was supporting. Is there someone in your life you are supporting faithfully -- not because you fully understand what they are doing, but because you trust them?",
+      hint:
+        "This question opens the conversation about wafa' -- the quiet, sustained faithfulness that does not require complete understanding. For younger children: 'Is there someone in your family or class who always helps you without making a fuss? What do they do?'",
+    },
+    {
+      question:
+        "The lesson ends at the threshold: 'Until the Truth came to him while he was in Cave Hira.' The years of preparation rest in that one sentence. What do you think those years of silence did to the Prophet -- to his character, his patience, his capacity to receive something as vast as the Quran? And what does silence and withdrawal do for you?",
+      hint:
+        "This is the deepest question of the lesson. It does not require a 'right' answer. The goal is to sit with it. For families: resist the urge to fill the silence that follows this question. Let it remain open for a few moments.",
+    },
+  ],
+
+  familyApplication:
+    "This week, create one moment of deliberate silence for your family. Not a long period -- five to ten minutes after Fajr, or before Isha, or at a time that suits your household. No phones, no screens, no conversation. Just sit together in quiet. At the end of the week, ask one another: what did the silence feel like? What came up in your mind? Was there anything you noticed that you usually miss? This is simply making a small space in which something that is usually drowned out might be heard.",
+
+  quickReview: [
+    {
+      question: "What was the very first form of divine preparation for the Prophet?",
+      answer:
+        "True righteous dreams -- al-ruya al-saliha. A'ishah narrates in Sahih al-Bukhari 3: 'The first things with which the Messenger of Allah began receiving divine revelation were true dreams in his sleep.'",
+    },
+    {
+      question: "How does the hadith describe the quality of these dreams?",
+      answer:
+        "They 'came true like the break of dawn' -- mithl falaq al-subh. The comparison is to the absolute clarity of dawn breaking -- not approximate or mostly accurate, but with total precision.",
+    },
+    {
+      question: "What does the passive verb «hubiba ilayhi al-khala'» mean, and why does it matter?",
+      answer:
+        "It means 'seclusion was made beloved to him.' It was not the Prophet's personal decision to retreat. Seclusion was placed in his heart by Allah. The retreats were Allah's arrangement, not the Prophet's initiative.",
+    },
+    {
+      question: "What does the hadith say tahannuth means?",
+      answer:
+        "The hadith itself explains the word immediately: 'wa huwa al-ta'abbud' -- that is, worship or devotion. No authenticated source specifies what form that worship took. The lesson teaches only what the source teaches.",
+    },
+    {
+      question: "How long did the Prophet stay in Cave Hira on each retreat?",
+      answer:
+        "The hadith says 'a number of nights' without specifying the number. This vagueness is authentic -- the source itself does not give a precise figure. He then returned to Khadijah for more provisions and went again.",
+    },
+    {
+      question: "What Quranic verse connects the cave retreats to the month of Ramadan?",
+      answer:
+        "Surah al-Baqarah, 2:185: 'The month of Ramadan -- in which the Quran was revealed.' The final retreat was in this month. What happened in that retreat belongs to Lesson 13.",
+    },
+  ],
+
+  // -- Resources -------------------------------------------------------------
+
+  exploreFurther: [
+    {
+      title: "Sahih al-Bukhari, Hadith 3",
+      author: "Imam al-Bukhari",
+      type: "book",
+      note:
+        "The primary Tier One source for this entire lesson. Narrated by A'ishah. Contains all five anchor phrases: the true dreams, the passive verb hubiba, tahannuth as al-ta'abbud, the return to Khadijah for provisions, and the closing boundary phrase. Every core claim in this lesson is traced to this single narration.",
+    },
+    {
+      title: "Fath al-Bari -- Commentary on Sahih al-Bukhari",
+      author: "Ibn Hajar al-Asqalani (d. 852 AH)",
+      type: "book",
+      note:
+        "The most authoritative classical commentary on Sahih al-Bukhari. Ibn Hajar's discussion of Hadith 3 covers the meaning of tahannuth, the significance of the passive verb hubiba, and the scholarly discussion of the pre-revelation period. Essential for teachers and madrasa students who want to go deeper.",
+    },
+    {
+      title: "Sirat Ibn Hisham",
+      author: "Ibn Hisham (drawing on Ibn Ishaq, d. 151 AH)",
+      type: "book",
+      note:
+        "The primary classical Sirah source for contextual detail about the cave retreats, including descriptions of Cave Hira and its location. Used with appropriate caution -- as Tier Two, Sirah-level material for context, not as an independent source for doctrinal content.",
+    },
+    {
+      title: "Al-Rahiq al-Makhtum (The Sealed Nectar)",
+      author: "Safi al-Rahman al-Mubarakfuri",
+      type: "book",
+      note:
+        "The prize-winning modern Sirah, accessible and well-sourced. Covers the pre-revelation period including the retreats clearly and in chronological context. A reliable first resource for families and classroom teachers approaching this period.",
+    },
+    {
+      title: "Muhammad: His Life Based on the Earliest Sources",
+      author: "Martin Lings",
+      type: "book",
+      note:
+        "A beautifully written biography drawing on classical Sirah sources. Lings' account of the cave retreats and the period before revelation is vivid and atmospherically faithful to the sources. Recommended for adult readers who want to enter the world of the Sirah through literary prose, alongside the authenticated primary source (Bukhari 3).",
+    },
+  ],
+
+  // -- Teacher and scholarly sections ----------------------------------------
+
+  teacherNotes: [
+    {
+      audience: "family",
+      heading: "The passive verb is the lesson's centre -- use it gently",
+      body:
+        "When reading this lesson with your family, slow down at the phrase 'seclusion was made beloved to him.' Ask: 'Who made it beloved?' Let the family answer. The Prophet did not decide to go to the cave. Allah arranged the love of it in his heart first. Then ask: 'Have you ever felt drawn to something you didn't choose?' This is the family application of the lesson's central insight.",
+    },
+    {
+      audience: "classroom",
+      heading: "Teach the Arabic word sequence -- thumma matters",
+      body:
+        "In a classroom setting, teach the sequence in the hadith: first the dreams, then ('thumma') seclusion was made beloved, then the retreats. 'Thumma' in Arabic is a strong sequential connector. Allah prepared the Prophet stage by stage, in a specific order. Ask students: why might Allah have started with dreams before the cave? What do dreams do to a person's interior before any outward event?",
+    },
+    {
+      audience: "madrasa",
+      heading: "Source discipline -- what Bukhari 3 tells us and what it does not",
+      body:
+        "With older students, use this lesson as a training exercise in source discipline. Bukhari 3 names: true dreams, the passive verb hubiba, Cave Hira, tahannuth = al-ta'abbud, an unspecified number of nights, provisions, the return to Khadijah. That is all. Everything else -- cave dimensions, the six-month estimate, specific worship activities -- comes from later Sirah works or scholarly reasoning. The lesson teaches exactly what the source teaches and no more.",
+    },
+  ],
+
+  lessonReliabilitySummary: {
+    overallGrade: "Established",
+    summary:
+      "This lesson rests almost entirely on a single Tier One source: A'ishah's narration in Sahih al-Bukhari, Hadith 3. Every anchor phrase -- the true dreams, the passive verb hubiba, Cave Hira, tahannuth as al-ta'abbud, the return to Khadijah, and the closing boundary phrase -- is from this narration. The connection to Ramadan is established by Quran 2:185. The Memory Gem (Bukhari 6986) on the nature of true dreams is also Tier One. Contextual detail from Sirat Ibn Hisham is used with explicit hedging as Sirah-level context only. No weak or disputed narrations are used anywhere in lesson content.",
+  },
+
+  authenticationNotes: [
+    {
+      claim:
+        "True dreams were the beginning of the Prophet's prophetic preparation, coming true like the break of dawn",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 3 (narrated by A'ishah radhiyallahu anha)",
+        "Sahih al-Bukhari, Hadith 6986 (on the nature of righteous dreams as 1/46 of prophethood)",
+      ],
+      explanation:
+        "Hadith 3 is among the most well-known narrations in the Islamic tradition, narrated by A'ishah in Sahih al-Bukhari. The opening -- 'the first things with which the Messenger of Allah began receiving divine revelation were true dreams' -- is Tier One, Established. The dawn simile (mithl falaq al-subh) is the hadith's own language. Bukhari 6986 additionally establishes that righteous dreams are 'one part in forty-six parts of prophethood.'",
+    },
+    {
+      claim:
+        "Seclusion was made beloved to him -- the passive verb hubiba ilayhi al-khala'",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 3 (narrated by A'ishah radhiyallahu anha)",
+      ],
+      explanation:
+        "The passive verb hubiba (was made beloved) is from Bukhari 3 directly -- not a scholarly interpretation, but the text's own wording. The theological implication (divine agency rather than personal initiative) is drawn directly from the passive construction that all major commentators acknowledge.",
+    },
+    {
+      claim:
+        "Tahannuth in Cave Hira means al-ta'abbud (worship) -- no specific acts named",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 3 (narrated by A'ishah radhiyallahu anha)",
+      ],
+      explanation:
+        "The hadith itself provides the definition: 'yatahannath fihi -- wa huwa al-ta'abbud.' No additional specifics (fasting, dhikr, prayer forms) appear in any Tier One or Tier Two source. Teaching more than the source states is a source discipline error -- this lesson avoids it.",
+    },
+    {
+      claim: "Khadijah provided provisions for the Prophet's retreats",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 3 (narrated by A'ishah radhiyallahu anha)",
+      ],
+      explanation:
+        "She is named directly in Bukhari 3: 'thumma yarji'u ila Khadijah fatazawwadu li-mithliha.' The return to Khadijah for provisions is an established, named fact in the primary Tier One source.",
+    },
+    {
+      claim: "The final retreat was in the month of Ramadan",
+      grade: "Established",
+      sources: [
+        "Quran, Surah al-Baqarah, 2:185",
+        "Sahih al-Bukhari, Hadith 3 (contextually)",
+      ],
+      explanation:
+        "Quran 2:185 establishes that the Quran was revealed in Ramadan -- Tier One by definition. Naming Ramadan as the month of the final retreat is therefore Established.",
+    },
+    {
+      claim: "Duration of approximately six months -- scholars' estimate",
+      grade: "Scholarly Discussion",
+      sources: [
+        "Sirat Ibn Hisham (Tier Two, Sirah-only)",
+        "Al-Rahiq al-Makhtum -- Mubarakfuri",
+      ],
+      explanation:
+        "No Tier One source specifies the total duration. 'A number of nights' is all that Bukhari 3 provides. The six-month estimate is scholarly derivation from chronological calculations. Presented in this lesson with explicit hedging: 'scholars have estimated.'",
+    },
+  ],
+
+  // -- Timeline and connections -----------------------------------------------
+
+  lessonTimeline: [
+    {
+      year: "c. 610 CE (pre-revelation)",
+      label: "True dreams begin -- every dream fulfils like the break of dawn",
+    },
+    {
+      year: "c. 610 CE",
+      label: "Seclusion made beloved to him -- first retreats to Cave Hira begin",
+    },
+    {
+      year: "c. 610 CE",
+      label: "Repeated cycle: cave retreats, provisions from home, return to Khadijah",
+    },
+    {
+      year: "610 CE, Ramadan",
+      label: "Final retreat in Ramadan -- threshold: until the Truth came to him in Cave Hira",
+    },
+  ],
+
+  connections: {
+    timeline: ["c. 610 CE", "610 CE, Ramadan"],
+    maps: ["hira"],
+    characters: [
+      "Khadijah bint Khuwaylid",
+    ],
+    references: [
+      "Sahih al-Bukhari -- Hadith 3",
+      "Sahih al-Bukhari -- Hadith 6982",
+      "Sahih al-Bukhari -- Hadith 6986",
+      "Surah al-Baqarah -- 2:185",
+      "Sirat Ibn Hisham (cave retreats narrative)",
+    ],
+  },
+};
+
 // ── Enrichment map ─────────────────────────────────────────────────────────────
 
 export const lessonEnrichmentData: LessonEnrichmentMap = {
@@ -4580,6 +4917,7 @@ export const lessonEnrichmentData: LessonEnrichmentMap = {
   "sirah_journey:9": lesson9,
   "sirah_journey:10": lesson10,
   "sirah_journey:11": lesson11,
+  "sirah_journey:12": lesson12,
 };
 
 // ── Helper function ───────────────────────────────────────────────────────────
