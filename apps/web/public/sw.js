@@ -1,4 +1,4 @@
-const CACHE_NAME = "our-legacy-v16-reader-experience";
+﻿const CACHE_NAME = "our-legacy-v17-lesson12";
 const APP_SHELL = ["/", "/index.html"];
 
 self.addEventListener("install", (event) => {
@@ -37,3 +37,4 @@ self.addEventListener("fetch", (event) => {
     })
   );
 });
+
