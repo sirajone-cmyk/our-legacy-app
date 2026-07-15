@@ -1,0 +1,17 @@
+﻿================================================================
+  DO NOT USE THIS FOLDER FOR DEVELOPMENT
+================================================================
+
+This is the OLD OneDrive copy of OUR LEGACY.
+It is kept as a safety backup only.
+
+Active project has been migrated to:
+  C:\Dev\SirajOne\OUR_LEGACY_APP
+
+Date migrated: 2026-06-20 03:56
+
+All future edits, builds, and deploys must use the Dev folder.
+Do not edit files in this OneDrive folder.
+Do not run builds from this folder.
+Do not deploy from this folder.
+================================================================

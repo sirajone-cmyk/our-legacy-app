@@ -149,8 +149,9 @@ export const SIRAH_CHAPTERS: ChapterEntry[] = [
   {
     number: 13,
     title: "First Revelation — Iqraʾ",
-    description: "The Cave of Ḥirāʾ. The angel Jibrīl ʿalayhi us-salām. The trembling. The embrace. The five verses that changed the world forever.",
+    description: "The angel arrives. The command: «اقْرَأْ». Three embraces. The first five verses of the Qurʾān. The trembling return. Khadījah's theological argument. And the old blind scholar who recognized what had happened.",
     minutes: 12,
+    pageIndex: 86,
   },
   {
     number: 14,

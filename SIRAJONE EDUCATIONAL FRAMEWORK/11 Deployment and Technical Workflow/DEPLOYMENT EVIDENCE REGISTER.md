@@ -203,6 +203,59 @@ Each entry contains:
 
 ---
 
+### v17-lesson12 — VOID (Stale Build — Do Not Reference)
+
+**SW Cache Name:** `our-legacy-v17-lesson12`  
+**Bundle:** `index-DhbwAEPe.js` (855.27 kB — identical to v16 bundle)  
+**Git Commit:** `b180dd7`  
+**Date:** 9 July 2026  
+**Status:** ❌ VOID — this deploy uploaded the v16 bundle. Root cause: robocopy /XO skipped OneDrive source files because Dev timestamps were newer. The build compiled the v16 state of readerContent.ts. L12 content was NOT live after this deploy. Corrected by v17b-lesson12 (same date).
+
+---
+
+### v17b-lesson12 — Lesson 12: Retreats to Cave Ḥirāʾ (Corrective — Authoritative)
+
+**SW Cache Name:** `our-legacy-v17b-lesson12`  
+**Bundle:** `index-x7bITHoE.js` (894.95 kB — 1601 modules, built in 4.06s)  
+**Git Commit:** `28f63c2` — `fix: L12 corrective redeploy -- add L12 source files, SW v17b-lesson12 (v17 built against stale v16 source)`  
+**Full commit range:** `b180dd7..28f63c2 main -> main`  
+**Date:** 9 July 2026  
+**Trigger:** Corrective redeploy — v17 uploaded stale v16 bundle; L12 source files force-copied with robocopy /IS, rebuilt, redeployed
+
+**What was deployed:**
+- New PartDividerPage (Part 12, pageIndex 80) + 3 segments + Reflection + Closing in readerContent.ts (pages 80–84)
+- BookDetail.tsx: Chapter 12 unlocked with pageIndex: 80
+- lessonEnrichmentData.ts: sirah_journey:12 Companion added (all 9 sections, three anchor quotations)
+- libraryData.ts: progress denominator updated 78 → 84
+- readerContent.ts: MILESTONE_OPENING_CARDS with MC-02 (Phase Two opening card)
+- readerContent.ts: helper exports added (getFeaturedReaderLesson, getReaderLessonById, getLessonCover)
+- BookDetail.tsx: Chapter 12 description corrected
+- sw.js: bumped from v16-reader-experience to v17-lesson12
+
+**Note on b180dd7 diff:** Git commit shows 3 files changed (deploy-lesson12.ps1 new, sw.js modified, .firebase cache). L12 source files (readerContent.ts, lessonEnrichmentData.ts, BookDetail.tsx, libraryData.ts) not in this diff — they were committed in a prior commit (ed97179 or earlier) in the C:\Dev git repo. Firebase deployed from the built dist/ folder, which contains all L12 content. Git verification of ed97179 pending.
+
+**Reader Review (8 July 2026):** ✅ PASSED — one factual correction applied before deploy: "twenty-five years" → "fifteen years" (Khadijah's years alongside the Prophet ﷺ at time of cave retreats).
+
+**Deploy complications resolved:**
+1. PowerShell here-string syntax needed for commit message with dash lines (fixed with `@"..."@`)
+2. `| Out-Null` on build step masked build errors — removed
+3. SW version initially set to v15, corrected to v17 (must be > live v16)
+
+**Verification Result:** ✅ PASSED (9 July 2026) — 16 checks confirmed:
+- SW `our-legacy-v17b-lesson12` activated; v16 cache deleted
+- Bundle `index-x7bITHoE.js` confirmed served (894.95 kB)
+- Chapter 12 "Retreats to Cave Ḥirāʾ" visible and unlocked
+- Chapter 13 "First Revelation — Iqraʾ" in separate section (ED-002 intact)
+- Segment 1: «مِثْلَ فَلَقِ الصُّبْحِ» present (Ṣaḥīḥ al-Bukhārī 3) ✅
+- Segment 2: «يَتَحَنَّثُ فِيهِ» present ✅
+- Segment 3: «ثُمَّ يَرْجِعُ إِلَى خَدِيجَةَ فَيَتَزَوَّدُ لِمِثْلِهَا» present ✅
+- "fifteen years" live on Segment 3 ✅ — "twenty-five years" absent ✅
+- Closing: «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ» present ✅
+- No Jibrīl, Iqraʾ, or embrace anywhere in L12 ✅
+- Progress denominator 84 confirmed ✅
+
+---
+
 ## QUICK REFERENCE: VERSION REGISTRY
 
 | SW Version | Bundle Hash | Git Commit | Date | Purpose |
@@ -214,8 +267,10 @@ Each entry contains:
 | v14-chapter-fix | index-Df5LRBgD | 9d02143 | 4 July 2026 | Ghost chapter fix |
 | v15-lesson11 | index-CHwaZm3u | (see git log) | 5–6 July 2026 | L11 deploy |
 | v16-reader-experience | index-DhbwAEPe | ab8666a | 7 July 2026 | Reader Experience v1.0 |
+| v17-lesson12 | index-DhbwAEPe | b180dd7 | 9 July 2026 | ❌ VOID — stale v16 bundle |
+| v17b-lesson12 | index-x7bITHoE | 28f63c2 | 9 July 2026 | L12 corrective redeploy ✅ |
 
-**Current live version:** `our-legacy-v16-reader-experience`  
-**Current live bundle:** `index-DhbwAEPe.js`  
-**Current git HEAD:** `ab8666a`  
+**Current live version:** `our-legacy-v17b-lesson12`  
+**Current live bundle:** `index-x7bITHoE.js` (894.95 kB)  
+**Current git HEAD:** `28f63c2`  
 **Live site:** https://sirajone-786.web.app

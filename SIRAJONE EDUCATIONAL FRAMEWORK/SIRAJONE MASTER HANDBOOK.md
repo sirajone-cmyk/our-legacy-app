@@ -32,7 +32,7 @@ SirajOne is not a social media platform, a fatwa service, or a popular summary a
 OUR LEGACY — The Lives That Shaped History is SirajOne's first educational series. It is a multi-volume structured curriculum covering:
 
 **Volume I — The Sīrah of the Prophet ﷺ** (current)
-Approximately 30 lessons covering the life of Muḥammad ibn ʿAbdullāh ﷺ from the pre-prophetic period through his death and legacy. Currently 10 lessons complete and deployed.
+Approximately 30 lessons covering the life of Muḥammad ibn ʿAbdullāh ﷺ from the pre-prophetic period through his death and legacy. Currently 11 lessons complete and deployed (Phase One — Before Prophethood — SEALED 6 July 2026).
 
 **Planned Future Volumes:**
 - Volume II — The Companions (al-Ṣaḥābah)
@@ -62,7 +62,7 @@ The framework does NOT write lessons. It does NOT modify the app. It is document
 
 The framework is organized into 23 numbered folders (00–22) plus this Master Handbook at the root. Each folder contains one or more permanent reference documents.
 
-**Framework Version:** 1.1 — Frozen 4 July 2026
+**Framework Version:** 1.4 — Current (7 July 2026)
 
 | Folder | Name | What It Contains |
 |--------|------|-----------------|
@@ -70,7 +70,7 @@ The framework is organized into 23 numbered folders (00–22) plus this Master H
 | 00 | Master Principles | 10 non-negotiable operating principles. Start here after this handbook. |
 | 01 | Educational Philosophy | Why the series exists, who it is for, the virtue framework, session format, audience model, and Educational Decision Register (14 structural decisions with rationale). |
 | 02 | Writing Standards | Every rule governing what is written and how — tone, tense, honorifics, hedging, transliteration, editorial review. |
-| 03 | Lesson Architecture | Page types, TypeScript data model, page index system, chapter unlocking, Companion lookup, adding a new lesson, discovery notes. Also contains the guide for adding Profiles, Maps, and References. |
+| 03 | Lesson Architecture | Page types, TypeScript data model, page index system, chapter unlocking, Companion lookup, discovery notes. Also contains **LESSON DEVELOPMENT PIPELINE.md** — the mandatory 5-step, 5-gate process for all new lessons (L12 onwards) — and the guide for adding Profiles, Maps, and References. |
 | 04 | Companion Framework | The 9-section Companion structure, writing rules, TypeScript interface, export map, CTA placement, quality standards. |
 | 05 | Source Hierarchy | Tier 1/2/3 classification of all sources, citation formats, practical rules for using the tier system. |
 | 06 | Authentication Standards | The three-question test, worked examples, the "said" standard, scholarly disagreement protocol, ḥadīth number verification. |
@@ -109,8 +109,9 @@ Read in this order. Each document is self-contained; you do not need to finish o
 8. **11 — APPLICATION ARCHITECTURE** — understand the app's component structure.
 9. **11 — DEPLOYMENT WORKFLOW** — understand how lessons are deployed.
 10. **12 — VERIFICATION CHECKLIST** — understand how deployments are verified.
-11. **15 — LESSON TEMPLATE** — use this when writing a new lesson.
-12. **16 — LESSON COMPLETION CHECKLIST** — use this to declare a lesson complete.
+11. **03 — LESSON DEVELOPMENT PIPELINE** — the mandatory 5-step, 5-gate development process for every new lesson. Read this before writing anything.
+12. **15 — LESSON TEMPLATE** — use this when writing a new lesson.
+13. **16 — LESSON COMPLETION CHECKLIST** — use this to declare a lesson complete.
 
 After this reading sequence, you are equipped to write, deploy, and verify a new lesson.
 
@@ -135,18 +136,23 @@ After this reading sequence, you are equipped to write, deploy, and verify a new
 
 ## PART 6 — QUICK START GUIDE
 
-### "I want to write Lesson 11 (First Revelation)"
+### "I want to write Lesson 12 (Retreats to Cave Ḥirāʾ)"
 
-1. Read **07 — LESSON 10 RESEARCH ARCHIVE** as your format reference.
-2. Read **05 — SOURCE HIERARCHY** to understand Bukhārī 3 (the primary source for L11).
-3. Read **02 — WRITING STANDARDS** (Section C on hedging, Section E on what is never written).
-4. Read **15 — LESSON TEMPLATE** and copy the 5 TypeScript templates.
-5. Write the lesson content (readerContent.ts pages + Companion).
-6. Run the pre-deploy checklist (**12 — VERIFICATION CHECKLIST, Part 1**).
-7. Create a deploy script following **11 — DEPLOYMENT WORKFLOW**.
-8. Deploy and verify (**12 — VERIFICATION CHECKLIST, Part 2**).
-9. Update **07 — L11 RESEARCH ARCHIVE**, **09 — EDITORIAL DECISIONS**, **13 — RELEASE HISTORY**.
-10. Mark L11 complete in **16 — LESSON COMPLETION CHECKLIST**.
+**The authoritative development process is the LESSON DEVELOPMENT PIPELINE — see 03 Lesson Architecture folder.**
+
+Do not begin writing until you have followed the pipeline in sequence. No step may be skipped. No gate may be passed without Project Lead approval.
+
+- ✅ **Gate 0 — Boundary Approved** (confirmed 7 July 2026 — ED-002 applied)
+- ⏳ **Step 1 — Source Dossier** — authenticate all narrations before research begins
+- **Gate 1 — Authentication Complete** — before Research Archive
+- **Step 2 — Research Archive** — build from authenticated sources only
+- **Gate 2 — Research Approved** — before Writing
+- **Step 3 — Lesson Writing** — produce all 6 outputs: readerContent.ts, Companion, Reflection, Discovery, Maps, References
+- **Gate 3 — Editorial Approved** — before Deployment
+- **Step 4 — Review, Deployment, and Freeze** — 7 required stages including live QA
+- **Gate 4 — Lesson Sealed** — permanent
+
+See **03 — LESSON DEVELOPMENT PIPELINE.md** for full gate criteria, approval requirements, and the Lesson Status Card for L12.
 
 ### "I want to add a new profile/map/reference"
 
@@ -241,8 +247,8 @@ The full research standard is in **05 — SOURCE HIERARCHY** and **06 — AUTHEN
 
 **Deploy scripts live in `C:\Dev\SirajOne\OUR_LEGACY_APP` — never in OneDrive.** This is a permanent rule (see 00 — MASTER PRINCIPLES, Principle 8).
 
-The current live SW version: `our-legacy-v14-chapter-fix`.
-The next SW version (for L11): `our-legacy-v15-lesson11`.
+The current live SW version: `our-legacy-v17b-lesson12` (as of 9 July 2026).
+The next SW version (for L13): `our-legacy-v18-lesson13`.
 
 The full deployment process is in **11 — DEPLOYMENT WORKFLOW**.
 
@@ -282,7 +288,7 @@ The `archive-sync.ps1` script at the root of OneDrive handles the OneDrive-to-De
 
 ## PART 13 — CURRENT PROJECT STATE
 
-### Lessons Complete (as of 7 July 2026)
+### Lessons Complete (as of 9 July 2026)
 
 | Lesson | Title | Status |
 |--------|-------|--------|
@@ -297,10 +303,12 @@ The `archive-sync.ps1` script at the root of OneDrive handles the OneDrive-to-De
 | L9 | Ḥilf al-Fuḍūl — The Pact of the Virtuous | Written / Built / Deployed / Verified / Complete |
 | L10 | Khadījah — A Home Prepared by Allāh | Written / Built / Deployed / Verified / Complete |
 | L11 | The Wisdom of Al-Amīn — The Rebuilding of the Kaʿbah | Written / Built / Deployed / Verified / **SEALED 6 July 2026** |
+| L12 | Retreats to Cave Ḥirāʾ | Written / Built / Deployed / Verified / **SEALED 9 July 2026** |
 
-**Phase One (L1–L11) — Before Prophethood: COMPLETE AND SEALED**
+**Phase One (L1–L11) — Before Prophethood: COMPLETE AND SEALED**  
+**Phase Two (L12+) — Beginning of Revelation: L12 SEALED 9 July 2026**
 
-### Reader Experience Status (7 July 2026)
+### Reader Experience Status
 
 | System | Status |
 |--------|--------|
@@ -309,32 +317,31 @@ The `archive-sync.ps1` script at the root of OneDrive handles the OneDrive-to-De
 | Reader Experience v1.0 | ✅ FROZEN — 7 July 2026 |
 | Journey Tab | ✅ LIVE — BookDetail Journey tab |
 | Phase I Content (L1–L11) | ✅ SEALED — no changes permitted |
+| Lesson Development Pipeline v1.4 | ✅ FROZEN — Reader Review added as mandatory Step 4 stage |
 
-### Technical State
+### Technical State (9 July 2026)
 - Live URL: https://sirajone-786.web.app
-- SW Version: `our-legacy-v16-reader-experience`
-- JS Bundle: `index-DhbwAEPe.js` | CSS Bundle: `index-BgKcku5-.css`
-- Git Commit: `ab8666a`
-- Total pages: 79 (indices 0–78)
-- Progress denominator: 78
-- All 11 Companions live and verified
-- ED-012 correction live (Musnad Aḥmad 24864 confirmed as L10 Memory Gem source)
-- ED-013 correction live (ghost Baḥīrā chapter removed; chapters renumbered 10–29 → 9–28)
-- ED-014: L11 reader review — sealed without correction (6 July 2026)
+- SW Version: `our-legacy-v17b-lesson12`
+- JS Bundle: `index-x7bITHoE.js` | CSS Bundle: `index-BgKcku5-.css`
+- Git Commit: `28f63c2`
+- Total pages: 85 (indices 0–84; MC-01 virtual at 79)
+- Progress denominator: 84
+- All 12 Companions live (L1–L12)
+- MC-02 Phase Two opening card deployed
+- ED-002 boundary enforced: L12 ends at «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ»
 
 ---
 
 ## PART 14 — FUTURE ROADMAP
 
 ### Immediate Next Step
-Write Lesson 12 — Retreats to Cave Ḥirāʾ.
-Content: The spiritual search that precedes the First Revelation — the Prophet's ﷺ years of retreat and ḥanīfiyyah.
-Editorial boundary: L12 covers retreats up to but NOT including the First Revelation. The First Revelation (Jibrīl's descent, the embrace, Sūrat al-ʿAlaq) belongs exclusively to L13 (ED-002).
-Planned SW: `our-legacy-v17-lesson12`
+L12 is sealed (9 July 2026). Archive all four locations (OneDrive synced; confirm GitHub and Google Drive).  
+Then begin Lesson 13 — The First Revelation.  
+Primary source: Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (full narration — Jibrīl, the embrace, Iqraʾ, return to Khadījah, Waraqah).  
+Planned SW: `our-legacy-v18-lesson13`
 
 ### Near-Term (L12–L15)
 - Continue Phase Two — Beginning of Revelation (L12 onward).
-- Write Research Archives for L2–L9 (documentation gap, not blocking).
 - Expand the Profiles and Maps tabs as more lesson content is added.
 
 ### Medium-Term
@@ -352,10 +359,14 @@ Planned SW: `our-legacy-v17-lesson12`
 ## PART 15 — FRAMEWORK VERSION INFORMATION
 
 **SIRAJONE EDUCATIONAL FRAMEWORK**
-Version: 1.3 — CURRENT
-Release Date: 7 July 2026 (v1.0: 29 June 2026 | v1.1: 4 July 2026 | v1.2: 6 July 2026)
+Version: 1.4 — CURRENT
+Release Date: 7 July 2026 (v1.0: 29 June 2026 | v1.1: 4 July 2026 | v1.2: 6 July 2026 | v1.3: 7 July 2026)
 
-**What Version 1.3 Contains:**
+**What Version 1.4 Contains:**
+- 23 numbered folders (00–22) + ROOT
+- All v1.3 content plus: LESSON DEVELOPMENT PIPELINE.md (folder 03, v1.1) — 5-step, 5-gate mandatory lesson development process; SOURCE BEFORE EXPLANATION principle; Approval Gates framework; Lesson Status Card template; all framework documents updated to reference the pipeline; Master Handbook fully updated for v16-reader-experience live state
+
+**What Version 1.3 Contained:**
 - 23 numbered folders (00–22) + ROOT
 - All v1.2 content plus: Phase System specification (folder 23 — 4 new documents), Reader Experience v1.0 freeze, Milestone Card System v1.0, Reader Experience Standard, Phase System Specification, Milestone Card Archive, Transition Writing Guide; all version registers updated to reflect v16-reader-experience deploy
 

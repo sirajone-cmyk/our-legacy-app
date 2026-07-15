@@ -270,22 +270,51 @@ See QA checklist: MC-01 ✅, Continue exit ✅, MC-02 session-split ✅, Journey
 
 ---
 
-## UPCOMING RELEASES (PLANNED)
-
 ### Release v17-lesson12 — Lesson 12 (Retreats to Cave Ḥirāʾ)
-**Status:** Not yet written  
-**Phase:** Phase Two — Beginning of Revelation  
-**SW Cache Name (planned):** `our-legacy-v17-lesson12`  
-**Planned Content:**
-- The years of spiritual withdrawal (ḥanīfiyyah practice, retreat from idol culture)
-- The Prophet's ﷺ retreats to Cave Ḥirāʾ — Mount al-Nūr, months of seclusion
-- Khadījah's role: provisioning, waiting, steadfastness
-- The spiritual search before revelation — the questions the idols could not answer
-- **Editorial boundary:** ends before First Revelation (which belongs to L13)
-**Pages After Release (estimated):** 86 (indices 0–85, if 7-page lesson)
-**Progress Denominator (estimated):** 85
-**Chapter to Unlock:** Chapter 13 (pageIndex: 79)
-**Companion Key:** `sirah_journey:12`
+**Date:** 9 July 2026  
+**SW Cache Name:** `our-legacy-v17b-lesson12` *(see note below)*  
+**Bundle:** `index-x7bITHoE.js` (894.95 kB — built in 4.06s, 1601 modules)  
+**Git Commits:** `b180dd7` (initial, VOID) → `28f63c2` (corrective, authoritative)  
+**Full commit range:** `ed97179..28f63c2 main -> main`  
+**Phase:** Phase Two — Beginning of Revelation
+
+**Note on v17 / v17b:** The initial deploy (b180dd7, SW v17-lesson12) uploaded the v16 bundle because robocopy /XO skipped source files (Dev timestamps were newer than OneDrive). A corrective redeploy the same day (28f63c2, SW v17b-lesson12) force-copied source files with /IS, rebuilt (new hash confirmed), and redeployed. v17b is the authoritative L12 release.
+
+**Lesson Added:** Lesson 12 — Retreats to Cave Ḥirāʾ  
+**Companion Added:** `sirah_journey:12` — L12 Companion  
+**Chapter Unlocked:** Chapter 12 (pageIndex: 80)  
+**Pages After Release:** 85 (indices 0–84: L1–L11 = 0–78, MC-01 = 79 virtual, L12 = 80–84)  
+**Progress Denominator:** 84
+
+**ED-002 Boundary (enforced):** Lesson ends at «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ». Jibrīl, the embrace, Iqraʾ, and Waraqah are all excluded — reserved for L13.
+
+**Content Summary:**
+- PartDivider (Part 12): "He was forty years old. The most respected man in Makkah had been making this climb for years..."
+- Segment 1: The True Dreams — Virtue: Yaqīn (Certainty) — «أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ ﷺ مِنَ الْوَحْيِ الرُّؤْيَا الصَّالِحَةُ» — «مِثْلَ فَلَقِ الصُّبْحِ» — Ṣaḥīḥ al-Bukhārī 3
+- Segment 2: The Love of Seclusion — Virtue: Zuhd (Detachment) — «ثُمَّ حُبِّبَ إِلَيْهِ الْخَلَاءُ فَكَانَ يَخْلُو بِغَارِ حِرَاءٍ فَيَتَحَنَّثُ فِيهِ» — Ṣaḥīḥ al-Bukhārī 3
+- Segment 3: Murābaṭah — Constancy — «ثُمَّ يَرْجِعُ إِلَى خَدِيجَةَ» — Ṣaḥīḥ al-Bukhārī 3 (with Khadījah bint Khuwaylid named, fifteen-year marriage referenced)
+- Reflection page (index 83): 3 questions + Action Point
+- Closing page (index 84): Ends at ED-002 boundary; nextLessonPreview points to L13 (Jibrīl, embrace, five verses)
+- Discovery Note: Cave Ḥirāʾ → Maps; Khadījah → Profiles
+
+**Also deployed:**
+- `MILESTONE_OPENING_CARDS` with MC-02 (Phase Two opening card, indigo accent)
+- Helper exports: `getFeaturedReaderLesson`, `getReaderLessonById`, `getLessonCover`
+- BookDetail.tsx: Chapter 12 pageIndex 80 + corrected description
+- libraryData.ts: progress denominator updated 78 → 84
+
+**Reader Review (8 July 2026):** ✅ PASSED — one factual correction applied before deploy: "twenty-five years" → "fifteen years" in Segment 3 (Khadījah section). Khadijah was married to the Prophet ﷺ for approximately fifteen years at the time of the cave retreats (married when he was approximately 25, retreats began around age 40).
+
+**Deploy complications:**
+1. Deploy script had PowerShell syntax error: multi-line commit message with `-` bullet lines parsed as commands. Fixed with here-string `@"..."@` syntax.
+2. Build step `| Out-Null` masked exit code, causing NativeCommandError. Fixed by removing `| Out-Null`.
+3. SW version must be monotonically increasing: script initially set v15, corrected to v17 (live was v16).
+
+**Verification Result:** ✅ PASSED (9 July 2026) — 16 checks confirmed. SW v17b active, correct bundle served, all three Arabic anchors present, "fifteen years" fix live, ED-002 boundary intact, no First Revelation content. L12 SEALED.
+
+---
+
+## UPCOMING RELEASES (PLANNED)
 
 ### Release v18-lesson13 — Lesson 13 (The First Revelation)
 **Status:** Not yet written  

@@ -24,6 +24,8 @@ No event is narrated before its source has been identified and assigned a tier. 
 
 The story never drives the source. The source always drives the story.
 
+**Note:** This standard governs the writing act. The full lesson development process — including Source Dossier, Research Archive, Approval Gates, and Deployment — is defined in **03 — LESSON DEVELOPMENT PIPELINE.md**. These writing standards apply within Step 3 (Lesson Writing) of that pipeline.
+
 ### A2 — One Point of View
 The narrative is written from a position of respectful, informed historical narration. It does not use first-person (the narrator does not say "I") and does not use second-person singular ("you") except in direct reader address on Reflection pages and Companion sections. Third-person narrative is the standard register for Reader pages.
 
@@ -217,8 +219,8 @@ Do not apply modern concepts, emotions, or frameworks to 7th-century Arabia. The
 ### E5 — Never use dramatic rhetorical questions in Reader text
 "Who could have imagined what would happen next?" — this style is never used in Reader segments. The narrative is confident and direct.
 
-### E6 — Never introduce Lesson 11+ content in earlier lessons
-Structural continuity (Master Principle 5) is strictly enforced. If a lesson approaches the First Revelation, it ends with anticipation. The revelation scene waits for its own lesson.
+### E6 — Never introduce Lesson 12+ content in earlier lessons
+Structural continuity (Master Principle 5) is strictly enforced. Lessons 1–11 are permanently SEALED. If a lesson approaches the First Revelation, it ends with anticipation. L12 closes before Jibrīl appears. The revelation scene belongs exclusively to L13 (ED-002).
 
 ---
 

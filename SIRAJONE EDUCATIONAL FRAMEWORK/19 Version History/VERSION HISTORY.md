@@ -330,23 +330,56 @@ The SIRAJONE EDUCATIONAL FRAMEWORK uses semantic versioning:
 | v1.0 | 29 June 2026 | FROZEN | First formal release — 22 folders, 37 documents, all 10 lessons documented |
 | v1.1 | 4 July 2026 | FROZEN | Phase 7 update — 23 folders, 41 documents; corrective deploys v13 and v14 documented |
 | v1.2 | 6 July 2026 | FROZEN | Phase 8 update — L11 sealed; Phase One complete; L12/L13 planning entries added |
-| v1.3 | 7 July 2026 | CURRENT | Phase 9 update — Reader Experience v1.0 frozen; Phase System + Milestone Cards frozen |
+| v1.3 | 7 July 2026 | FROZEN | Phase 9 update — Reader Experience v1.0 frozen; Phase System + Milestone Cards frozen |
+| v1.4 | 7 July 2026 | CURRENT | Phase 10 update — Lesson Development Pipeline v1.1 published; framework consolidated and declared ready for lesson production |
 | v2.0 | TBD | Future | Volume I complete (~30 lessons) |
 | v3.0 | TBD | Future | Volume II begins (Companions series) |
 
-**Current framework version: v1.3 (7 July 2026)**
+**Current framework version: v1.4 (7 July 2026)**
 **Official release document:** See FRAMEWORK RELEASE v1.0.md (this folder) — v1.1/v1.2/v1.3 appended below
 **How to make changes:** See 21 — CHANGELOG RULES
 
 ---
 
+## PHASE 10 — FRAMEWORK CONSOLIDATION AND v1.4 FREEZE
+
+**Milestone:** Final framework consolidation before lesson production begins. All framework documents updated to reference the Lesson Development Pipeline. Framework declared complete.
+**Date:** 7 July 2026
+**Status:** COMPLETE
+
+### New Document Added
+- **03 Lesson Architecture — LESSON DEVELOPMENT PIPELINE.md (v1.1):** Mandatory 5-step, 5-gate development process for all new lessons (L12 onwards). Contains SOURCE BEFORE EXPLANATION editorial principle, Approval Gates (Gate 0–4) with criteria and blockers, WHEN A LESSON MAY PROCEED section, and Lesson Status Card template.
+
+### Framework Documents Updated in Phase 10
+- **SIRAJONE MASTER HANDBOOK:** v1.4; folder 03 description updated; new contributor reading order updated; outdated "write Lesson 11" quick start guide replaced with L12 pipeline guide; SW version corrected (v14 → v16); next SW corrected (v15/L11 → v17/L12); lesson count corrected (10 → 11); "Write Research Archives L2–L9" removed (already complete); Part 15 version updated to v1.4
+- **03 Lesson Architecture — LESSON ARCHITECTURE.md:** Page index table extended to L11 + MC-01; Companion mapping updated to include Part 11; pipeline reference added
+- **02 Writing Standards — WRITING STANDARDS.md:** Section A1 updated with pipeline reference note; Section E6 updated ("Lesson 11+" → "Lesson 12+")
+- **13 Release History — RELEASE HISTORY.md:** Planned L12 entry corrected (Chapter 13 → Chapter 12; pageIndex 79 → 80; estimated pages updated; note added)
+- **19 Version History — VERSION HISTORY.md (this file):** v1.3 marked FROZEN; v1.4 added as CURRENT; Phase 10 added
+
+### Consistency Audit Results
+All previously identified inconsistencies resolved. See OUTPUT section in current session record for full audit table.
+
+### Framework Status After Phase 10
+- Architecture: FROZEN
+- Reader Experience: FROZEN
+- Phase System: FROZEN
+- Milestone Cards: FROZEN
+- Lesson Pipeline: FROZEN (v1.1)
+- Lesson Production: READY TO BEGIN
+
+---
+
 ## WHAT COMES NEXT
 
-Version 1.3 is current. Reader Experience v1.0 is frozen. The next work is Lesson 12 — Retreats to Cave Ḥirāʾ.
+Version 1.4 is current. The framework is complete. The next work is Lesson 12 — Retreats to Cave Ḥirāʾ — following the LESSON DEVELOPMENT PIPELINE.
 
 **Lesson 12 plan:**
-- Content: The spiritual search that precedes the First Revelation — the Prophet's retreat to Cave Ḥirāʾ
+- Follow the pipeline: Gate 0 approved; Step 1 (Source Dossier) is next
+- Content: The years of taḥannuth — the spiritual search that precedes the First Revelation
+- Anchor phrase: "Allāh made seclusion beloved to him" (ʿĀʾishah, Bukhārī 3)
 - SW version: `our-legacy-v17-lesson12` (planned)
-- Framework version after L12: v1.4 (minor) or determined at time of freeze
+- Chapter to unlock: Chapter 12 (pageIndex: 80)
+- Framework version after L12 deploy: v1.5
 
-The framework archive is now the permanent operating manual for the project. It is referenced before each new lesson begins and updated with each deploy as v1.1, v1.2, v1.3, etc.
+The framework archive is now the permanent operating manual for the project. It is referenced before each new lesson begins and updated with each deploy.

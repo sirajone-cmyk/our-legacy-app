@@ -1,0 +1,64 @@
+CORRECTIVE DEPLOY SCRIPT (ED-012)
+Save this as: C:\Dev\SirajOne\OUR_LEGACY_APP\fix-source-citation.ps1
+Then run: & "C:\Dev\SirajOne\OUR_LEGACY_APP\fix-source-citation.ps1"
+
+========================================================
+
+# fix-source-citation.ps1
+# Corrective deploy: fix Bukhari 3816 -> Musnad Ahmad in L10 Companion
+# ED-012 correction - 29 June 2026
+
+$devRoot = "C:\Dev\SirajOne\OUR_LEGACY_APP"
+$oneDriveRoot = "C:\Users\User\OneDrive\Documents\New project\OUR_LEGACY_APP"
+
+Write-Host "=== Source Citation Fix Deploy (ED-012) ===" -ForegroundColor Cyan
+Write-Host "Correcting: Bukhari 3816 attribution to Musnad Ahmad" -ForegroundColor Yellow
+Write-Host ""
+
+# STEP 1: Copy corrected Companion data file
+Write-Host "Step 1: Copying corrected lessonEnrichmentData.ts..." -ForegroundColor Green
+Copy-Item "$oneDriveRoot\apps\web\src\data\lessonEnrichmentData.ts" `
+          "$devRoot\apps\web\src\data\lessonEnrichmentData.ts" -Force
+Write-Host "  Copied." -ForegroundColor Cyan
+
+# STEP 2: Verify the correction is present
+Write-Host "Step 2: Verifying correction in the file..." -ForegroundColor Green
+$companions = Get-Content "$devRoot\apps\web\src\data\lessonEnrichmentData.ts" -Raw
+
+if ($companions -match "Musnad") {
+    Write-Host "  PASS: Musnad Ahmad found in file" -ForegroundColor Green
+} else {
+    Write-Host "  FAIL: Musnad Ahmad NOT found - check OneDrive file" -ForegroundColor Red
+    exit 1
+}
+
+Write-Host ""
+
+# STEP 3: Build
+Write-Host "Step 3: Building..." -ForegroundColor Green
+Set-Location $devRoot
+npm run build
+
+# STEP 4: Deploy
+Write-Host "Step 4: Deploying to Firebase..." -ForegroundColor Green
+firebase deploy
+
+# STEP 5: Git commit
+Write-Host "Step 5: Committing to git..." -ForegroundColor Green
+git add -A
+git commit -m "fix: correct Bukhari 3816 to Musnad Ahmad in L10 Companion (ED-012)"
+git push
+$CommitHash = git rev-parse HEAD
+Write-Host "  Commit: $CommitHash" -ForegroundColor Cyan
+
+Write-Host ""
+Write-Host "=== Corrective deploy complete ===" -ForegroundColor Green
+Write-Host ""
+Write-Host "NOW VERIFY ON LIVE SITE:" -ForegroundColor Yellow
+Write-Host "  1. Open https://sirajone-786.web.app" -ForegroundColor White
+Write-Host "  2. Navigate to Lesson 10 Companion" -ForegroundColor White
+Write-Host "  3. Memory Gem must show: Musnad Ahmad" -ForegroundColor White
+Write-Host "  4. Must NOT show: Bukhari 3816" -ForegroundColor White
+Write-Host "  5. Report commit hash here for framework v1.0 freeze record" -ForegroundColor White
+Write-Host ""
+Write-Host "Commit hash: $CommitHash" -ForegroundColor Yellow

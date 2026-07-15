@@ -2747,6 +2747,254 @@ export const readerLessons: ReaderLesson[] = [
         nextLessonPreview: "He was in Cave Ḥirāʾ when the Truth came to him. What happened next — the embrace, the command, the first words ever revealed — belongs to Lesson 13.",
         discoveryNote: "Cave Ḥirāʾ and the mountain of Ḥirāʾ are explored in the Maps tab. Khadījah bint Khuwaylid — named in Ṣaḥīḥ al-Bukhārī 3 as the one who provided provisions for these retreats — is in the Profiles tab."
       },
+
+      // ── L13: First Revelation — Iqraʾ (indices 86–92) ─────────────────────
+
+      {
+        kind: "part-divider",
+        title: "First Revelation — Iqraʾ",
+        subtitle: "Part 13",
+        description: [
+          "«حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ». That is where Lesson 12 ended. The years of silence. The cave. The preparation that Allāh arranged in the heart of His Prophet before He sent anything outward. At that threshold, the lesson stopped.",
+          "This lesson begins where the previous one ended — at the moment the angel came. Not with a description of the cave. Not with what the Prophet ﷺ was doing when it happened. With the arrival itself. «فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ». The angel came. The command was given.",
+          "What follows is narrated in the words of ʿĀʾishah رضي الله عنها, preserved in Ṣaḥīḥ al-Bukhārī — one of the most authenticated narrations in the Islamic tradition. Read it with the seriousness it deserves.",
+        ],
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 1,
+        minutes: 12,
+        chapterTitle: "The First Command — Iqraʾ",
+        heading: "Virtue: Ṣidq — The Truthfulness That Cannot Be Performed",
+        subLabel: "Virtue of Ṣidq",
+        hadith: {
+          type: "hadith",
+          arabic: "فَجَاءَهُ الْمَلَكُ فَقَالَ: اقْرَأْ. قَالَ: مَا أَنَا بِقَارِئٍ",
+          translation: "The angel came to him and said: Read. He said: I am not a reader.",
+          reference: "Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (narrated by ʿĀʾishah رضي الله عنها)",
+        },
+        explanation: [
+          "He was in Cave Ḥirāʾ when the angel (Jibrīl ʿalayhi us-salām) came. No warning. No announcement. The source is direct: the angel came, and he said. One command.",
+          "«اقْرَأْ» — Read. The first word of divine revelation addressed to the Prophet ﷺ was not a greeting, not an explanation, not a description of what was about to unfold. It was a command. And the response was honest.",
+        ],
+        sections: [
+          {
+            heading: "The Arrival and the Command",
+            text: [
+              "«فَجَاءَهُ الْمَلَكُ فَقَالَ: اقْرَأْ» — the angel came to him and said: Read.",
+              "No scene of approach. No description of the cave in that moment. No anticipation built by the narrator. The angel came. The angel commanded. The source is direct, and the lesson follows it.",
+              "The response was equally direct: «مَا أَنَا بِقَارِئٍ» — I am not a reader. The Arabic is emphatic — not 'I cannot' but 'I am not.' The negation is about identity, not capability alone. He is not saying he tried and failed. He is saying: this is not what I am.",
+              "Scholars across more than a millennium have understood this phrase in two ways: some read it as a statement of literal inability — he had not learned to read; others read it as an expression of bewilderment — what am I supposed to read? Both readings stand in the classical tradition. Neither is resolved here. The lesson presents it as the Prophet ﷺ said it: three times, unchanged.",
+            ],
+          },
+          {
+            heading: "The Three-Fold Embrace",
+            text: [
+              "What followed the first response was not repetition of the command alone. It was physical.",
+              "«فَأَخَذَنِي فَغَطَّنِي حَتَّى بَلَغَ مِنِّي الْجَهْدُ ثُمَّ أَرْسَلَنِي» — He took hold of me and pressed me until I reached my limit, then he released me.",
+              "«غَطَّ» — pressed, held firm. «الْجَهْد» — the limit, the utmost that could be borne. «أَرْسَلَ» — released. The source gives the word; no simile is added here. Then the command again: «اقْرَأْ». The response again: «مَا أَنَا بِقَارِئٍ».",
+              "A second time. The embrace. The pressing to the limit. The release. The command. «مَا أَنَا بِقَارِئٍ»",
+              "A third time. The embrace. The pressing until the limit was reached. The release.",
+              "Three commands. Three identical responses. Three embraces, each pressing to the same limit. The three-fold structure is not dramatic decoration — it is the structure of the source itself. The lesson does not compress these three into one. Each command, each response, each embrace is structurally present.",
+            ],
+          },
+          {
+            heading: "The First Five Verses",
+            text: [
+              "After the third embrace and release, the command came with words that had never entered the world before:",
+              "«اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ٭ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ ٭ اقْرَأْ وَرَبُّكَ الْأَكْرَمُ ٭ الَّذِي عَلَّمَ بِالْقَلَمِ ٭ عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ»",
+              "Read in the name of your Lord who created — who created the human being from a clinging substance. Read, and your Lord is the Most Generous — who taught by the Pen — who taught the human being what he did not know.",
+              "These are the first five verses of Sūrat al-ʿAlaq (96:1–5) — the first Qurʾānic revelation given to the Prophet ﷺ. Verses 6–19 of the same Sūrah were revealed on a different occasion and are not part of the cave episode.",
+              "The arc of these five verses moves from command to human origin to divine generosity to the instrument of knowledge to the gift of knowledge itself: Read → your Lord who created → human beings from a clinging substance → Read, your Lord is the Most Generous → who taught by the Pen → who taught the human being what he did not know.",
+              "In the third verse, Allāh does not describe Himself as the All-Powerful or the All-Knowing. He describes Himself as «الْأَكْرَمُ» — the Most Generous. His generosity is then specified: He taught. The transmission of what was unknown to the one who did not know it — this is how the Most Generous One exercises His generosity toward His creation. The first word of revelation was a command to read. The reason that command was possible: the Most Generous Lord teaches.",
+            ],
+          },
+        ],
+        reflection: "The Prophet ﷺ said «مَا أَنَا بِقَارِئٍ» three times in response to the same divine command. The most significant event in the history of revelation began with a statement of incapacity. What does it teach us that Allāh did not choose someone who said 'I am ready'? And what does it teach us that the command was fulfilled anyway — not because the one who received it was already capable, but because the One who gave it is «الْأَكْرَمُ», the Most Generous?",
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 2,
+        minutes: 10,
+        chapterTitle: "The Trembling Return",
+        heading: "Virtue: Amānah — Carrying What Allāh Places Upon You",
+        subLabel: "Virtue of Amānah",
+        hadith: {
+          type: "hadith",
+          arabic: "فَرَجَعَ بِهَا رَسُولُ اللَّهِ ﷺ يَرْجُفُ فُؤَادُهُ",
+          translation: "The Messenger of Allāh ﷺ returned with it, his heart trembling.",
+          reference: "Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (narrated by ʿĀʾishah رضي الله عنها)",
+        },
+        explanation: [
+          "He left the cave. He descended from the mountain. He came home.",
+          "The ḥadīth records the return in one phrase: «يَرْجُفُ فُؤَادُهُ» — his heart trembling. Not his body. His fuʾād — the spiritual heart, the organ of perception and inner understanding. That is what was trembling. The body was carrying what the soul had encountered.",
+        ],
+        sections: [
+          {
+            heading: "«يَرْجُفُ فُؤَادُهُ»",
+            text: [
+              "«رَجَفَ» — from the root ر-ج-ف: to tremble, to quake, to shake with sustained motion. «الْفُؤَاد» is the heart as a seat of spiritual perception — not «الْقَلْب», the anatomical organ, but the deeper interior centre of a person's capacity to receive and know.",
+              "The parallel narration in Ṣaḥīḥ Muslim (160a) gives a complementary view: «تَرْجُفُ بَوَادِرُهُ» — his shoulder muscles trembling. Bukhārī records the interior trembling; Muslim records the exterior. Both are authenticated, Tier One narrations. Both are established. The internal and the external: a human being whose entire being — from its deepest interior to its outermost surface — carried the weight of what had just occurred.",
+              "The ḥadīth does not narrate the journey from the cave to Khadijah's house. He left. He arrived. The distance between those two events is left in silence. What the source gives is what he was carrying when he got there.",
+            ],
+          },
+          {
+            heading: "«زَمِّلُونِي زَمِّلُونِي»",
+            text: [
+              "He entered the house of Khadījah رضي الله عنها. And the first thing he said was not an account of what had happened. It was a request:",
+              "«زَمِّلُونِي زَمِّلُونِي» — Cover me. Cover me.",
+              "The imperative is plural — addressed to the household, not to Khadijah alone. The doubling is urgency. He needed to be enclosed within something. The source records that they covered him — «فَزَمَّلُوهُ» — and the profound fear subsided: «حَتَّى ذَهَبَ عَنْهُ الرَّوْع».",
+              "«الرَّوْع» — the overwhelming alarm that comes from an encounter with something beyond ordinary human experience. This is the word the ḥadīth preserves. It passed. Then he spoke.",
+            ],
+          },
+          {
+            heading: "«لَقَدْ خَشِيتُ عَلَى نَفْسِي»",
+            text: [
+              "He told Khadijah what had happened. He described the encounter with the angel. He described the embrace and the command. And then he said:",
+              "«لَقَدْ خَشِيتُ عَلَى نَفْسِي» — I have feared for myself.",
+              "The «لَقَدْ» carries an oath-particle — a particle of emphasis and sincerity. What he said was not casual. It was a genuine, honest declaration of what the experience had done to him. He had feared for himself.",
+              "This is the last thing said in this segment. Khadijah has not yet spoken.",
+            ],
+          },
+        ],
+        reflection: "He asked to be covered before he asked for anything else. The first need after the encounter with the angel was the simple human need to be enclosed within something. What does it mean to be present for someone who has just encountered something too large for words — to cover them, hold them, let the weight pass before asking anything?",
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 3,
+        minutes: 11,
+        chapterTitle: "Never, By Allāh",
+        heading: "Virtue: Wafāʾ — Faithfulness That Gives Evidence Before It Gives Comfort",
+        subLabel: "Virtue of Wafāʾ",
+        hadith: {
+          type: "hadith",
+          arabic: "كَلَّا وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا؛ إِنَّكَ لَتَصِلُ الرَّحِمَ وَتَحْمِلُ الْكَلَّ وَتَكْسِبُ الْمَعْدُومَ وَتَقْرِي الضَّيْفَ وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
+          translation: "Never, by Allāh — Allāh will never disgrace you. You join the bonds of kinship, you carry the burden of the weak, you provide for the destitute, you extend hospitality to the guest, and you assist in the calamities of what is right.",
+          reference: "Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (narrated by ʿĀʾishah رضي الله عنها)",
+        },
+        explanation: [
+          "Khadijah رضي الله عنها heard everything. The account of the embrace. The five verses. «لَقَدْ خَشِيتُ عَلَى نَفْسِي». Then she spoke.",
+          "What she said was not, in the first instance, a comfort. It was a refutation. A sworn one.",
+        ],
+        sections: [
+          {
+            heading: "«كَلَّا وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا»",
+            text: [
+              "«كَلَّا» — the most emphatic negation in Arabic. Not a gentle 'don't worry.' A complete reversal of the feared conclusion. «وَاللَّهِ» — she swears by Allāh. «مَا يُخْزِيكَ اللَّهُ» — from the root خ-ز-ي: to disgrace, to humiliate, to bring to shame. «أَبَدًا» — ever, at any time.",
+              "Never, by Allāh — Allāh will never disgrace you.",
+              "She is not saying life will be easy. She is not saying nothing hard will come. She is saying Allāh will not disgrace him. The distinction is precise. The lesson that follows in the same ḥadīth — when Waraqah speaks — confirms that hard things will come. Khadijah knows this too. But she is making a different claim: a claim about Allāh's character and how He deals with a man who has lived as this man has lived.",
+              "This is a theological statement. Not a sentiment. And she gives her evidence immediately.",
+            ],
+          },
+          {
+            heading: "The Five Qualities — Her Argument, Not Her Praise",
+            text: [
+              "«إِنَّكَ لَتَصِلُ الرَّحِمَ» — You join the bonds of kinship. The intimate sphere: faithfulness to family, to those bound by blood and covenant.",
+              "«وَتَحْمِلُ الْكَلَّ» — You carry the burden of the weak. «الْكَلّ» is specifically the one who is a burden to others — the orphan, the elderly, the incapacitated. He does not step over them. He carries them.",
+              "«وَتَكْسِبُ الْمَعْدُومَ» — You provide for the destitute. «الْمَعْدُوم» is literally 'the one who has nothing' — as if nonexistent from the perspective of resources. He brings something to those who have nothing.",
+              "«وَتَقْرِي الضَّيْفَ» — You extend hospitality to the guest. In 7th-century Arabia, hospitality carried a sacred social weight. To receive guests with generosity was a mark of moral standing.",
+              "«وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ» — You assist in the calamities of what is right. «نَوَائِب» — adversities that befall one. «الْحَقّ» — truth, what is right. He helps those who suffer because of their commitment to what is true.",
+              "Khadijah moves from the intimate outward: family → the weak → the destitute → the stranger → those who suffer for standing on truth. The argument covers the full scope of moral life. Her conclusion: a man who has lived this way — across all these spheres, consistently, across four decades — cannot be disgraced by Allāh.",
+              "Note on Muslim 160a: Ṣaḥīḥ Muslim's narration of this speech adds a sixth quality — «وَتَصْدُقُ الْحَدِيثَ» (you speak truthfully) — not found in Bukhārī 3. Both are authenticated narrations. This lesson follows Bukhārī 3's five as the primary account.",
+            ],
+          },
+          {
+            heading: "«فَانْطَلَقَتْ بِهِ خَدِيجَةُ»",
+            text: [
+              "Khadijah did not finish and wait. She moved.",
+              "«فَانْطَلَقَتْ بِهِ خَدِيجَةُ حَتَّى أَتَتْ بِهِ وَرَقَةَ بْنَ نَوْفَلٍ ابْنَ عَمِّ خَدِيجَةَ» — Khadijah set out with him until she brought him to Waraqah ibn Nawfal, the son of Khadijah's paternal uncle.",
+              "She is the subject of the verb. She initiated. She led. She arrived. Her declaration was complete. What came next required a different kind of knowledge — the kind that comes from scripture and from years of study. Khadijah knew where to find it.",
+            ],
+          },
+        ],
+        reflection: "Khadijah's response was an argument, not a comfort. She swore by Allāh, listed five qualities of an established life, and used them as evidence that Allāh would not disgrace him. What does it mean to respond to someone's fear with evidence rather than with reassurance? And what kind of knowledge of a person makes that kind of response possible?",
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 4,
+        minutes: 12,
+        chapterTitle: "The Scholar Who Recognized",
+        heading: "Virtue: ʿIlm — The Knowledge That Sees What Others Cannot Name",
+        subLabel: "Virtue of ʿIlm",
+        hadith: {
+          type: "hadith",
+          arabic: "هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى",
+          translation: "This is the Nāmūs — the same one whom Allāh sent down to Mūsā.",
+          reference: "Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (narrated by ʿĀʾishah رضي الله عنها)",
+        },
+        explanation: [
+          "Waraqah ibn Nawfal heard the Prophet ﷺ describe what had happened in the cave. And he knew immediately what it was.",
+          "Not through divine revelation. Through scholarship. Through decades of reading the scriptures of an earlier prophetic tradition — and recognizing, when the pattern appeared before him in a man's account, what he had spent his life studying.",
+        ],
+        sections: [
+          {
+            heading: "The Profile of Waraqah",
+            text: [
+              "Bukhārī 3 introduces Waraqah with five specific details. He was Waraqah ibn Nawfal ibn Asad ibn ʿAbd al-ʿUzzā — Khadijah's cousin, the son of her paternal uncle. He had embraced Christianity in the pre-Islamic period — «تَنَصَّرَ فِي الْجَاهِلِيَّةِ». The source states this plainly, without apology and without commentary. He wrote the Gospel in the Hebrew script, as much as Allāh willed him to write. He was a very old man — «شَيْخًا كَبِيرًا». And he had gone blind — «قَدْ عَمِيَ».",
+              "These five details establish his credentials before he speaks: lineage, Christian faith, scriptural knowledge, great age, blindness. A blind old scholar who had devoted his life to reading the scriptures of the earlier prophetic tradition. When he identifies the angel of the cave, the reader understands why his identification carries the weight it does.",
+            ],
+          },
+          {
+            heading: "«هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى»",
+            text: [
+              "The Prophet ﷺ told Waraqah what he had experienced — «فَأَخْبَرَهُ رَسُولُ اللَّهِ ﷺ خَبَرَ مَا رَأَى». And Waraqah said:",
+              "«هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى» — This is the Nāmūs — the same one whom Allāh sent down to Mūsā.",
+              "The word «النَّامُوسُ» — al-Nāmūs — comes from the Greek nomos: law, or the one entrusted with divine secrets. In the Arab Christian scriptural tradition, it was the term for the angel who carries divine revelation from Allāh to His prophets — the bearer of divine law and message. Waraqah identified the angel of the cave as the same channel through which Allāh had communicated with Mūsā ʿalayhi us-salām.",
+              "This is not a new revelation. It is pattern recognition applied to a present event. Waraqah had read the earlier scriptures. He knew the shape of prophetic experience from his study. When the Prophet ﷺ described the embrace, the command, and the revelation — Waraqah recognized it. A blind old man in Makkah, from a different religious tradition, named what no one else in the city could yet see.",
+              "He added: «يَا لَيْتَنِي فِيهَا جَذَعًا، لَيْتَنِي أَكُونُ حَيًّا إِذْ يُخْرِجُكَ قَوْمُكَ» — Would that I were young and strong. Would that I were alive when your people drive you out.",
+            ],
+          },
+          {
+            heading: "«أَوَمُخْرِجِيَّ هُمْ؟»",
+            text: [
+              "The Prophet ﷺ was surprised.",
+              "«أَوَمُخْرِجِيَّ هُمْ؟» — Will they really drive me out?",
+              "This is one of the most humanizing moments in all Sīrah literature. The man who has just received the first revelation is told that his own people will expel him from his city. His response is genuine bewilderment. The hamzah of interrogation at the opening — «أَوَ» — signals real surprise, not rhetoric. He had not anticipated rejection. He had not yet measured the cost of what he had been given.",
+              "Waraqah answered: «نَعَمْ، لَمْ يَأْتِ رَجُلٌ قَطُّ بِمِثْلِ مَا جِئْتَ بِهِ إِلَّا عُودِيَ» — Yes. No man has ever come with what you have brought without being met with enmity.",
+              "This is not a prophecy in the sense of new divine communication. It is a reading of the historical record: the pattern of how prophets are received has always been the same. What you have been given will cost you.",
+              "Then Waraqah added the condition: «وَإِنْ يُدْرِكْنِي يَوْمُكَ» — and if your day reaches me —",
+              "«أَنْصُرْكَ نَصْرًا مُؤَزَّرًا»",
+              "I will support you with mighty support.",
+              "«نَصْرًا» — support, assistance. «مُؤَزَّرًا» — from the root أ-ز-ر: to strengthen, to fortify, to back completely. This is not a casual offer. It is a pledge of every strength this man possessed, placed behind the Prophet ﷺ.",
+              "He was old. He was blind. He would die before the day he described ever came. He made the pledge anyway.",
+            ],
+          },
+        ],
+        reflection: "Waraqah pledged «أَنْصُرْكَ نَصْرًا مُؤَزَّرًا» knowing he was unlikely to live to keep it. The Prophet ﷺ asked «أَوَمُخْرِجِيَّ هُمْ؟» with genuine surprise. What does it teach us that the first human response to the first revelation was not triumph but trembling — and that the first person to name what had happened was an old blind man from a different tradition, who saw from scholarship what others could not yet see from faith?",
+      },
+
+      {
+        kind: "reflection",
+        questions: [
+          "«مَا أَنَا بِقَارِئٍ» — I am not a reader. The Prophet ﷺ said this three times, in response to the same divine command. What does it teach us that Allāh did not choose someone who said 'I am ready'? And what might it mean for how we understand our own sense of being unequal to something we feel called to?",
+          "Khadijah covered him before she asked what had happened. Then she listened. Then she gave her evidence. She did not ask for details before she held him. Think of a time when someone offered you that kind of presence — covering before questioning. What made it possible for them? What would it take to offer that to someone else?",
+          "Khadijah's response to the Prophet's fear was a theological argument: five qualities of an established life, presented as evidence that Allāh would not disgrace him. She was not saying life would be easy — she was saying Allāh would not abandon him. What is the difference between those two claims? And is there someone in your life whose established character gives you that kind of confidence?",
+          "Waraqah pledged «أَنْصُرْكَ نَصْرًا مُؤَزَّرًا» knowing he was old, blind, and unlikely to live long enough to keep it. What does it mean to commit sincerely to something larger than your remaining time? Is there something you are committed to that is beyond what you can see to completion?",
+          "The Prophet ﷺ asked «أَوَمُخْرِجِيَّ هُمْ؟» — Will they really drive me out? — with genuine surprise. He had just received the greatest gift in the history of revelation, and the first news was that it would cost him his home. What does this moment teach us about the nature of divine gifts?",
+        ],
+        actionPoint: "This week, identify one person in your life who is carrying something heavy — something they may not have words for yet. Before asking them to explain, simply be present with them first. Cover them in whatever way your relationship allows: time, silence, a meal, a phone call. Notice what it takes to wait before asking, and what it gives to the other person when you do.",
+      },
+
+      {
+        kind: "closing",
+        paragraphs: [
+          "The angel came. The command was given. The embrace pressed him to his limit — three times — and three times the same honest words: «مَا أَنَا بِقَارِئٍ». I am not a reader. Then the five verses came. Not as relief. As the purpose of everything that had led to this moment: Read in the name of the Most Generous Lord, who taught the human being what he did not know.",
+          "He descended from the mountain with his heart trembling. He asked to be covered. When the fear subsided, he told his wife he had feared for himself. Khadijah heard everything and made her case — a sworn, theological case, built from five qualities of a life lived across four decades. Never, by Allāh. Allāh will not disgrace you.",
+          "She took him to Waraqah ibn Nawfal — old, blind, a scholar of the earlier scriptures, her cousin. He listened to the account and recognized it immediately. This is the Nāmūs. The same channel that brought revelation to Mūsā. Your people will drive you out.",
+          "The Prophet ﷺ asked, with genuine surprise: will they really? Waraqah confirmed it. No prophet has ever brought what you have brought without being met with enmity. And if your day reaches me —",
+          "«أَنْصُرْكَ نَصْرًا مُؤَزَّرًا».",
+          "He was old and blind and would not live to keep his pledge. He made it anyway. That is the last word of this lesson. The weight it carries is its gift.",
+        ],
+        duaArabic: "رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَاحْلُلْ عُقْدَةً مِن لِّسَانِي يَفْقَهُوا قَوْلِي ٭ رَبِّ زِدْنِي عِلْمًا",
+        duaTranslation: "My Lord, expand my chest for me, ease my matter for me, and untie the knot from my tongue so that they may understand my speech. My Lord, increase me in knowledge. Āmīn. — The supplication of Mūsā ʿalayhi us-salām (Qurʾān 20:25–28) and the supplication of the Prophet ﷺ (Qurʾān 20:114).",
+        nextLessonPreview: "The revelation that began in Cave Ḥirāʾ was not without interruption. What followed — a silence, a waiting, a cessation of the waḥy — and what eventually broke that silence belongs to the lesson ahead.",
+        discoveryNote: "Khadījah bint Khuwaylid — who responded to the Prophet's fear with theological argument built from his established character — is in the Profiles tab. The five verses of Sūrat al-ʿAlaq (96:1–5), the first Qurʾānic revelation, are in the References tab alongside Ṣaḥīḥ al-Bukhārī Ḥadīth 3.",
+      },
+
     ]
   }
 ];

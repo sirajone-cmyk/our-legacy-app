@@ -63,8 +63,8 @@ This tracker records the completion status of every lesson across all six requir
 | L9 | Al-Amīn — The Trustworthy | Part 9 | Ch 9 | 57 | v11+ | ✅ SEALED |
 | L10 | Khadījah — A Home Prepared by Allāh | Part 10 | Ch 10 | 65 | v12+ | ✅ SEALED |
 | L11 | The Wisdom of Al-Amīn — The Rebuilding of the Kaʿbah | Part 11 | Ch 12 | 72 | v15 | ✅ SEALED |
-| L12 | Retreats to Cave Ḥirāʾ | Part 12 | Ch 13 | — | — | ❌ NOT STARTED |
-| L13 | The First Revelation | Part 13 | Ch 14 | — | — | ❌ NOT STARTED |
+| L12 | Retreats to Cave Ḥirāʾ | Part 12 | Ch 12 | 80 | v17b | ✅ SEALED (9 July 2026) |
+| L13 | The First Revelation | Part 13 | Ch 13 | — | — | ❌ NOT STARTED |
 
 **Note on chapter numbering:** A ghost Chapter 9 entry ("Baḥīrā the Monk") was removed in v14-chapter-fix deploy (4 July 2026 — ED-013). All chapter numbers from Ch 9 onward shifted down by 1. The current numbering above reflects the post-fix state. L11 is Ch 12 in BookDetail.tsx (Ch 11 was the pre-content stub that had no pageIndex before v15 deployment). See ED-013 in the Editorial Decisions Log.
 
@@ -337,34 +337,43 @@ This tracker records the completion status of every lesson across all six requir
 
 ---
 
-### Lesson 12 — Retreats to Cave Ḥirāʾ (PLANNED)
+### Lesson 12 — Retreats to Cave Ḥirāʾ
 
-**Title (working):** Retreats to Cave Ḥirāʾ — The Spiritual Search Before Revelation  
-**PartDivider Subtitle:** Part 12 (planned)  
-**Chapter:** Ch 13 (planned) | **pageIndex:** 79 (estimated — if 7-page lesson)  
-**Companion Key:** sirah_journey:12 (planned)  
-**Phase:** Phase Two — Beginning of Revelation  
-**Primary Source (anticipated):** Sīrat Ibn Hishām (Tier 2) + Ṣaḥīḥ al-Bukhārī 3 for transition context
+**Title:** Retreats to Cave Ḥirāʾ  
+**PartDivider Subtitle:** Part 12  
+**Chapter:** Ch 12 | **pageIndex:** 80 (MC-01 virtual at 79; L12 begins at 80)  
+**Companion Key:** sirah_journey:12  
+**Phase:** Phase Two — The Descent of Light  
+**Primary Source:** Ṣaḥīḥ al-Bukhārī 3 (ʿĀʾishah's narration) — Tier One  
+**SW Version:** `our-legacy-v17-lesson12`  
+**Git Commit:** `b180dd7`  
+**Deploy Date:** 9 July 2026  
+**Reader Review:** ✅ PASSED — 8 July 2026 (one factual fix: "fifteen years")
 
 | Layer | Status | Notes |
 |-------|--------|-------|
-| 1. Reader Pages | ❌ | Not yet written |
-| 2. Companion | ❌ | Not yet written |
-| 3. Chapter Unlock | ❌ | Ch 13 stub exists in SIRAH_CHAPTERS with no pageIndex — shows "Soon" (correct) |
-| 4. Discovery Note | ❌ | Not yet written |
-| 5. Research Archive | ❌ | Not yet written |
-| 6. Framework Docs | ❌ | Planned |
+| 1. Reader Pages | ✅ | PartDivider (Part 12) + 3 segments + Reflection + Closing — pages 80–84 (indices 80–84) |
+| 2. Companion | ✅ | sirah_journey:12 — all 9 sections complete; three anchor quotations, Memory Gem Bukhārī 3 |
+| 3. Chapter Unlock | ✅ | Ch 12, pageIndex: 80 — deployed in v17 |
+| 4. Discovery Note | ✅ | ClosingPage discoveryNote: Cave Ḥirāʾ → Maps; Khadījah → Profiles |
+| 5. Research Archive | ✅ | LESSON 12 RESEARCH ARCHIVE.md — complete (Gate 2 approved 8 July 2026) |
+| 6. Framework Docs | ✅ | RELEASE HISTORY, MILESTONE TRACKER, PIPELINE (v1.4 — Reader Review added), DEPLOYMENT EVIDENCE REGISTER all updated 9 July 2026 |
 
-**SEAL STATUS: ❌ NOT STARTED**
+**SEAL STATUS: ✅ FULLY SEALED — 9 July 2026**
 
-**Editorial boundary note:** L12 covers the years of spiritual retreat (ḥanīfiyyah, withdrawal from Makkah's idol culture, retreats to Ḥirāʾ) up to but NOT including the First Revelation. The First Revelation (Jibrīl's descent, the embrace, the five verses of Sūrat al-ʿAlaq) belongs exclusively to L13.
+**Reader Review finding:** Segment 3 originally read "twenty-five years" (time Khadijah had lived alongside the Prophet ﷺ). Corrected to "fifteen years" before deployment: marriage began at approximately age 25 of the Prophet ﷺ; cave retreats took place around age 40; therefore ~15 years of marriage at the time of the retreats. Correction confirmed live on sirajone-786.web.app (9 July 2026).
+
+**Live Verification (9 July 2026):** 16 checks passed. SW our-legacy-v17b-lesson12 activated; bundle index-x7bITHoE.js confirmed; all three Arabic anchors present; "fifteen years" fix live; ED-002 boundary intact; no First Revelation content; progress denominator 84 confirmed.
+
+**ED-002 boundary (enforced):** Lesson ends at «حَتَّى جَاءَهُ الْحَقُّ وَهُوَ فِي غَارِ حِرَاءٍ». The embrace, Iqraʾ, the five verses, Khadījah's response, and Waraqah's recognition all belong exclusively to L13.
 
 ---
 
 ### Lesson 13 — The First Revelation (PLANNED)
 
-**Title (working):** The First Revelation — Iqraʾ  
-**Phase:** Phase Two — Beginning of Revelation  
+**Title (confirmed):** First Revelation — Iqraʾ  
+**Chapter:** Ch 13 (renumbered from Ch 12 — 7 July 2026)  
+**Phase:** Phase Two — The Descent of Light  
 **Primary Source:** Ṣaḥīḥ al-Bukhārī, Ḥadīth 3 (ʿĀʾishah's narration) — Tier One
 
 | Layer | Status | Notes |
@@ -392,11 +401,14 @@ This tracker records the completion status of every lesson across all six requir
 | L9 | 57–64 | 8 | 57 |
 | L10 | 65–71 | 7 | 65 |
 | L11 | 72–78 | 7 | 72 |
-| **Total** | **0–78** | **79** | — |
+| L12 | 80–84 | 5 | 80 |
+| **Total** | **0–84** | **85** | — |
 
-**Progress denominator:** `saved / 78` (last page index = 78)  
-**libraryData.ts formula:** `Math.min(100, Math.round((saved / 78) * 100))`  
-**Updated:** 6 July 2026 — L11 added (pages 72–78, denominator 71 → 78)
+**Note:** MC-01 (milestone card) is at virtual index 79 — it does not count in the progress denominator as it is not a numbered page.
+
+**Progress denominator:** `saved / 84` (last page index = 84)  
+**libraryData.ts formula:** `Math.min(100, Math.round((saved / 84) * 100))`  
+**Updated:** 9 July 2026 — L12 added (pages 80–84, denominator 78 → 84)
 
 ---
 
@@ -416,7 +428,7 @@ export const lessonEnrichmentMap: Record<string, LessonEnrichment> = {
   "sirah_journey:9":  lesson9,   // L9 — Al-Amīn / Ḥilf al-Fuḍūl
   "sirah_journey:10": lesson10,  // L10 — Khadījah
   "sirah_journey:11": lesson11,  // L11 — The Rebuilding of the Kaʿbah ✅ SEALED 6 July 2026
-  // sirah_journey:12 — reserved for L12 (Retreats to Cave Ḥirāʾ)
+  "sirah_journey:12": lesson12,  // L12 — Retreats to Cave Ḥirāʾ ✅ SEALED 9 July 2026
   // sirah_journey:13 — reserved for L13 (First Revelation)
 };
 ```

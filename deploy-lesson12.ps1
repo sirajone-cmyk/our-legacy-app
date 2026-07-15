@@ -44,7 +44,7 @@ Write-Host "      0 errors." -ForegroundColor Green
 
 # ── Step 4: Build ─────────────────────────────────────────────────────────────
 Write-Host "[4/6] Building..." -ForegroundColor Yellow
-npm run build 2>&1 | Out-Null
+npm run build
 if ($LASTEXITCODE -ne 0) { Write-Host "BUILD FAILED" -ForegroundColor Red; exit 1 }
 Write-Host "      Build complete." -ForegroundColor Green
 

@@ -44,12 +44,14 @@ Each entry follows this structure:
 
 ### ED-002 — The First Revelation Rule
 **Date:** Early project development  
-**Lesson(s) Affected:** All lessons preceding the First Revelation lesson (currently L1–L10)  
-**The Decision:** The First Revelation (the encounter in Cave Ḥirāʾ, the descent of Jibrīl, the first five verses of Surah al-ʿAlaq) is never narrated in any lesson prior to the lesson specifically dedicated to that event.  
-**Alternatives Considered:** Reference the First Revelation as a "flash-forward" to create context in earlier lessons. Include the revelation scene as the climax of the Khadījah lesson (L10).  
-**Why Rejected:** The First Revelation is the most sacred and significant event in the Prophet's life after his birth. Narrating it as a supporting detail in another lesson diminishes its weight. It deserves its own dedicated lesson. Flash-forwards also create structural confusion.  
+**Lesson(s) Affected:** All lessons preceding the First Revelation lesson (L1–L12)  
+**Updated:** 7 July 2026 — lesson scope extended from L1–L10 to L1–L12 following architecture decision to dedicate L12 to the retreats to Cave Ḥirāʾ (taḥannuth) and reserve the First Revelation exclusively for L13.  
+**The Decision:** The First Revelation (the encounter in Cave Ḥirāʾ, the descent of Jibrīl, the first five verses of Sūrat al-ʿAlaq) is never narrated in any lesson prior to L13 — the lesson specifically dedicated to that event.  
+**What this means for L12:** Lesson 12 covers the years of taḥannuth, the true dreams (ruʾyā ṣāliḥah), and the Prophet's ﷺ love of seclusion. L12 must end before Jibrīl appears. The embrace, the command "Iqraʾ," and the first five verses belong to L13 only.  
+**Alternatives Considered:** Reference the First Revelation as a "flash-forward" to create context in earlier lessons. Include the revelation scene as the climax of the Khadījah lesson (L10). Combine taḥannuth and the First Revelation into one lesson (Option B, rejected 7 July 2026).  
+**Why Option B Was Rejected:** Combining the retreats and the revelation into one lesson compresses two distinct spiritual experiences — the seeker and the receiving — into a single lesson. The search itself is a lesson. The revelation itself is a lesson. Both deserve their own space.  
 **Authority:** Project founder  
-**Consequences:** Every lesson that approaches this event must end with anticipation. The `nextLessonPreview` of L10 points toward the Revelation without narrating it.
+**Consequences:** Every lesson that approaches this event must end with anticipation. L12 closes on the threshold — the Prophet ﷺ in the cave, in Ramaḍān, alone. L13 opens with the moment of contact. The nextLessonPreview of L12 points toward the revelation without narrating it.
 
 ---
 

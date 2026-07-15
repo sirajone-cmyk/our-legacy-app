@@ -124,9 +124,14 @@ As of the end of Lesson 10, the page map is:
 | 66–69 | L10 segments 1–4 | L10 |
 | 70 | L10 Reflection | L10 |
 | 71 | L10 Closing | L10 |
+| 72 | Part 11 divider (Rebuilding of the Kaʿbah) | L11 |
+| 73–76 | L11 segments 1–4 | L11 |
+| 77 | L11 Reflection | L11 |
+| 78 | L11 Closing | L11 |
+| 79 | MC-01 — Phase I Complete Milestone Card | Reader Experience |
 
-**Total pages (current):** 72 (indices 0–71)  
-**Progress denominator (current):** 71
+**Total pages (current):** 80 (indices 0–79; MC-01 at index 79)  
+**Progress denominator (current):** 78
 
 ---
 
@@ -171,9 +176,12 @@ This is the critical link between the Reader and the Lesson Companion.
 "Part 7"  → sirah_journey:7  → L8 Companion (Journey to Shām)
 "Part 8"  → sirah_journey:8  → L9 Companion (Ḥilf al-Fuḍūl)
 "Part 10" → sirah_journey:10 → L10 Companion (Khadījah)
+"Part 11" → sirah_journey:11 → L11 Companion (Rebuilding of the Kaʿbah)
 ```
 
-**Note:** "Part 9" is currently unassigned. Chapter 9 (Baḥīrā) is locked. When that lesson is written, it will use `sirah_journey:9`.
+**Note:** "Part 9" is currently unassigned (no lesson occupies Part 9 — the numbering skips from Part 8/L9 to Part 10/L10). L12 will use "Part 12" → sirah_journey:12.
+
+**For the new lesson development process:** See **LESSON DEVELOPMENT PIPELINE.md** (this folder) — the mandatory 5-step, 5-gate process for all lessons from L12 onwards.
 
 ---
 

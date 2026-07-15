@@ -4903,6 +4903,339 @@ const lesson12: LessonEnrichment = {
   },
 };
 
+// ── Lesson 13 — First Revelation — Iqraʾ ─────────────────────────────────────
+
+const lesson13: LessonEnrichment = {
+  bookId: "sirah_journey",
+  partNumber: 13,
+  lessonTitle: "First Revelation — Iqraʾ",
+
+  // -- Meta ------------------------------------------------------------------
+
+  estimatedReadingTime: {
+    readingMinutes: 45,
+    studyMinutes: 30,
+  },
+
+  recommendedUse: ["individual", "family", "classroom", "madrasa"],
+
+  // -- Opening ---------------------------------------------------------------
+
+  whyThisMattersToday:
+    "The first word of the Qurʾān was a command: Read. It was given to a man who said — three times — that he could not. That gap between divine command and human incapacity is not a failure in the story. It is the story. We live in a world that rewards competence and punishes acknowledged limitation. This lesson stands against that. The greatest book ever given to humanity was not given to someone who had already mastered its content. It was given to someone who said 'I am not a reader' — and was then taught by the Most Generous Lord. Muslim families need this lesson because our children are growing up in a culture that tells them they have no right to begin something they cannot already do. The first revelation says otherwise. Allāh teaches. That is what makes the beginning possible.",
+
+  memoryGem:
+    "«اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ» — Read in the name of your Lord who created. — The first words of the Qurʾān revealed to the Prophet ﷺ, Sūrat al-ʿAlaq 96:1",
+
+  oneMinuteSummary:
+    "He was in Cave Hira when the angel (Jibril alayhi us-salam) came. No warning. No ceremony. A command: «اقْرَأْ» — Read. Three times the same command. Three times the same response: «مَا أَنَا بِقَارِئٍ» — I am not a reader. Three times the angel pressed him to his limit and released him. After the third, the five verses came — Surat al-Alaq 96:1–5, the first Quranic revelation in history. He descended the mountain with his heart trembling. He asked to be covered. When the fear subsided he told Khadijah: 'I have feared for myself.' She responded not with comfort but with a sworn theological argument: Never, by Allah — Allah will not disgrace you. Five qualities of his established character. Evidence, not sentiment. Then she took him to Waraqah ibn Nawfal — her old, blind Christian cousin who had spent his life reading the scriptures of the earlier prophets. Waraqah recognized it immediately: 'This is the Namus — the same one whom Allah sent to Musa.' He warned of expulsion. The Prophet asked with genuine surprise: 'Will they really drive me out?' Waraqah confirmed it — no prophet ever brought what you brought without enmity — and pledged: «أَنْصُرْكَ نَصْرًا مُؤَزَّرًا». I will support you with mighty support. He was old and blind and would not live to keep it. The lesson ends here.",
+
+  // -- Content ---------------------------------------------------------------
+
+  keyFacts: [
+    {
+      topic: "The three-fold embrace and the command",
+      information:
+        "Sahih al-Bukhari 3 records three repetitions of the same command, response, and embrace. The angel commanded «اقْرَأْ» — Read. The Prophet responded «مَا أَنَا بِقَارِئٍ» — I am not a reader. The angel pressed him until he reached his limit, then released him. This sequence occurred identically three times. The lesson does not compress these into one. The three-fold structure is the source's structure.",
+    },
+    {
+      topic: "The first five verses of the Quran",
+      information:
+        "After the third embrace, the angel recited Surat al-Alaq 96:1–5 — the first Quranic revelation. These five verses are: Read in the name of your Lord who created / who created the human being from a clinging substance / Read, and your Lord is the Most Generous / who taught by the Pen / who taught the human being what he did not know. Verses 6–19 of the same Surah were revealed on a different occasion and are not part of the cave episode.",
+    },
+    {
+      topic: "«يَرْجُفُ فُؤَادُهُ» — his heart trembling",
+      information:
+        "The ḥadīth records his return from the cave with one phrase: «يَرْجُفُ فُؤَادُهُ» — his fuʾad (spiritual heart) trembling. Sahih Muslim 160a gives the parallel: «تَرْجُفُ بَوَادِرُهُ» — his shoulder muscles trembling. Bukhari records the interior trembling; Muslim records the exterior. Both are Tier One, authenticated narrations. Both are established. The two narrations are complementary, not contradictory.",
+    },
+    {
+      topic: "Khadijah's five qualities — a theological argument",
+      information:
+        "Khadijah's response to the Prophet's fear was not comfort — it was evidence. She swore by Allah and named five qualities of his established character as proof that Allah would not disgrace him: (1) he joins the bonds of kinship; (2) he carries the burden of the weak; (3) he provides for the destitute; (4) he extends hospitality to the guest; (5) he assists in the calamities of what is right. Sahih Muslim 160a adds a sixth quality (you speak truthfully) not in Bukhari 3. The lesson follows Bukhari 3's five as the primary account.",
+    },
+    {
+      topic: "Waraqah ibn Nawfal and «النَّامُوسُ»",
+      information:
+        "Waraqah was Khadijah's cousin — a very old man who had gone blind, a Christian who had devoted his life to reading the scriptures of the earlier prophets. He identified the angel of the cave as «النَّامُوسُ» — a word from the Greek nomos (law; the one entrusted with divine secrets), used in the Arab Christian tradition for the angel who bears divine revelation to prophets. His identification: 'This is the same Namus whom Allah sent to Musa.' His recognition was not mystical intuition — it was scriptural literacy applied to a present event.",
+    },
+    {
+      topic: "The lesson's final boundary: «أَنْصُرْكَ نَصْرًا مُؤَزَّرًا»",
+      information:
+        "This lesson ends at Waraqah's pledge: 'I will support you with mighty support.' The very next sentence of Sahih al-Bukhari 3 — 'Then Waraqah died and the revelation paused' — is entirely outside this lesson's boundary. It belongs to the next lesson (L14). Nothing after the pledge belongs here.",
+    },
+  ],
+
+  whatWeLearn: [
+    {
+      event: "«مَا أَنَا بِقَارِئٍ» — the honest response to a divine command",
+      lesson:
+        "Sidq — truthfulness that cannot be performed. The Prophet said three times, in response to the command to Read, that he was not a reader. This is the virtue of ṣidq in its most demanding form: honest acknowledgement of one's own limits when faced with a divine assignment. He did not pretend. He did not perform readiness he did not have. He said what was true. And the Most Generous Lord — al-Akram — taught him anyway. The lesson: the capacity to receive something from Allah is given, not pre-possessed. Ṣidq before Allah is the beginning of everything.",
+    },
+    {
+      event: "«زَمِّلُونِي» — asking to be covered before asking for anything else",
+      lesson:
+        "Amānah — carrying what Allah places upon you without pretending to be unaffected. He asked to be covered before he asked for explanation, analysis, or reassurance. The request was honest about what his body and soul needed in that moment. This models for Muslim families a virtue of authenticity in our own interior states: what we receive from Allah can be too large for ordinary human responses, and there is no shame in acknowledging that weight.",
+    },
+    {
+      event: "Khadijah's response — evidence, not sentiment",
+      lesson:
+        "Wafa' — faithfulness that is grounded in knowledge and expressed as argument. Khadijah did not say 'don't worry.' She swore by Allah and presented a case: five qualities of a life lived faithfully across four decades, offered as evidence that Allah would not disgrace this man. Her faithfulness was not blind. It was earned — grounded in what she knew about him. For families: faithfulness to those we love is most powerful when it is grounded in genuine knowledge of who they are.",
+    },
+    {
+      event: "Waraqah's recognition — scholarship applied to the present",
+      lesson:
+        "ʿIlm — knowledge that sees what others cannot name. Waraqah was an old blind Christian scholar who immediately recognized the angel of the cave from his study of earlier prophetic scriptures. He was the first person to give the event a name («النَّامُوسُ»), to place it in its historical pattern (prophets are always opposed), and to make a pledge. He did not have new divine revelation. He had years of careful study that prepared him to recognize a pattern when it appeared. This is the lesson of what serious study does to a person: it gives them eyes to see what others cannot yet name.",
+    },
+  ],
+
+  whyDidAllahAllowThis: {
+    question:
+      "Why did Allah begin the Quran with a command — «اقْرَأْ» — addressed to someone who said he could not read? Why not choose someone who was already capable of what the command required?",
+    reflection:
+      "Because the first revelation was not only a command — it was a demonstration of the One who gives it. «اقْرَأْ وَرَبُّكَ الْأَكْرَمُ الَّذِي عَلَّمَ بِالْقَلَمِ» — Read, and your Lord is the Most Generous, who taught by the Pen. The Most Generous One teaches. That is why the command was possible: not because the one who received it was already capable, but because the One who gave it gives the capacity along with the command. Allah did not choose someone who was ready. He chose someone He would make ready. The gap between «اقْرَأْ» and «مَا أَنَا بِقَارِئٍ» is not a problem in the story — it is the revelation's first theological statement. Knowledge is not earned by prior merit. It is given by the Most Generous Lord to those He chooses to give it to.",
+    quranicConnection: {
+      arabic:
+        "اقْرَأْ وَرَبُّكَ الْأَكْرَمُ ٭ الَّذِي عَلَّمَ بِالْقَلَمِ ٭ عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ",
+      translation:
+        "Read, and your Lord is the Most Generous — who taught by the Pen — who taught the human being what he did not know.",
+      reference: "Qurʾān 96:3–5 (the third, fourth, and fifth verses of the First Revelation)",
+    },
+  },
+
+  familyDiscussion: [
+    {
+      question:
+        "The Prophet ﷺ said «مَا أَنَا بِقَارِئٍ» — I am not a reader — three times, in response to the same divine command. And then the revelation came anyway. Have you ever been asked to do something you felt completely unequal to — and discovered that the capacity came with the doing? What happened?",
+      hint:
+        "This question grounds the lesson in personal experience of incapacity meeting opportunity. With younger children: 'Has there ever been something you thought you couldn't do, but then you did it? How did that happen?' The aim is to help the family feel what it means that Allāh gives the capacity — it does not have to be pre-possessed.",
+    },
+    {
+      question:
+        "Khadijah's response to the Prophet's fear was an argument built from five qualities of his established character — not comfort, not 'don't worry,' but a case: here is who you are, and here is what that means about how Allāh will deal with you. Is there someone in your life whose character gives you that kind of confidence? What do they do, consistently, that earns that trust?",
+      hint:
+        "Guide the conversation toward what makes someone's character a reliable basis for confidence — not occasional good behaviour, but sustained faithfulness across the full range of life. The five qualities Khadijah named span family, the weak, the destitute, the stranger, and those who suffer for truth. That is comprehensive. Ask: what would that kind of comprehensive faithfulness look like in your life?",
+    },
+    {
+      question:
+        "Waraqah recognized the Namus from his years of reading the scriptures of the earlier prophets. He saw what no one else in Makkah could yet name — not because he had a special revelation, but because he had prepared himself through study. What does this teach us about what serious study does to a person? Is there something you are studying or learning that is preparing you to see something others cannot yet see?",
+      hint:
+        "This is about ʿilm as preparation — study as the habit that gives a person eyes to recognize what matters when it appears. For older students and adults: what does it take to become the person who can name something correctly in a crucial moment? For younger children: 'Can you think of something you know how to do now because you practised it, that you couldn't do before?'",
+    },
+    {
+      question:
+        "Waraqah pledged «أَنْصُرْكَ نَصْرًا مُؤَزَّرًا» — I will support you with mighty support — knowing he was old, blind, and unlikely to live long enough to keep it. He made the pledge anyway. What does it mean to commit sincerely to something you may not live to fulfil? Is there a commitment in your life — to your family, your community, your deen — that is larger than your remaining time?",
+      hint:
+        "This is the deepest question of the lesson. Let it sit without rushing to an answer. Waraqah's pledge is the last word of the lesson for a reason — the weight of it is the gift. With younger children: 'Can you think of something you promised to do even though you weren't sure you'd be able to finish it? Why did you make the promise anyway?'",
+    },
+  ],
+
+  familyApplication:
+    "This week, choose one person in your home or close circle who is carrying something heavy — a responsibility, a fear, a difficulty they may not have words for yet. Before asking them to explain or giving advice, simply be present with them first. Create a moment of covering — a meal, a phone call, time sitting together. Then, when they speak, listen before you respond. At the end of the week, reflect together as a family: what is the difference between being covered and being advised? And which did Khadijah offer first?",
+
+  quickReview: [
+    {
+      question: "How many times did the angel command «اقْرَأْ», and what was the Prophet's response each time?",
+      answer:
+        "Three times. Each time, the Prophet ﷺ responded «مَا أَنَا بِقَارِئٍ» — I am not a reader. The sequence was identical each time: command → response → embrace to the limit → release. After the third, the five verses came.",
+    },
+    {
+      question: "What are the first five verses of the Quran, and why are only five mentioned?",
+      answer:
+        "Surat al-Alaq 96:1–5: Read in the name of your Lord who created / who created the human being from a clinging substance / Read, and your Lord is the Most Generous / who taught by the Pen / who taught the human being what he did not know. Only these five were revealed in Cave Hira. Verses 6–19 of the same Surah were revealed on a different occasion.",
+    },
+    {
+      question: "What does «يَرْجُفُ فُؤَادُهُ» mean, and what does Sahih Muslim add?",
+      answer:
+        "«يَرْجُفُ فُؤَادُهُ» — his fuʾad (spiritual heart) was trembling. This is from Sahih al-Bukhari 3. Sahih Muslim 160a adds: «تَرْجُفُ بَوَادِرُهُ» — his shoulder muscles were trembling. Both are Tier One narrations. They are complementary: Bukhari records the interior trembling, Muslim the exterior.",
+    },
+    {
+      question: "What was the structure of Khadijah's response to the Prophet's fear?",
+      answer:
+        "She swore by Allah — «وَاللَّهِ» — and declared Allah would never disgrace him. Then she presented five qualities of his established character as evidence: he joins kinship bonds, carries the burden of the weak, provides for the destitute, extends hospitality to the guest, and assists in the calamities of what is right. It was an argument, not a comfort.",
+    },
+    {
+      question: "Who was Waraqah ibn Nawfal, and what did he recognize?",
+      answer:
+        "Khadijah's cousin — a very old, blind Christian scholar who had spent his life reading the scriptures of the earlier prophets. He recognized the angel of the cave as «النَّامُوسُ» — the Greek-derived term for the angel who carries divine revelation to prophets — the same one sent to Musa alayhissalam. His recognition was scriptural literacy applied to a present event.",
+    },
+    {
+      question: "What are the last words of Lesson 13, and why does the lesson end there?",
+      answer:
+        "«أَنْصُرْكَ نَصْرًا مُؤَزَّرًا» — Waraqah's pledge: 'I will support you with mighty support.' The lesson ends here because what follows in Sahih al-Bukhari 3 — Waraqah's death and the pause in revelation — belongs to Lesson 14.",
+    },
+  ],
+
+  // -- Resources -------------------------------------------------------------
+
+  exploreFurther: [
+    {
+      title: "Sahih al-Bukhari, Hadith 3",
+      author: "Imam al-Bukhari",
+      type: "book",
+      note:
+        "The primary Tier One source for this entire lesson. Narrated by A'ishah radhiyallahu anha. Contains the complete account of the First Revelation: the angel's arrival, the three-fold embrace and command, the five verses, the trembling return, Khadijah's response and the five qualities, the visit to Waraqah, and the closing pledge. Every anchor quotation in this lesson is traced to this single narration.",
+    },
+    {
+      title: "Sahih Muslim, Hadith 160a",
+      author: "Imam Muslim",
+      type: "book",
+      note:
+        "The parallel Tier One narration covering the same events. Five textual differences from Bukhari 3 are documented in this lesson's source materials: most significantly «تَرْجُفُ بَوَادِرُهُ» (shoulder muscles trembling) vs. Bukhari's «يَرْجُفُ فُؤَادُهُ» (spiritual heart trembling); and a sixth quality in Khadijah's speech («وَتَصْدُقُ الْحَدِيثَ» — you speak truthfully) not found in Bukhari 3.",
+    },
+    {
+      title: "Fath al-Bari — Commentary on Sahih al-Bukhari",
+      author: "Ibn Hajar al-Asqalani (d. 852 AH)",
+      type: "book",
+      note:
+        "The most authoritative classical commentary on Sahih al-Bukhari. Ibn Hajar's discussion of Hadith 3 covers the meaning of «مَا أَنَا بِقَارِئٍ» and the scholarly debate around literacy, the significance of the three-fold embrace, the meaning of «النَّامُوسُ», and Khadijah's theological argument. Essential for teachers and madrasa students seeking the depth behind each phrase.",
+    },
+    {
+      title: "Al-Rahiq al-Makhtum (The Sealed Nectar)",
+      author: "Safi al-Rahman al-Mubarakfuri",
+      type: "book",
+      note:
+        "A prize-winning modern Sirah, accessible and well-sourced, covering the First Revelation in clear chronological context. Useful for families and classroom teachers who want readable Sirah narrative alongside the authenticated primary source.",
+    },
+    {
+      title: "Tafsir Ibn Kathir — Commentary on Surat al-Alaq",
+      author: "Ibn Kathir (d. 774 AH)",
+      type: "book",
+      note:
+        "Ibn Kathir's tafsir of Surat al-Alaq (96:1–5) covers the circumstances of revelation, the meaning of «عَلَق», the theological significance of «الْأَكْرَمُ», and the role of the Pen in divine teaching. The correct first point of reference for the verse-by-verse understanding of the First Revelation.",
+    },
+  ],
+
+  // -- Teacher and scholarly sections ----------------------------------------
+
+  teacherNotes: [
+    {
+      audience: "family",
+      heading: "The gap between the command and the response is the lesson",
+      body:
+        "When reading this lesson with your family, slow down at «مَا أَنَا بِقَارِئٍ». Before explaining anything, ask the family: 'What would you say if you were given a task you genuinely felt you couldn't do?' Let the responses come. Then return to the ḥadīth: the Prophet ﷺ said exactly what he felt — three times. And then the five verses came anyway. The question to leave open: who gave the capacity? The answer is in verse 3 — «وَرَبُّكَ الْأَكْرَمُ» — your Lord is the Most Generous. His generosity is the bridge between the command and the incapacity.",
+    },
+    {
+      audience: "classroom",
+      heading: "Teach the five qualities as a systematic argument, not a list",
+      body:
+        "In a classroom setting, do not treat Khadijah's five qualities as a list of nice things about the Prophet ﷺ. They are a structured argument moving from the intimate sphere outward: family → the weak → the destitute → the stranger → those who suffer for truth. Ask students: why does she move in this order? What is she covering? Then ask: what does this argument actually prove? She is not arguing that he will be safe. She is arguing that Allah will not disgrace him. Ask students: what is the difference between safety and not being disgraced?",
+    },
+    {
+      audience: "madrasa",
+      heading: "Source discipline — five textual differences between Bukhari 3 and Muslim 160a",
+      body:
+        "With advanced students, use this lesson as a case study in comparing parallel Sahihayn narrations. The five textual differences between Bukhari 3 and Muslim 160a (documented in the L13 Source Dossier) are: (D1) «يَرْجُفُ فُؤَادُهُ» vs «تَرْجُفُ بَوَادِرُهُ» — internal vs external trembling; (D2) five vs six qualities in Khadijah's speech; (D3) «كَلَّا وَاللَّهِ» vs «كَلاَّ أَبْشِرْ فَوَاللَّهِ» — different openings of her declaration; (D4) «يَا ابْنَ عَمِّ» vs «أَىْ عَمِّ» — Khadijah's address to Waraqah; (D5) «نَزَّلَ» (active) vs «أُنزِلَ» (passive) in Waraqah's identification. Both narrations are Tier One, Established, and complementary. The exercise: distinguish what is ESTABLISHED from what is WIDELY ACCEPTED from what requires further research.",
+    },
+  ],
+
+  lessonReliabilitySummary: {
+    overallGrade: "Established",
+    summary:
+      "This lesson rests on two Tier One sources: Sahih al-Bukhari Hadith 3 (the primary backbone) and Sahih Muslim Hadith 160a (the parallel). All 21 Mandatory Facts are ESTABLISHED from one or both of these narrations. The five verses of Surat al-Alaq (96:1–5) are quoted directly from the Quran. No Tier Two or Tier Three sources are used in the main lesson narrative. Supporting facts (the Ramadan connection via Q 2:185; the approximate age of forty via Sirah tradition) are clearly hedged as WIDELY ACCEPTED. No prohibited content — Khadijah's test, Waraqah's afterlife status, specific dates, Surat al-Alaq verses 6–19 — appears anywhere in the lesson.",
+  },
+
+  authenticationNotes: [
+    {
+      claim:
+        "The angel commanded «اقْرَأْ» three times; the Prophet responded «مَا أَنَا بِقَارِئٍ» three times; the angel embraced him three times",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 3 (narrated by A'ishah radhiyallahu anha)",
+        "Sahih Muslim, Hadith 160a",
+      ],
+      explanation:
+        "The three-fold structure is explicitly in both narrations. The identical repetition of command, response, and embrace is the source's own structure, not a stylistic choice of this lesson.",
+    },
+    {
+      claim:
+        "Surat al-Alaq 96:1–5 was the content of the First Revelation, given after the third embrace",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 3 (narrated by A'ishah radhiyallahu anha)",
+        "Quran, Surat al-Alaq 96:1–5",
+      ],
+      explanation:
+        "Bukhari 3 records the five verses as the content revealed after the third embrace. The Quranic verses themselves are Tier One by definition.",
+    },
+    {
+      claim:
+        "«يَرْجُفُ فُؤَادُهُ» — his spiritual heart was trembling on his return from the cave",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 3 (narrated by A'ishah radhiyallahu anha)",
+      ],
+      explanation:
+        "This phrase is Bukhari 3's own description of the Prophet's state on his return. The Muslim 160a parallel («تَرْجُفُ بَوَادِرُهُ» — shoulder muscles trembling) is a complementary Tier One description, not a contradiction.",
+    },
+    {
+      claim:
+        "Khadijah's declaration «كَلَّا وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا» and the five qualities",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 3 (narrated by A'ishah radhiyallahu anha)",
+      ],
+      explanation:
+        "Her full speech is in Bukhari 3. The five qualities named are ESTABLISHED from this narration. The sixth quality («وَتَصْدُقُ الْحَدِيثَ») appears in Muslim 160a and is noted as an established variant — not merged into the primary five.",
+    },
+    {
+      claim:
+        "Waraqah identified the angel as «النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى»",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 3 (narrated by A'ishah radhiyallahu anha)",
+      ],
+      explanation:
+        "Bukhari 3 uses the active form «نَزَّلَ» (Allah sent down). Muslim 160a uses the passive «أُنزِلَ». Both are established. The lesson follows Bukhari 3's active form as the primary account.",
+    },
+    {
+      claim:
+        "Waraqah's pledge «أَنْصُرْكَ نَصْرًا مُؤَزَّرًا» is the last statement of L13",
+      grade: "Established",
+      sources: [
+        "Sahih al-Bukhari, Hadith 3 (narrated by A'ishah radhiyallahu anha)",
+      ],
+      explanation:
+        "Bukhari 3 records: «وَإِنْ يُدْرِكْنِي يَوْمُكَ أَنْصُرْكَ نَصْرًا مُؤَزَّرًا» — and if your day reaches me, I will support you with mighty support. The conditional «وَإِنْ يُدْرِكْنِي يَوْمُكَ» shows Waraqah's own awareness that he may not live to keep it. L13 ends here. The next sentence of Bukhari 3 («ثُمَّ لَمْ يَنْشَبْ وَرَقَةُ أَنْ تُوُفِّيَ وَفَتَرَ الْوَحْيُ») is outside L13's approved boundary.",
+    },
+  ],
+
+  // -- Timeline and connections -----------------------------------------------
+
+  lessonTimeline: [
+    {
+      year: "610 CE, Ramadan",
+      label: "In Cave Hira: the angel arrives, commands «اقْرَأْ» three times, three embraces; Surat al-Alaq 96:1–5 revealed",
+    },
+    {
+      year: "610 CE, Ramadan",
+      label: "The trembling return: «يَرْجُفُ فُؤَادُهُ» — «زَمِّلُونِي» — «لَقَدْ خَشِيتُ عَلَى نَفْسِي»",
+    },
+    {
+      year: "610 CE, Ramadan",
+      label: "Khadijah's declaration: «كَلَّا وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا» — the five qualities — she takes him to Waraqah",
+    },
+    {
+      year: "610 CE, Ramadan",
+      label: "Waraqah recognizes «النَّامُوسُ»; warns of expulsion; the Prophet's question «أَوَمُخْرِجِيَّ هُمْ؟»; Waraqah pledges «أَنْصُرْكَ نَصْرًا مُؤَزَّرًا»",
+    },
+  ],
+
+  connections: {
+    timeline: ["610 CE", "610 CE, Ramadan"],
+    maps: ["hira"],
+    characters: [
+      "Khadijah bint Khuwaylid",
+      "Waraqah ibn Nawfal",
+    ],
+    references: [
+      "Sahih al-Bukhari -- Hadith 3",
+      "Sahih Muslim -- Hadith 160a",
+      "Surah al-Alaq -- 96:1-5",
+      "Surah al-Baqarah -- 2:185",
+    ],
+  },
+};
+
 // ── Enrichment map ─────────────────────────────────────────────────────────────
 
 export const lessonEnrichmentData: LessonEnrichmentMap = {
@@ -4918,6 +5251,7 @@ export const lessonEnrichmentData: LessonEnrichmentMap = {
   "sirah_journey:10": lesson10,
   "sirah_journey:11": lesson11,
   "sirah_journey:12": lesson12,
+  "sirah_journey:13": lesson13,
 };
 
 // ── Helper function ───────────────────────────────────────────────────────────
