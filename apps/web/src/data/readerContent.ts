@@ -2995,6 +2995,263 @@ export const readerLessons: ReaderLesson[] = [
         discoveryNote: "Khadījah bint Khuwaylid — who responded to the Prophet's fear with theological argument built from his established character — is in the Profiles tab. The five verses of Sūrat al-ʿAlaq (96:1–5), the first Qurʾānic revelation, are in the References tab alongside Ṣaḥīḥ al-Bukhārī Ḥadīth 3.",
       },
 
+      // ── LESSON 14 — The Silence and the Command ───────────────────────────
+
+      {
+        kind: "part-divider",
+        title: "The Silence and the Command",
+        subtitle: "Part 14",
+        description: [
+          "Waraqah made his pledge. Then he was gone. The revelation that had opened everything fell silent. There was no explanation for the silence. No duration announced. Just stillness.",
+          "This lesson begins at that point — after the last word of Lesson 13, after Waraqah's pledge, in the space before Allāh spoke again. What the Prophet ﷺ carried during that pause, and what broke it, is what Lesson 14 is about.",
+          "The two authenticated narrations that record the return of revelation are from Ṣaḥīḥ al-Bukhārī, preserved from Jābir ibn ʿAbdillāh raḍiyāllāhu ʿanh. They are kept distinct in this lesson — not harmonised, not merged — because that is how the sources preserve them.",
+        ],
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 1,
+        minutes: 10,
+        chapterTitle: "The Silence Begins",
+        heading: "Virtue: Ṣabr — Patient endurance in the face of unexplained silence",
+        subLabel: "Virtue of Ṣabr",
+        hadith: {
+          type: "ayah",
+          arabic: "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+          translation: "Indeed, Allāh is with the patient.",
+          reference: "Sūrat al-Baqarah, 2:153",
+        },
+        explanation: [
+          "Ṣabr is not the absence of feeling. It is the discipline of remaining — remaining in trust, remaining in obedience, remaining in worship — when the weight of a situation presses toward abandonment. Ṣabr is what holds a person in place when every natural inclination says: move.",
+          "The Prophet ﷺ was held in a silence he had not been prepared for. What he practised in that silence was not ease. It was patient endurance.",
+        ],
+        sections: [
+          {
+            heading: "The Last Words — Then the Pause",
+            text: [
+              "Lesson 13 ended with Waraqah ibn Nawfal's pledge: «أَنْصُرْكَ نَصْرًا مُؤَزَّرًا» — I will support you with mighty support. He was old and blind. He would not live to keep his word.",
+              "ʿĀʾishah رضي الله عنها narrated in Ṣaḥīḥ al-Bukhārī: «ثُمَّ لَمْ يَنْشَبْ وَرَقَةُ أَنْ تُوُفِّيَ، وَفَتَرَ الْوَحْيُ»",
+              "\"Then it was not long before Waraqah passed away, and revelation paused.\"",
+              "Two facts. Waraqah died. Revelation paused.",
+              "The word «فَتَرَ» carries precise meaning: to cool, to slow, to become still. Not ended — paused. The waḥy that had begun with «اقْرَأْ» now fell quiet. There was no further word from above.",
+            ],
+          },
+          {
+            heading: "The Silence and What It Required",
+            text: [
+              "The narration does not tell us what the Prophet ﷺ did during the silence. It tells us only that it happened.",
+              "How long did the Fatrat al-Waḥy last? Scholars differed. The classical sources record estimates ranging from a few days to several months. No authenticated narration establishes the exact duration. The lesson does not settle what the sources do not settle.",
+              "What we know is this: revelation had come. It had been overwhelming and transforming. And then it stopped. For a man who had been called by Allāh and had received the first words of divine guidance — that silence carried weight unlike anything ordinary experience can name.",
+              "Ṣabr, at this level, is not waiting patiently for something you know will return. It is remaining faithful when you do not know what comes next. «إِنَّ اللَّهَ مَعَ الصَّابِرِينَ». Allāh is with the patient — not after the patience ends, but during it.",
+            ],
+          },
+        ],
+        reflection: "Revelation paused without any explanation given to the Prophet ﷺ in the narrations. He had been called, overwhelmed, comforted, confirmed — and then silence. What does it teach us about Allāh's way with His servants that the pause came without a reason given? And what does ṣabr look like when there is no timeline and no explanation?",
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 2,
+        minutes: 10,
+        chapterTitle: "The Weight of Waiting",
+        heading: "Virtue: Tawakkul — Trust in Allāh when no explanation is given",
+        subLabel: "Virtue of Tawakkul",
+        hadith: {
+          type: "ayah",
+          arabic: "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+          translation: "And whoever places their trust in Allāh — He is sufficient for them.",
+          reference: "Sūrat al-Ṭalāq, 65:3",
+        },
+        explanation: [
+          "Tawakkul is not passivity. It is active reliance — the decision to place one's affairs in Allāh's hands even when the situation presses toward anxiety, toward searching for explanations, toward demanding answers before they are given.",
+          "During the Fatrat al-Waḥy, the Prophet ﷺ waited. The sources do not tell us what that waiting cost him. They tell us what came after: when Allāh spoke again, he was ready.",
+        ],
+        sections: [
+          {
+            heading: "Scholarly Reflection on the Pause",
+            text: [
+              "Why did Allāh pause the revelation?",
+              "The narrations do not answer this question directly. This is itself significant: the Prophet ﷺ was not given an explanation, and neither are we through the authenticated sources.",
+              "Ibn Ḥajar al-ʿAsqalānī, in Fatḥ al-Bārī, his commentary on Ṣaḥīḥ al-Bukhārī, offered a scholarly reflection: the pause may have served to allow the intensity of the first experience to settle — that the overwhelming weight of the first encounter needed time before the next word could be received. This is scholarly reflection, not a narration. It is offered here as such.",
+              "The lesson does not go beyond what Ibn Ḥajar himself presented as reflection. What we are told is the fact: «وَفَتَرَ الْوَحْيُ». And then Allāh returned to His Prophet.",
+            ],
+          },
+          {
+            heading: "Allāh Did Not Abandon His Prophet",
+            text: [
+              "Allāh ﷻ later revealed, in Sūrat al-Ḍuḥā (93:3): «مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَى» — Your Lord has not abandoned you, nor has He shown displeasure.",
+              "This verse is cited here thematically — as a declaration of Allāh's relationship with His Prophet across the difficulty of that period — not as a verse revealed during the Fatrat. The timing of Sūrat al-Ḍuḥā's revelation is a matter of scholarly discussion in the classical sources. This lesson presents the verse as Allāh's word, standing as His answer to all such pauses — including this one.",
+              "Tawakkul, for the believer, is grounded in this kind of knowledge: that Allāh's silence is not His absence. His delay is not His abandonment. He is sufficient — «فَهُوَ حَسْبُهُ» — and that sufficiency does not require explanation.",
+            ],
+          },
+        ],
+        reflection: "Allāh paused the revelation, and the narration offers no explanation for why. Ibn Ḥajar reflected on a possible wisdom; the sources themselves do not supply one. What does it mean to practise tawakkul in a situation where no explanation is given — not even later? And how do we distinguish patient trust from mere acceptance of something we cannot change?",
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 3,
+        minutes: 12,
+        chapterTitle: "The Second Encounter",
+        heading: "Virtue: Yaqīn — Certainty that returns through divine encounter",
+        subLabel: "Virtue of Yaqīn",
+        hadith: {
+          type: "ayah",
+          arabic: "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+          translation: "Truly, in the remembrance of Allāh do hearts find rest.",
+          reference: "Sūrat al-Raʿd, 13:28",
+        },
+        explanation: [
+          "Yaqīn is certainty — not merely intellectual conviction, but the settled knowledge that reaches the heart and stills it. Allāh returned to His Prophet with a second encounter that gave him yaqīn: he saw the angel again, recognized him, and knew.",
+          "Ṣaḥīḥ al-Bukhārī preserves two narrations from Jābir ibn ʿAbdillāh raḍiyāllāhu ʿanh — Bukhārī 4924 and Bukhārī 4925 — describing this return. They are distinct narrations, kept distinct in this lesson.",
+        ],
+        sections: [
+          {
+            heading: "Bukhārī 4924 — The Descent from Ḥirāʾ",
+            text: [
+              "Jābir ibn ʿAbdillāh narrated that the Prophet ﷺ said, while speaking about the period of the pause in revelation:",
+              "«جَاوَرْتُ فِي حِرَاءٍ فَلَمَّا قَضَيْتُ جِوَارِي هَبَطْتُ فَاسْتَبْطَنْتُ الْوَادِيَ فَنُودِيتُ فَنَظَرْتُ أَمَامِي وَخَلْفِي وَعَنْ يَمِينِي وَعَنْ شِمَالِي فَإِذَا هُوَ جَالِسٌ عَلَى عَرْشٍ بَيْنَ السَّمَاءِ وَالْأَرْضِ»",
+              "\"I had been in seclusion at Ḥirāʾ. When I completed my period of seclusion, I descended and went into the heart of the valley. A call came to me. I looked in front of me, behind me, to my right and to my left — and there he was, sitting on a throne between the sky and the earth.\"",
+              "The Prophet ﷺ returned to Khadijah, asked to be covered — «دَثِّرُونِي دَثِّرُونِي» — and asked for cold water to be poured over him. In this narration (4924), the angel is seated on a throne — «عَرْشٍ».",
+              "This is the narration of Ḥirāʾ: the seclusion, the descent, the call in the valley, the throne.",
+            ],
+          },
+          {
+            heading: "Bukhārī 4925 — The Walking Encounter",
+            text: [
+              "In a second narration from Jābir, recorded separately in Ṣaḥīḥ al-Bukhārī, the Prophet ﷺ described a different occasion:",
+              "«فَبَيْنَا أَنَا أَمْشِي إِذْ سَمِعْتُ صَوْتًا مِنَ السَّمَاءِ فَرَفَعْتُ رَأْسِي فَإِذَا الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالْأَرْضِ فَجُئِثْتُ مِنْهُ رُعْبًا»",
+              "\"While I was walking, I heard a voice from the sky. I raised my head, and there was the angel who had come to me at Ḥirāʾ, sitting on a chair between the sky and the earth. I was seized with fear because of him.\"",
+              "He returned home and said: «زَمِّلُونِي زَمِّلُونِي» — Wrap me up. Wrap me up.",
+              "In this narration (4925), the angel is on a chair — «كُرْسِيٍّ». The encounter is while walking, not at Ḥirāʾ. The Prophet ﷺ identifies the angel with the words «الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ» — the angel who had come to him at Ḥirāʾ. Recognition confirmed.",
+            ],
+          },
+          {
+            heading: "Two Authenticated Narrations — Kept Distinct",
+            text: [
+              "Bukhārī 4924 and Bukhārī 4925 are two separate narrations, preserved separately in Ṣaḥīḥ al-Bukhārī. This lesson follows what the sources do: it keeps them distinct.",
+              "4924: Ḥirāʾ seclusion → descent → valley → call → angel on «عَرْشٍ» (throne) → covered → cold water.",
+              "4925: Walking → voice from sky → angel on «كُرْسِيٍّ» (chair) → «زَمِّلُونِي زَمِّلُونِي» → Sūrat al-Muddaththir revealed.",
+              "The word the Prophet ﷺ uses in 4925 — «الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ» — establishes his own recognition. He named the angel by his origin: the one who had come to him at Ḥirāʾ. Yaqīn had returned: he knew who this was.",
+            ],
+          },
+        ],
+        reflection: "The Prophet ﷺ recognized the angel in his own words: «الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ» — the one who had come at Ḥirāʾ. Recognition is a form of yaqīn: it does not require something to be explained from the beginning every time. What does it mean, for our own lives, that certainty is sometimes re-established through encounter rather than through argument?",
+      },
+
+      {
+        kind: "segment",
+        segmentNumber: 4,
+        minutes: 12,
+        chapterTitle: "Arise and Warn",
+        heading: "Virtue: ʿIlm — Knowledge that becomes responsibility",
+        subLabel: "Virtue of ʿIlm",
+        hadith: {
+          type: "ayah",
+          arabic: "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+          translation: "Read in the name of your Lord who created.",
+          reference: "Sūrat al-ʿAlaq, 96:1 — the first revelation",
+        },
+        explanation: [
+          "The first revelation said: Read. It named the instrument — «اقْرَأْ» — and pointed to the source — «بِاسْمِ رَبِّكَ». Knowledge begins.",
+          "The second command — «قُمْ فَأَنذِرْ» — did not replace the first. It extended it. Knowledge is not received for itself. It is received so that something is done with it.",
+        ],
+        sections: [
+          {
+            heading: "The Revelation — Sūrat al-Muddaththir 74:1–5",
+            text: [
+              "After the Prophet ﷺ returned home and said «زَمِّلُونِي زَمِّلُونِي» — Wrap me up, wrap me up — Allāh ﷻ revealed the opening verses of Sūrat al-Muddaththir:",
+              "«يَا أَيُّهَا الْمُدَّثِّرُ ۝ قُمْ فَأَنذِرْ ۝ وَرَبَّكَ فَكَبِّرْ ۝ وَثِيَابَكَ فَطَهِّرْ ۝ وَالرُّجْزَ فَاهْجُرْ»",
+              "O you who is wrapped up — arise and warn — and magnify your Lord — and purify your garments — and abandon al-rujz.",
+              "Five verses. Five commands. Each one a layer of the task that lay ahead.",
+            ],
+          },
+          {
+            heading: "«يَا أَيُّهَا الْمُدَّثِّرُ» — 74:1",
+            text: [
+              "«الْمُدَّثِّرُ» — the one wrapped in a garment. The address is personal and immediate. Allāh called him as he was: wrapped, returned from an encounter that had seized him with fear.",
+              "Classical tafsīr: the address acknowledges the Prophet ﷺ in his human state — trembling, wrapped, recovering. Allāh does not wait for him to compose himself before speaking to him. He speaks to him in the moment of need.",
+              "OUR LEGACY reflection: He was addressed as he was. Not as he would become, not as he was supposed to be. As he was, wrapped and shaken, Allāh called him.",
+            ],
+          },
+          {
+            heading: "«قُمْ فَأَنذِرْ» — 74:2",
+            text: [
+              "«قُمْ» — arise, stand up. «فَأَنذِرْ» — and warn. Two words. The entirety of the prophetic mission's direction in two words.",
+              "Jābir ibn ʿAbdillāh narrated in Ṣaḥīḥ al-Bukhārī (4924–4925) that the Prophet ﷺ described this as the beginning of the command. First revelation: «اقْرَأْ». Second command: «قُمْ فَأَنذِرْ».",
+              "Classical tafsīr: «أَنذِرْ» is to warn — to deliver a message that contains both the glad tidings of mercy and the warning of consequences. The command is active: it requires standing, not sitting; moving outward, not remaining inward.",
+              "OUR LEGACY reflection: Knowledge sat in him from the first revelation. This command set it in motion. The distance between receiving knowledge and acting upon it — that distance is what «قُمْ فَأَنذِرْ» closes.",
+              "L14 ends at this verse. What followed — the mission, the early calls, the first responses — belongs to the lesson ahead.",
+            ],
+          },
+          {
+            heading: "«وَرَبَّكَ فَكَبِّرْ» — 74:3",
+            text: [
+              "«وَرَبَّكَ فَكَبِّرْ» — And magnify your Lord.",
+              "«كَبِّرْ» is from the root k-b-r: greatness, magnitude. Allāhu Akbar — Allāh is greater. The command is to declare and to hold that declaration: Allāh is greater than everything that will pressure, threaten, or tempt in the mission ahead.",
+              "Classical tafsīr: Ibn Kathīr noted that this verse establishes the foundation of the mission — Tawḥīd, the oneness and greatness of Allāh — before any of the practical commands that follow.",
+              "OUR LEGACY reflection: Before warning others, before purifying the self, before abandoning wrong — first: magnify your Lord. The sequence is deliberate.",
+            ],
+          },
+          {
+            heading: "«وَثِيَابَكَ فَطَهِّرْ» — 74:4",
+            text: [
+              "«وَثِيَابَكَ فَطَهِّرْ» — And purify your garments.",
+              "The scholars of tafsīr understood this verse at multiple levels: literal purification of clothing as a prerequisite for worship and public address; and a deeper meaning — the purification of character, the purity of one who would carry a divine message.",
+              "Classical tafsīr: many scholars understood «ثِيَاب» (garments) here to carry the dual meaning that Arabic allows — the external garment and the inner character, the self that is 'clothed' in moral conduct.",
+              "OUR LEGACY reflection: The messenger is not separable from the message. What he carries in his character is what gives weight to what he carries in his words.",
+            ],
+          },
+          {
+            heading: "«وَالرُّجْزَ فَاهْجُرْ» — 74:5",
+            text: [
+              "«وَالرُّجْزَ فَاهْجُرْ» — And abandon al-rujz.",
+              "What is al-rujz? Jābir ibn ʿAbdillāh, who narrated the account of these revelations in Ṣaḥīḥ al-Bukhārī (Ḥadīth 4925), explained: «الرُّجْزَ» here means the idols — «الْأَوْثَانُ».",
+              "This is not a scholarly opinion added later. It is the explanation of the Companion who narrated the ḥadīth itself. His explanation stands as an authenticated Companion-level tafsīr.",
+              "Classical tafsīr affirms this reading: al-rujz in this context means the objects of polytheistic worship that surrounded the Prophet ﷺ in Makkah. The command is absolute: abandon them entirely — «فَاهْجُرْ», a complete, decisive departure.",
+              "OUR LEGACY reflection: The first revelation said: read. The fifth verse of the second command said: abandon the idols entirely. The knowledge received through reading leads, ultimately, to the departure from everything that is not Allāh.",
+            ],
+          },
+          {
+            heading: "The Command",
+            text: [
+              "The first revelation opened with «اقْرَأْ» — Read.",
+              "The second command opened with «قُمْ فَأَنذِرْ» — Arise and warn.",
+              "«يَا أَيُّهَا الْمُدَّثِّرُ قُمْ فَأَنذِرْ»",
+              "O you who is wrapped up — arise and warn.",
+              "This is where Lesson 14 ends. The silence is over. The command has been given. What followed — the mission, the earliest responses, the first steps outward — belongs to the lesson ahead.",
+            ],
+          },
+        ],
+        reflection: "First revelation: «اقْرَأْ» — read. Second command: «قُمْ فَأَنذِرْ» — arise and warn. Jābir's explanation of «الرُّجْزَ» as idols is preserved in the narration itself. Where is knowledge, in your own life, waiting to become action? And what is the «رُجْز» — the thing that has to be departed from — that stands between knowledge received and warning acted upon?",
+      },
+
+      {
+        kind: "reflection",
+        questions: [
+          "Revelation paused without explanation — what does this teach us about trusting Allāh when silence comes and no reason is given?",
+          "«قُمْ فَأَنذِرْ» came after the Prophet ﷺ returned home and asked to be wrapped. The command did not wait for composure; it came in the moment of need. What can we learn from the movement in the narration — from trembling and wrapping, to the command to arise?",
+          "First revelation: read. Second command: rise, warn, magnify, purify, abandon al-rujz. The progression is from knowledge to action to character to complete departure from falsehood. Where is knowledge waiting to shape how you live?",
+        ],
+        actionPoint: "This week, identify one thing you know to be true that has not yet shaped how you act. Take one step to close that gap.",
+      },
+
+      {
+        kind: "closing",
+        paragraphs: [
+          "The silence is over.",
+          "The revelation had paused. Then it returned — not gradually, not gently. It came with a call heard from the sky, a face that seized him with fear, and a command he recognised because he had already lived through the beginning of it.",
+          "He returned home. «زَمِّلُونِي زَمِّلُونِي». Wrap me up. Wrap me up. And as he was wrapped, Allāh ﷻ called him as he was:",
+          "«يَا أَيُّهَا الْمُدَّثِّرُ قُمْ فَأَنذِرْ»",
+          "O you who is wrapped up — arise and warn.",
+          "The first revelation had opened with «اقْرَأْ». Read. Here came «قُمْ فَأَنذِرْ». Arise and warn. Lesson 14 ends with that command. The next lesson begins with what followed.",
+        ],
+        duaArabic: "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ ٭ اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ",
+        duaTranslation: "O Allāh, send blessings upon Muḥammad and upon the family of Muḥammad, as You sent blessings upon Ibrāhīm and upon the family of Ibrāhīm. Truly You are the Most Praiseworthy, the Most Glorious. O Allāh, bless Muḥammad and the family of Muḥammad, as You blessed Ibrāhīm and the family of Ibrāhīm. Truly You are the Most Praiseworthy, the Most Glorious. Āmīn.",
+        nextLessonPreview: "The command has been given. Lesson 15 begins with what followed.",
+        discoveryNote: "«قُمْ فَأَنذِرْ» — The command was given. What followed belongs to the next lesson.",
+      },
+
     ]
   }
 ];

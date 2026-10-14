@@ -5238,6 +5238,307 @@ const lesson13: LessonEnrichment = {
 
 // ── Enrichment map ─────────────────────────────────────────────────────────────
 
+// ── Lesson 14 ─────────────────────────────────────────────────────────────────
+
+const lesson14: LessonEnrichment = {
+  bookId: "sirah_journey",
+  partNumber: 14,
+  lessonTitle: "The Silence and the Command — Fatrat al-Waḥy",
+
+  // -- Meta ------------------------------------------------------------------
+
+  estimatedReadingTime: {
+    readingMinutes: 44,
+    studyMinutes: 30,
+  },
+
+  recommendedUse: ["individual", "family", "classroom", "madrasa"],
+
+  // -- Opening ---------------------------------------------------------------
+
+  whyThisMattersToday:
+    "We live in a time when knowledge is abundant and action is rare. The first revelation said: read. The second said: rise and warn. The distance between those two commands is a distance many of us live in — receiving knowledge without yet responding to it. L14 does not resolve that distance. It names it, and ends at the command itself, so that the reader carries the charge forward.",
+
+  memoryGem:
+    "«يَا أَيُّهَا الْمُدَّثِّرُ قُمْ فَأَنذِرْ» — O you who is wrapped up — arise and warn. — Sūrat al-Muddaththir 74:1–2 — Tier 1 (Qurʾān). Occasion: Ṣaḥīḥ al-Bukhārī, Ḥadīth 4924–4925.",
+
+  oneMinuteSummary:
+    "Ṣaḥīḥ al-Bukhārī preserves two narrations from Jābir raḍiyāllāhu ʿanh describing the return of revelation, and this lesson keeps their details distinct. In Bukhārī 4924, the Prophet ﷺ descended from Ḥirāʾ, heard a call, saw the angel on a throne — «عَرْشٍ» — returned to Khadijah, asked to be covered, and asked for cold water. In Bukhārī 4925, while walking, he heard a voice from the sky, recognised «الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ» — the angel seated on a chair — «كُرْسِيٍّ» — returned home and said «زَمِّلُونِي زَمِّلُونِي», after which Sūrat al-Muddaththir 74:1–5 is cited. The lesson ends at «قُمْ فَأَنذِرْ». What followed belongs to the next lesson.",
+
+  // -- Content ---------------------------------------------------------------
+
+  keyFacts: [
+    {
+      topic: "«وَفَتَرَ الْوَحْيُ» — the pause in revelation",
+      information:
+        "«فَتَرَ» means to cool, to slow, to become still. The word describes a pause — not an ending. ʿĀʾishah narrated in Ṣaḥīḥ al-Bukhārī: «ثُمَّ لَمْ يَنْشَبْ وَرَقَةُ أَنْ تُوُفِّيَ وَفَتَرَ الْوَحْيُ» — it was not long before Waraqah passed away, and revelation paused.",
+    },
+    {
+      topic: "Duration of the Fatrat al-Waḥy",
+      information:
+        "The duration is not established by authenticated narration. Scholars of Sīrah recorded different estimates ranging from a few days to several months. This lesson does not settle what the authenticated sources do not settle.",
+    },
+    {
+      topic: "Ibn Ḥajar's reflection on the pause",
+      information:
+        "Ibn Ḥajar al-ʿAsqalānī, in Fatḥ al-Bārī, offered a scholarly reflection that the pause may have allowed the intensity of the first experience to settle before the next revelation. This is scholarly reflection, not a narration, and is presented here as such.",
+    },
+    {
+      topic: "Two separate authenticated narrations: Bukhārī 4924 and Bukhārī 4925",
+      information:
+        "These are two distinct narrations from Jābir ibn ʿAbdillāh, preserved separately in Ṣaḥīḥ al-Bukhārī. 4924: Ḥirāʾ seclusion, descent, call in the valley, angel on a throne — «عَرْشٍ». 4925: Walking encounter, voice from sky, angel on a chair — «كُرْسِيٍّ», «زَمِّلُونِي زَمِّلُونِي». They are kept distinct in this lesson.",
+    },
+    {
+      topic: "«قُمْ فَأَنذِرْ» — the command structure",
+      information:
+        "Two words: «قُمْ» (arise, stand up) and «فَأَنذِرْ» (and warn). The entirety of the prophetic mission's direction. Lesson 14 ends at this verse. What followed — the mission, the early calls, the first responses — belongs to Lesson 15.",
+    },
+    {
+      topic: "«الرُّجْزَ فَاهْجُرْ» — Jābir's explanation",
+      information:
+        "Jābir ibn ʿAbdillāh, who narrated the account in Ṣaḥīḥ al-Bukhārī (Ḥadīth 4925), explained: «الرُّجْزَ» here means the idols — «الْأَوْثَانُ». This is an authenticated Companion-level tafsīr, not a later scholarly opinion added separately.",
+    },
+  ],
+
+  whatWeLearn: [
+    {
+      event: "Waraqah pledged and died before mission — sincerity does not require witnessing the outcome",
+      lesson:
+        "Waraqah said «أَنْصُرْكَ نَصْرًا مُؤَزَّرًا» knowing he was old and blind and might not live to fulfil his pledge. He made the pledge sincerely anyway. Sincerity of intention is not conditional on witnessing the outcome of what one commits to.",
+    },
+    {
+      event: "The Prophet ﷺ identified the angel in his own words",
+      lesson:
+        "«الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ» — the angel who had come to him at Ḥirāʾ. The lesson does not add to the identification beyond what the narration itself records. Yaqīn was re-established through recognition, not through re-explanation.",
+    },
+    {
+      event: "Two distinct narrations kept separate",
+      lesson:
+        "Bukhārī 4924 and 4925 are preserved as two distinct narrations. This lesson follows what the sources do: it does not harmonise them for tidiness. The discipline of preserving what sources say — without merging for convenience — is itself a lesson in Islamic scholarship.",
+    },
+    {
+      event: "The command came before explanation — «قُمْ فَأَنذِرْ» gave direction, not reasons",
+      lesson:
+        "The revelation returned with a command, not an explanation of the Fatrat. Allāh did not explain why the pause happened before issuing the command. The command is the forward direction. Acting on it does not require having first understood everything that preceded it.",
+    },
+  ],
+
+  whyDidAllahAllowThis: {
+    question:
+      "Why did Allāh pause the revelation without explanation — and then return with a command rather than a reason?",
+    reflection:
+      "The narrations do not answer this directly. Ibn Ḥajar offered a scholarly reflection that the pause may have allowed the intensity of the first encounter to settle. But what we are given is the fact: «وَفَتَرَ الْوَحْيُ» — and then the return: «قُمْ فَأَنذِرْ». Allāh's pattern with His servants is not always explanation before direction. Sometimes direction comes first, and understanding follows from obedience. The Fatrat is a lesson in tawakkul: remaining faithful when no reason is given.",
+    quranicConnection: {
+      arabic: "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+      translation:
+        "And whoever places their trust in Allāh — He is sufficient for them.",
+      reference: "Sūrat al-Ṭalāq, 65:3",
+    },
+  },
+
+  familyDiscussion: [
+    {
+      question:
+        "Waraqah pledged to support the Prophet ﷺ before the mission had begun — and died before he could fulfil it. What does it mean to commit to something even when you know you may not see it through to completion?",
+    },
+    {
+      question:
+        "The narration does not tell us why Allāh paused the revelation. We simply are not told. How do we practise tawakkul when we do not understand why something has happened — and when the understanding may never come?",
+    },
+    {
+      question:
+        "«قُمْ فَأَنذِرْ» gave the command to warn. What beneficial knowledge has our family received — from the Qurʾān, from this series, from our learning — that we can responsibly practise, teach, or share?",
+    },
+  ],
+
+  familyApplication:
+    "After completing this lesson, sit together for a few minutes. Discuss one knowledge or virtue from this series that your family has received — and choose one practical way to apply it this week. The first revelation said: read. The second said: rise and warn. Let this session become a small step from one to the other.",
+
+  quickReview: [
+    {
+      question: "What two facts does ʿĀʾishah's narration record at the transition point between Lesson 13 and Lesson 14?",
+      answer:
+        "Waraqah passed away — «لَمْ يَنْشَبْ وَرَقَةُ أَنْ تُوُفِّيَ» — and revelation paused — «وَفَتَرَ الْوَحْيُ».",
+    },
+    {
+      question: "Is the exact duration of the Fatrat al-Waḥy established by authenticated narration?",
+      answer:
+        "No. Scholars recorded different estimates. The duration is not established by authenticated narration, and this lesson does not settle what the sources do not settle.",
+    },
+    {
+      question: "How did the Prophet ﷺ identify the angel in Bukhārī 4925?",
+      answer:
+        "In his own words: «الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ» — the angel who had come to him at Ḥirāʾ.",
+    },
+    {
+      question: "What is the key difference between Bukhārī 4924 and Bukhārī 4925?",
+      answer:
+        "In 4924, the encounter is after descent from Ḥirāʾ — the angel is on a throne — «عَرْشٍ». In 4925, the encounter is while walking — the angel is on a chair — «كُرْسِيٍّ». They are two distinct narrations, kept separate.",
+    },
+    {
+      question: "Who explained «الرُّجْزَ» as meaning idols — «الْأَوْثَانُ» — and where is this recorded?",
+      answer:
+        "Jābir ibn ʿAbdillāh, in the narration of Ṣaḥīḥ al-Bukhārī, Ḥadīth 4925. This is an authenticated Companion-level tafsīr preserved in the ḥadīth itself.",
+    },
+    {
+      question: "Where does Lesson 14 end, and what does that mean for Lesson 15?",
+      answer:
+        "Lesson 14 ends at «قُمْ فَأَنذِرْ» — the command to arise and warn. What followed the command — the mission, the earliest responses, the first steps outward — begins in Lesson 15.",
+    },
+  ],
+
+  // -- Resources -------------------------------------------------------------
+
+  exploreFurther: [
+    {
+      title: "Ṣaḥīḥ al-Bukhārī, Ḥadīth 4924",
+      author: "Imām al-Bukhārī",
+      type: "book",
+      note:
+        "The narration of Jābir ibn ʿAbdillāh describing the Prophet's descent from Ḥirāʾ, the call in the valley, the angel on a throne — «عَرْشٍ» — and the return to Khadijah. The primary Tier One source for Segment 3's first narration.",
+    },
+    {
+      title: "Ṣaḥīḥ al-Bukhārī, Ḥadīth 4925",
+      author: "Imām al-Bukhārī",
+      type: "book",
+      note:
+        "The narration of Jābir ibn ʿAbdillāh describing the walking encounter — voice from the sky, angel on a chair — «كُرْسِيٍّ» — «زَمِّلُونِي زَمِّلُونِي» — and the revelation of Sūrat al-Muddaththir 74:1–5. Also contains Jābir's authenticated explanation of «الرُّجْزَ» as idols — «الْأَوْثَانُ».",
+    },
+    {
+      title: "Fatḥ al-Bārī — Commentary on Ṣaḥīḥ al-Bukhārī",
+      author: "Ibn Ḥajar al-ʿAsqalānī (d. 852 AH)",
+      type: "book",
+      note:
+        "Ibn Ḥajar's discussion of the Fatrat al-Waḥy and the scholarly reflections on its possible wisdom. The reference for the scholarly reflection cited in Segment 2 of this lesson.",
+    },
+    {
+      title: "Tafsīr Ibn Kathīr — Commentary on Sūrat al-Muddaththir",
+      author: "Ibn Kathīr (d. 774 AH)",
+      type: "book",
+      note:
+        "Ibn Kathīr's commentary on the opening verses of Sūrat al-Muddaththir (74:1–5), covering the circumstances of revelation, the meaning of each command, and the significance of «قُمْ فَأَنذِرْ» in the structure of prophetic mission.",
+    },
+  ],
+
+  // -- Teacher and scholarly sections ----------------------------------------
+
+  teacherNotes: [
+    {
+      audience: "family",
+      heading: "Keep 4924 and 4925 distinct when reading aloud",
+      body:
+        "When reading Segment 3 with your family, pause between the two narrations and name them clearly: 'This is the first narration, Bukhārī 4924, the one from Ḥirāʾ. Now here is the second, Bukhārī 4925, the one from walking.' The family will absorb the lesson on how the Islamic tradition preserves distinct narrations without needing to understand the ḥadīth sciences formally — they simply see it modelled in how you read.",
+    },
+    {
+      audience: "classroom",
+      heading: "Use Segment 4's five verses as a structured exercise",
+      body:
+        "Have students take each of the five verses of Sūrat al-Muddaththir (74:1–5) and write one sentence answering: (1) What is the command? (2) What does it require of the Prophet ﷺ? (3) What does it require of us? The fifth verse is an opportunity to discuss Jābir's authenticated explanation — ask students: why does the Companion's explanation carry more weight than a scholar's opinion given three centuries later?",
+    },
+    {
+      audience: "madrasa",
+      heading: "Hadith science: two narrations, same narrator, different occasions",
+      body:
+        "Advanced students should examine why Bukhārī 4924 and 4925, both from Jābir, describe different details. Introduce the concept of multiple authentic narrations covering different moments of the same period: the Prophet ﷺ described different encounters on different occasions, and the narrations are both preserved because they record different events. The throne — «عَرْشٍ» — and the chair — «كُرْسِيٍّ» — are not contradictions to be harmonised. They are two authenticated moments. The discipline here is: let the sources be what they are.",
+    },
+  ],
+
+  lessonReliabilitySummary: {
+    overallGrade: "Established",
+    summary:
+      "This lesson rests on two Tier One narrations: Ṣaḥīḥ al-Bukhārī 4924 and 4925, both from Jābir ibn ʿAbdillāh. Sūrat al-Muddaththir 74:1–5 is Tier One (Qurʾān). ʿĀʾishah's narration recording «وَفَتَرَ الْوَحْيُ» is in Ṣaḥīḥ al-Bukhārī. Ibn Ḥajar's reflection is clearly labelled as scholarly reflection, not narration. The duration of the Fatrat is presented as not established by authenticated narration. Bukhārī 4924 and 4925 are kept distinct throughout. No content after «قُمْ فَأَنذِرْ» (Lesson 15 territory) appears anywhere in this lesson.",
+  },
+
+  authenticationNotes: [
+    {
+      claim: "«وَفَتَرَ الْوَحْيُ» — revelation paused after Waraqah's death",
+      grade: "Established",
+      sources: [
+        "Ṣaḥīḥ al-Bukhārī (narrated by ʿĀʾishah raḍiyāllāhu ʿanhā)",
+      ],
+      explanation:
+        "ʿĀʾishah's narration in Ṣaḥīḥ al-Bukhārī records both facts together: Waraqah passed away, and revelation paused. This is the Tier One source for the opening of L14.",
+    },
+    {
+      claim:
+        "Bukhārī 4924: angel on a throne — «عَرْشٍ» — after descent from Ḥirāʾ",
+      grade: "Established",
+      sources: [
+        "Ṣaḥīḥ al-Bukhārī, Ḥadīth 4924 (narrated by Jābir ibn ʿAbdillāh raḍiyāllāhu ʿanh)",
+      ],
+      explanation:
+        "This narration describes the encounter after descent from Ḥirāʾ. The angel is explicitly on a throne — «عَرْشٍ». Kept distinct from 4925.",
+    },
+    {
+      claim:
+        "Bukhārī 4925: angel on a chair — «كُرْسِيٍّ» — during walking, followed by «زَمِّلُونِي زَمِّلُونِي» and Sūrat al-Muddaththir",
+      grade: "Established",
+      sources: [
+        "Ṣaḥīḥ al-Bukhārī, Ḥadīth 4925 (narrated by Jābir ibn ʿAbdillāh raḍiyāllāhu ʿanh)",
+      ],
+      explanation:
+        "This narration describes the walking encounter. The angel is on a chair — «كُرْسِيٍّ». The Prophet ﷺ returned home saying «زَمِّلُونِي زَمِّلُونِي», and then Sūrat al-Muddaththir 74:1–5 is cited.",
+    },
+    {
+      claim:
+        "«الرُّجْزَ» in Sūrat al-Muddaththir 74:5 means idols — «الْأَوْثَانُ»",
+      grade: "Established",
+      sources: [
+        "Ṣaḥīḥ al-Bukhārī, Ḥadīth 4925 (explanation of Jābir ibn ʿAbdillāh raḍiyāllāhu ʿanh)",
+      ],
+      explanation:
+        "Jābir's explanation is preserved within the same Ḥadīth 4925 narration. It is an authenticated Companion-level tafsīr.",
+    },
+    {
+      claim: "Sūrat al-Muddaththir 74:1–5 — five commands",
+      grade: "Established",
+      sources: [
+        "Sūrat al-Muddaththir, 74:1–5",
+        "Ṣaḥīḥ al-Bukhārī, Ḥadīth 4925",
+      ],
+      explanation:
+        "The five verses are Qurʾān — Tier One by definition. Their citation in the context of this occasion is established through Bukhārī 4925.",
+    },
+  ],
+
+  // -- Timeline and connections -----------------------------------------------
+
+  lessonTimeline: [
+    {
+      year: "c. 610 CE",
+      label: "Waraqah ibn Nawfal passes away — «لَمْ يَنْشَبْ وَرَقَةُ أَنْ تُوُفِّيَ»",
+    },
+    {
+      year: "c. 610 CE",
+      label: "Revelation pauses — «وَفَتَرَ الْوَحْيُ» — duration not established by authenticated narration",
+    },
+    {
+      year: "c. 610 CE",
+      label: "Bukhārī 4924: descent from Ḥirāʾ — call in valley — angel on throne — return to Khadijah",
+    },
+    {
+      year: "c. 610 CE",
+      label: "Bukhārī 4925: walking encounter — voice from sky — angel on chair — «زَمِّلُونِي» — Sūrat al-Muddaththir 74:1–5",
+    },
+  ],
+
+  connections: {
+    timeline: ["c. 610 CE", "c. 610 CE, post-Waraqah"],
+    maps: ["hira"],
+    characters: [
+      "Jābir ibn ʿAbdillāh",
+      "Khadijah bint Khuwaylid",
+    ],
+    references: [
+      "Ṣaḥīḥ al-Bukhārī -- Ḥadīth 4924",
+      "Ṣaḥīḥ al-Bukhārī -- Ḥadīth 4925",
+      "Sūrat al-Muddaththir -- 74:1–5",
+      "Sūrat al-Ṭalāq -- 65:3",
+      "Sūrat al-Raʿd -- 13:28",
+    ],
+  },
+};
+
 export const lessonEnrichmentData: LessonEnrichmentMap = {
   "sirah_journey:0": lesson0,
   "sirah_journey:1": lesson1,
@@ -5252,6 +5553,7 @@ export const lessonEnrichmentData: LessonEnrichmentMap = {
   "sirah_journey:11": lesson11,
   "sirah_journey:12": lesson12,
   "sirah_journey:13": lesson13,
+  "sirah_journey:14": lesson14,
 };
 
 // ── Helper function ───────────────────────────────────────────────────────────
