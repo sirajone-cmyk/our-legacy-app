@@ -19,7 +19,8 @@
     "db:migrate": "npm run db:migrate --workspace @our-legacy/database",
     "db:seed": "npm run db:seed --workspace @our-legacy/database",
     "android": "npm run build --workspace @our-legacy/web && npx cap sync android && npx cap open android",
-    "ios": "npm run build --workspace @our-legacy/web && npx cap sync ios && npx cap open ios"
+    "ios": "npm run build --workspace @our-legacy/web && npx cap sync ios && npx cap open ios",
+    "test": "node --import tsx --test tests/*.test.*"
   },
   "dependencies": {
     "@capacitor/android": "^7.0.0",

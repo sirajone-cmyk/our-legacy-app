@@ -10,13 +10,15 @@
 import { BookOpen, Search, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
-  LIBRARY_BOOKS,
   LIBRARY_CATEGORIES,
   type BookEntry,
   type CategoryId,
 } from "../../data/libraryData";
 
+import { filterCatalogue } from '../../lib/catalogueSearch';
+
 type SearchModalProps = {
+  activeCategory?: CategoryId | 'all';
   isOpen: boolean;
   onClose: () => void;
   onBookOpen: (book: BookEntry) => void;
@@ -24,21 +26,6 @@ type SearchModalProps = {
 };
 
 // ── Search logic ──────────────────────────────────────────────────────────
-
-function searchBooks(query: string): BookEntry[] {
-  if (!query.trim()) return [];
-  const q = query.toLowerCase();
-  return LIBRARY_BOOKS.filter((book) => {
-    return (
-      book.title.toLowerCase().includes(q) ||
-      (book.subtitle?.toLowerCase().includes(q) ?? false) ||
-      (book.seriesName?.toLowerCase().includes(q) ?? false) ||
-      book.author.toLowerCase().includes(q) ||
-      book.description.toLowerCase().includes(q) ||
-      book.categoryId.includes(q)
-    );
-  });
-}
 
 // ── Sub-components ────────────────────────────────────────────────────────
 
@@ -131,16 +118,16 @@ function SearchResults({
     return (
       <div className="search-empty" role="status">
         <BookOpen size={36} aria-hidden="true" />
-        <p className="search-empty-heading">No results for "{query}"</p>
-        <p className="search-empty-sub">Try searching for a name, a theme, or a category.</p>
+        <p className="search-empty-heading">No catalogue entries match {query ? `“${query}”` : "this category"}</p>
+        <p className="search-empty-sub">Try another name or title, or choose All Categories.</p>
       </div>
     );
   }
 
   return (
     <section aria-label={`${results.length} results for ${query}`}>
-      <p className="search-section-label">
-        {results.length} result{results.length !== 1 ? "s" : ""} for "{query}"
+      <p className="search-section-label" role="status">
+        {results.length} result{results.length !== 1 ? "s" : ""}{query ? ` for “${query}”` : " in this category"}
       </p>
       <ul className="search-results-list" role="list">
         {results.map((book) => (
@@ -168,8 +155,8 @@ function SearchResults({
                 )}
               </div>
               {/* Status */}
-              {book.status === "coming-soon" && (
-                <span className="search-result-badge">Soon</span>
+              {book.status !== "available" && (
+                <span className="search-result-badge">{book.status === "in-progress" ? "Outline preview · Coming Soon" : "Coming Soon"}</span>
               )}
             </button>
           </li>
@@ -186,8 +173,11 @@ export function SearchModal({
   onClose,
   onBookOpen,
   onCategorySelect,
+  activeCategory = 'all',
 }: SearchModalProps) {
   const [query, setQuery] = useState("");
+  const [category,setCategory] = useState<CategoryId|'all'>(activeCategory);
+  useEffect(()=>{if(isOpen)setCategory(activeCategory);},[isOpen,activeCategory]);
   const inputRef = useRef<HTMLInputElement>(null);
 
   // Debounce search for performance
@@ -218,8 +208,8 @@ export function SearchModal({
   }, [isOpen, onClose]);
 
   const results = useMemo(
-    () => searchBooks(debouncedQuery),
-    [debouncedQuery]
+    () => filterCatalogue(category,debouncedQuery),
+    [debouncedQuery,category]
   );
 
   const handleBookOpen = (book: BookEntry) => {
@@ -250,6 +240,7 @@ export function SearchModal({
         aria-modal="true"
         aria-label="Search the library"
         aria-hidden={!isOpen}
+        inert={!isOpen}
       >
         {/* Header */}
         <div className="search-header">
@@ -273,9 +264,10 @@ export function SearchModal({
           inputRef={inputRef}
         />
 
+        <label className="search-category-filter">Category<select aria-label="Search category" value={category} onChange={event=>setCategory(event.target.value as CategoryId|'all')}><option value="all">All Categories</option>{LIBRARY_CATEGORIES.map(cat=><option key={cat.id} value={cat.id}>{cat.label}</option>)}</select></label>
         {/* Body */}
         <div className="search-body">
-          {!debouncedQuery ? (
+          {!debouncedQuery && category === 'all' ? (
             <CategoryGrid onSelect={handleCategorySelect} />
           ) : (
             <SearchResults

@@ -26,3 +26,12 @@ phase2-source.zip
 
 # TS build info
 *.tsbuildinfo
+
+# Private local media review: never commit secrets or derivatives.
+.private-review/
+
+# Local authenticated review shortcut; never commit its launch capability.
+/OPEN-PRIVATE-GALLERY.url
+
+# Local audits, private review reports and machine-specific QA tools.
+/review/

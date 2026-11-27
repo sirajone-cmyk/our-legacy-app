@@ -140,6 +140,38 @@
 .more-item:last-child { border-bottom: none; }
 .more-item:hover { color: var(--forest); }
 
+/* Restrained feedback for existing frontend controls; no geometry or routing changes. */
+.app-nav-icon { transition: transform 180ms ease; }
+.app-nav-item:focus-visible, .more-item:focus-visible,
+.library-cat-pill:focus-visible, .search-cat-card:focus-visible,
+.library-search-btn:focus-visible, .search-result-item:focus-visible,
+.legacy-catalogue-header button:focus-visible {
+  outline: 2px solid var(--gold); outline-offset: -3px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .app-nav-item:hover { color: var(--forest); background: color-mix(in srgb, var(--gold) 7%, transparent); }
+  .app-nav-item:hover .app-nav-icon { transform: translateY(-1px); }
+  .library-cat-pill:hover { transform: translateY(-1px); }
+  .book-card:hover, .library-continue-card:hover { border-color: var(--gold); }
+  .book-card-cover::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(125deg, #e7d3a119, transparent 60%); opacity: 0; transition: opacity 220ms ease; }
+  .book-card:hover .book-card-cover::after { opacity: 1; }
+  .search-cat-card:hover { border-color: var(--gold); }
+  .search-result-item:hover:not(:disabled) { background: color-mix(in srgb, var(--gold) 7%, var(--paper)); }
+  .legacy-catalogue-header button:hover { text-decoration-color: var(--gold); }
+}
+.app-nav-item:active .app-nav-icon, .library-cat-pill:active { transform: translateY(1px); }
+.book-card:active { transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  .app-nav-icon, .library-cat-pill, .book-card, .library-featured,
+  .library-continue-card, .search-cat-card, .legacy-browse-button,
+  .book-card-cover::after { transition: none !important; }
+  .app-nav-item:hover .app-nav-icon, .app-nav-item:active .app-nav-icon,
+  .library-cat-pill:hover, .library-cat-pill:active, .book-card:hover,
+  .book-card:focus-visible, .book-card:active, .library-featured:hover,
+  .library-featured:focus-visible, .library-continue-card:hover,
+  .library-continue-card:focus-visible, .search-cat-card:hover { transform: none !important; }
+}
+
 .more-footer {
   margin-top: var(--sp-6);
   padding-top: var(--sp-4);
@@ -930,6 +962,13 @@
   transform: translateY(0);
 }
 
+/* Closed overlays must not receive focus or appear in full-page captures. */
+.search-modal[aria-hidden="true"],
+.more-menu[aria-hidden="true"] {
+  visibility: hidden;
+  pointer-events: none;
+}
+
 .search-header {
   position: relative;
   padding: calc(var(--sp-8) + env(safe-area-inset-top, 0px)) var(--sp-6) var(--sp-4);
@@ -1346,3 +1385,43 @@
 .night .wol-body { color: var(--muted); }
 .night .wol-pillar-title { color: var(--ink); }
 .night .wol-pillar-text { color: var(--muted); }
+
+/* Pointer depth is confined to the welcome and catalogue screens. */
+.library-home .book-card { transition: transform 220ms ease-out, box-shadow 220ms ease, border-color 220ms ease; }
+.library-home .library-featured { transition: filter 220ms ease, border-color 220ms ease; }
+.legacy-welcome .legacy-browse-button { position: relative; isolation: isolate; transition: transform 220ms ease-out, border-color 220ms ease, box-shadow 220ms ease, background-color 220ms ease; }
+.legacy-browse-button::before, .library-home .library-featured::after { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: radial-gradient(ellipse at var(--surface-x, 50%) var(--surface-y, 50%), #e7d3a126, transparent 65%); opacity: 0; transition: opacity 220ms ease; }
+.legacy-browse-button::before { z-index: -1; }
+.library-home .library-featured::after { z-index: 2; }
+@media (hover: hover) and (pointer: fine) {
+  .library-home .book-card[data-surface-active]:hover {
+    transform: perspective(900px) translateY(-3px) rotateX(var(--surface-rx, 0deg)) rotateY(var(--surface-ry, 0deg));
+    border-color: var(--gold);
+    box-shadow: 0 7px 20px #12332f24, 0 1px 4px #b88a3220;
+    will-change: transform;
+  }
+  .library-home .book-card-cover::after { background: radial-gradient(ellipse at var(--surface-x, 50%) var(--surface-y, 30%), #f4d59335, transparent 65%); }
+  .library-home .library-featured:hover { border-color: var(--gold); }
+  .library-home .library-cat-pill[data-surface-active]:hover,
+  .library-home .library-continue-card[data-surface-active]:hover { background-image: radial-gradient(ellipse at var(--surface-x, 50%) var(--surface-y, 50%), #b88a321c, transparent 70%); }
+  .legacy-welcome .legacy-browse-button:hover { transform: perspective(900px) translateY(-2px) rotateX(calc(var(--surface-rx, 0deg) * .4)) rotateY(calc(var(--surface-ry, 0deg) * .4)); border-color: #d4b36b; box-shadow: 0 4px 9px #12332f26; }
+  .legacy-browse-button:hover::before, .library-home .library-featured:hover::after { opacity: 1; }
+  .legacy-welcome .legacy-browse-button:active, .library-home .book-card:active { transform: translateY(1px); }
+}
+@media (hover: none), (pointer: coarse) {
+  .library-home .book-card:hover, .library-home .library-continue-card:hover,
+  .library-home .library-cat-pill:hover, .search-cat-card:hover { transform: none; }
+  .library-home .book-card:active, .legacy-welcome .legacy-browse-button:active { transform: translateY(1px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .library-home .book-card, .library-home .library-featured,
+  .legacy-welcome .legacy-browse-button, .legacy-browse-button::before,
+  .library-home .library-featured::after { transition: none !important; }
+  .library-home .book-card[data-surface-active]:hover,
+  .library-home .book-card:active, .legacy-welcome .legacy-browse-button:hover,
+  .legacy-welcome .legacy-browse-button:active { transform: none !important; will-change: auto; }
+}
+
+/* Keep keyboard/anchor targets above the fixed navigation without moving their layout. */
+html:has(.app-nav) { scroll-padding-block-end: calc(var(--nav-height, 64px) + env(safe-area-inset-bottom, 0px) + 16px); }
+.app-content button, .app-content [role="button"], .app-content a { scroll-margin-block: 8px; }

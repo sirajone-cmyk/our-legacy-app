@@ -1,12 +1,17 @@
-﻿const CACHE_NAME = "our-legacy-v19-lesson14";
+const CACHE_NAME = "our-legacy-v23-learning-access";
 const APP_SHELL = ["/", "/index.html"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches
       .open(CACHE_NAME)
-      .then((cache) => cache.addAll(APP_SHELL))
-      .then(() => self.skipWaiting())
+      .then(async (cache) => {
+        const response = await fetch("/offline-assets.json", { cache: "no-store" });
+        if (!response.ok) throw new Error("Offline screen manifest unavailable");
+        const screenAssets = await response.json();
+        await cache.addAll([...APP_SHELL, ...screenAssets]);
+      })
+    // Use the normal waiting lifecycle: open tabs retain their compatible chunks.
   );
 });
 
@@ -24,7 +29,12 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
 
   event.respondWith(
-    caches.match(request).then((cached) => {
+    // Same-origin static bundles have identical bytes regardless of Vary: Origin.
+    caches.match(request, {
+      ignoreVary: new URL(request.url).origin === self.location.origin
+        && new URL(request.url).pathname.startsWith('/assets/')
+        && ['.js', '.css'].some(ext => new URL(request.url).pathname.endsWith(ext)),
+    }).then((cached) => {
       if (cached) return cached;
 
       return fetch(request)
@@ -33,7 +43,9 @@ self.addEventListener("fetch", (event) => {
           caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
           return response;
         })
-        .catch(() => caches.match("/index.html"));
+        .catch(async () => request.mode === "navigate"
+          ? (await caches.match("/index.html")) ?? Response.error()
+          : Response.error());
     })
   );
 });

@@ -1,4 +1,5 @@
 import { BookOpen, Clipboard, HeartHandshake, Library, Mail, MapPin, MessageCircle, Phone, Send } from "lucide-react";
+import { useState } from "react";
 
 type HomePageProps = {
   onBeginReading: () => void;
@@ -57,7 +58,41 @@ export function HomePage({ onBeginReading, onSupport }: HomePageProps) {
   );
 }
 
+// ── Copy-to-clipboard hook (local) ──────────────────────────────────────
+function useCopyField(value: string): [boolean, () => void] {
+  const [copied, setCopied] = useState(false);
+  const copy = () => {
+    navigator.clipboard.writeText(value).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    });
+  };
+  return [copied, copy];
+}
+
+function BankField({ label, value }: { label: string; value: string }) {
+  const [copied, copy] = useCopyField(value);
+  return (
+    <div className="madrasa-bank-row">
+      <div className="madrasa-bank-row__text">
+        <dt>{label}</dt>
+        <dd>{value}</dd>
+      </div>
+      <button
+        className={"madrasa-copy-btn" + (copied ? " madrasa-copy-btn--copied" : "")}
+        onClick={copy}
+        type="button"
+        aria-label={"Copy " + label}
+      >
+        <Clipboard size={14} aria-hidden="true" />
+        {copied ? "Copied" : "Copy"}
+      </button>
+    </div>
+  );
+}
+
 export function SupportPage({ onBeginReading, onSources }: SupportPageProps) {
+  const [panel, setPanel] = useState<"zakah" | "lillah">("lillah");
   const copyProjectLink = async () => {
     await navigator.clipboard.writeText(appUrl);
   };
@@ -93,9 +128,9 @@ export function SupportPage({ onBeginReading, onSources }: SupportPageProps) {
           Sirah, spread the Sunnah, and reconnect hearts with the life of Rasulullah sallallahu alayhi wa sallam.
         </p>
         <p>
-          Support can be given as Lillah for Islamic education, community programs, learning materials, and ongoing
-          sadaqah jariyah projects. For Zakaat-related contributions, please contact us first so the funds can be
-          checked and allocated correctly according to Islamic requirements.
+          Lillah contributions support Islamic education, community programmes, learning materials, and ongoing sadaqah
+          jariyah projects. Zakāh contributions must be directed to the correct account to satisfy the conditions of
+          Zakāh. Please contact us before sending Zakāh if you need guidance on correct allocation.
         </p>
         <ul className="support-list">
           {supportItems.map((item) => (
@@ -103,76 +138,78 @@ export function SupportPage({ onBeginReading, onSources }: SupportPageProps) {
           ))}
         </ul>
         <p>
-          For current donation details, project needs, or sponsorship opportunities, please contact Madrassatu Tahseenil
-          Quraan directly before sending funds.
+          For project needs or sponsorship enquiries, please contact Madrassatu Tahseenil Quraan directly.
         </p>
-        <div className="banking-details-grid" aria-label="Banking details">
-          <section className="banking-details">
-            <h3>Lillah, Student Sponsorship, and Musjid Upkeep</h3>
-            <dl>
-              <div>
-                <dt>Account Name</dt>
-                <dd>Madrasatu Tahseenil Quraan</dd>
-              </div>
-              <div>
-                <dt>Bank</dt>
-                <dd>Capitec</dd>
-              </div>
-              <div>
-                <dt>Account Number</dt>
-                <dd>1565705759</dd>
-              </div>
-              <div>
-                <dt>Branch Code</dt>
-                <dd>470010</dd>
-              </div>
-              <div>
-                <dt>Account Type</dt>
-                <dd>Saving</dd>
-              </div>
-              <div>
-                <dt>Reference</dt>
-                <dd>Our Legacy Lillah / Student Sponsorship / Musjid Upkeep</dd>
-              </div>
-            </dl>
-          </section>
-          <section className="banking-details">
-            <h3>Zakaat</h3>
-            <dl>
-              <div>
-                <dt>Account Name</dt>
-                <dd>Madrasatu Tahseenil Quraan</dd>
-              </div>
-              <div>
-                <dt>Bank</dt>
-                <dd>Absa</dd>
-              </div>
-              <div>
-                <dt>Account Number</dt>
-                <dd>9381 5221 58</dd>
-              </div>
-              <div>
-                <dt>Branch Code</dt>
-                <dd>632005</dd>
-              </div>
-              <div>
-                <dt>Account Type</dt>
-                <dd>Islamic Saving</dd>
-              </div>
-              <div>
-                <dt>Reference</dt>
-                <dd>Our Legacy Zakaat</dd>
-              </div>
-            </dl>
-          </section>
+
+        {/* ── Contribution type selector ── */}
+        <div className="madrasa-panel-tabs" role="tablist" aria-label="Choose contribution type">
+          <button
+            className={"madrasa-tab" + (panel === "lillah" ? " madrasa-tab--active" : "")}
+            role="tab"
+            aria-selected={panel === "lillah"}
+            onClick={() => setPanel("lillah")}
+            type="button"
+          >
+            Give Lillah
+          </button>
+          <button
+            className={"madrasa-tab" + (panel === "zakah" ? " madrasa-tab--active" : "")}
+            role="tab"
+            aria-selected={panel === "zakah"}
+            onClick={() => setPanel("zakah")}
+            type="button"
+          >
+            Give Zakāh
+          </button>
         </div>
-        <p>
-          Please send proof of payment via WhatsApp to +27 67 634 0225. For Zakaat, please contact us first if you need
-          help confirming correct allocation.
-        </p>
+
+        {/* ── Lillah panel — Standard Bank / SirajOne Holdings ── */}
+        {panel === "lillah" && (
+          <section className="banking-details madrasa-banking-panel" aria-label="Lillah banking details">
+            <h3>Lillah — Standard Bank of South Africa</h3>
+            <p className="madrasa-panel-note">
+              Lillah contributions are used for Islamic education, learning materials, community programmes, and
+              sadaqah jariyah projects. This account is held by SirajOne Holdings, the publisher of OUR LEGACY.
+            </p>
+            <dl>
+              <BankField label="Bank" value="Standard Bank of South Africa" />
+              <BankField label="Account Holder" value="SirajOne Holdings" />
+              <BankField label="Account Number" value="10280868047" />
+              <BankField label="Payment Reference" value="Your Name & Surname" />
+            </dl>
+            <p className="madrasa-panel-instruction">
+              After payment, please send proof of payment via WhatsApp to{" "}
+              <a href="https://wa.me/27676340225">+27 67 634 0225</a> with the note <strong>Lillah</strong>.
+            </p>
+          </section>
+        )}
+
+        {/* ── Zakāh panel — Hello Paisa / Bidvest Bank Alliance ── */}
+        {panel === "zakah" && (
+          <section className="banking-details madrasa-banking-panel" aria-label="Zakāh banking details">
+            <h3>Zakāh — Bidvest Bank Alliance</h3>
+            <p className="madrasa-panel-note">
+              Zakāh contributions must meet the eligibility conditions and be correctly allocated. Please contact us
+              first to confirm your Zakāh is directed appropriately before sending payment.
+            </p>
+            <dl>
+              <BankField label="Account Provider" value="Hello Paisa" />
+              <BankField label="Bank Name" value="Bidvest Bank Alliance" />
+              <BankField label="Account Holder" value="Madrassatu Tahsīnil Qur'ān" />
+              <BankField label="Account Number" value="78602553756" />
+              <BankField label="Branch Code" value="683000" />
+              <BankField label="Account Type" value="Current" />
+            </dl>
+            <p className="madrasa-panel-instruction">
+              After payment, please send proof of payment via WhatsApp to{" "}
+              <a href="https://wa.me/27676340225">+27 67 634 0225</a> with the note <strong>Zakāh</strong>.
+              Contact us first if you require assistance with correct Zakāh allocation.
+            </p>
+          </section>
+        )}
         <p>
           May Allah accept every contribution, purify our intentions, place barakah in our wealth, make this effort a
-          means of guidance, and allow it to become a sadaqah jariyah for all who support it. Amin.
+          means of guidance, and allow it to become a sadaqah jariyah for all who support it. Āmīn.
         </p>
         <p className="content-use-note">
           Content may be shared for personal and educational benefit. Please do not copy, rebrand, or republish this

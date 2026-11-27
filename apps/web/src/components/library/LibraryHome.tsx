@@ -24,18 +24,19 @@ import {
   Shield,
   Users,
 } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 import {
   LIBRARY_BOOKS,
   SECTION_CATEGORIES,
-  getBooksByCategory,
-  getBookProgress,
   getSavedReaderPage,
   hasBookProgress,
   type BookEntry,
   type CategoryId,
 } from "../../data/libraryData";
+import { filterCatalogue, matchesCategory } from '../../lib/catalogueSearch';
 import { BookCard } from "./BookCard";
+import { getBookProgress, getSavedLessonLabel } from "../../lib/readingProgress";
+import { useSurfaceMotion } from "../../lib/useSurfaceMotion";
 
 // ── Icon map for categories ───────────────────────────────────────────────
 
@@ -52,90 +53,6 @@ const CATEGORY_ICONS: Record<string, React.ElementType> = {
 
 // ── Sub-components ────────────────────────────────────────────────────────
 
-
-function WhyOurLegacy() {
-  return (
-    <section className="why-our-legacy" aria-label="About Our Legacy">
-      <div className="wol-inner">
-
-        <div className="wol-header">
-          <span className="wol-eyebrow">About This Library</span>
-          <h2 className="wol-title">Why Our Legacy?</h2>
-        </div>
-
-        <div className="wol-intro">
-          <p className="wol-lead">
-            Our Legacy is more than a collection of biographies.
-          </p>
-          <p className="wol-body">
-            It is a guided journey through the people, events, sacrifices,
-            knowledge, and contributions that shaped Islamic civilisation.
-            Explore the lives of the Ṣaḥābah رضي الله عنهم, discover their
-            stories, trace their journeys, learn from their character, and
-            connect with the legacy they left behind.
-          </p>
-        </div>
-
-        <div className="wol-pillars">
-          <div className="wol-pillar">
-            <span className="wol-pillar-num" aria-hidden="true">I</span>
-            <h3 className="wol-pillar-title">Authentic Personalities</h3>
-            <p className="wol-pillar-text">
-              Lives drawn from the Qurʾān, Ṣaḥīḥ Aḥādīth, and established
-              classical scholarship — not legends or folklore.
-            </p>
-          </div>
-          <div className="wol-pillar">
-            <span className="wol-pillar-num" aria-hidden="true">II</span>
-            <h3 className="wol-pillar-title">Historical Journey</h3>
-            <p className="wol-pillar-text">
-              Organised by era and role — Companions, Mothers of the Believers,
-              Scholars, Mujāhidīn, and more.
-            </p>
-          </div>
-          <div className="wol-pillar">
-            <span className="wol-pillar-num" aria-hidden="true">III</span>
-            <h3 className="wol-pillar-title">Lessons and Legacy</h3>
-            <p className="wol-pillar-text">
-              Each biography shows not only who they were, but what lessons
-              their lives continue to teach every generation.
-            </p>
-          </div>
-          <div className="wol-pillar">
-            <span className="wol-pillar-num" aria-hidden="true">IV</span>
-            <h3 className="wol-pillar-title">Growing Library</h3>
-            <p className="wol-pillar-text">
-              Continuously expanding with new biographies, verified timelines,
-              and educational content for family and classroom use.
-            </p>
-          </div>
-        </div>
-
-      </div>
-    </section>
-  );
-}
-
-function GoldRule() {
-  return <div className="library-rule" aria-hidden="true"><span /></div>;
-}
-
-function LibraryBrand() {
-  return (
-    <section className="library-brand">
-      <p className="library-bismillah-quiet" dir="rtl" lang="ar" aria-label="Bismillah">
-        بِسْمِ اللهِ الرَّحْمَٰنِ الرَّحِيمِ
-      </p>
-      <GoldRule />
-      <h1 className="library-title">OUR LEGACY</h1>
-      <p className="library-tagline">The Lives That Shaped History</p>
-      <div className="library-brand-rule" aria-hidden="true" />
-      <p className="library-presented">
-        Presented by Ustādh Hāshim · SirajOne
-      </p>
-    </section>
-  );
-}
 
 /** ─── Featured Book Hero ─────────────────────────────────────────────────
  *  Full-width dark-green card spotlighting The Seal of the Prophets ﷺ.
@@ -200,21 +117,6 @@ function FeaturedHero({ onOpen }: { onOpen: () => void }) {
   );
 }
 
-/** Maps saved reader page index to lesson label for the Sirah series */
-function getSirahLessonLabel(pageIndex: number): string {
-  const lessonNum = Math.floor(pageIndex / 7) + 1;
-  const lessonTitles: Record<number, string> = {
-    1: "Lesson 1 — Introduction to Sirah",
-    2: "Lesson 2 — The Meccan Period",
-    3: "Lesson 3 — The Year of the Elephant",
-    4: "Lesson 4 — Halimah al-Sa\'diyyah",
-    5: "Lesson 5 — The Opening of the Chest",
-    6: "Lesson 6 — The Death of Aminah",
-    7: "Lesson 7 — The Death of Abd al-Muttalib",
-  };
-  return lessonTitles[lessonNum] ?? `Lesson ${lessonNum}`;
-}
-
 function ContinueReadingCard({
   book,
   onContinue,
@@ -224,7 +126,7 @@ function ContinueReadingCard({
 }) {
   const progress = getBookProgress(book.id);
   const savedPage = book.lessonKey ? getSavedReaderPage(book.lessonKey) : null;
-  const lessonLabel = savedPage !== null ? getSirahLessonLabel(savedPage) : null;
+  const lessonLabel = savedPage !== null && book.lessonKey ? getSavedLessonLabel(book.lessonKey, savedPage) : null;
 
   return (
     <section className="library-continue" aria-label="Continue Reading">
@@ -352,6 +254,9 @@ function SadaqahNote({ onSupport }: { onSupport: () => void }) {
 // ── LibraryHome ───────────────────────────────────────────────────────────
 
 type LibraryHomeProps = {
+  activeCategory: CategoryId | "all";
+  onCategorySelect: (category: CategoryId | "all") => void;
+  onWelcome: () => void;
   onBookOpen: (book: BookEntry) => void;
   onSearch: () => void;
   onSupport: () => void;
@@ -359,8 +264,8 @@ type LibraryHomeProps = {
   onContinueReading: (book: BookEntry) => void;
 };
 
-export function LibraryHome({ onBookOpen, onSearch, onSupport, onContinueReading }: LibraryHomeProps) {
-  const [activeCategory, setActiveCategory] = useState<CategoryId | "all">("all");
+export function LibraryHome({ activeCategory, onCategorySelect, onWelcome, onBookOpen, onSearch, onSupport, onContinueReading }: LibraryHomeProps) {
+  const surfaceRef = useSurfaceMotion();
 
   // Sirah book for featured hero
   const sirahBook = useMemo(
@@ -378,10 +283,8 @@ export function LibraryHome({ onBookOpen, onSearch, onSupport, onContinueReading
   // Filter books by selected category.
   // Sirah prophet entry is featured in the hero above — exclude from grid.
   const filteredBooks = useMemo(() => {
-    const books = activeCategory === "all"
-      ? LIBRARY_BOOKS
-      : getBooksByCategory(activeCategory);
-    return books.filter((b) => b.id !== "sirah-prophet-001");
+    const books = filterCatalogue(activeCategory);
+    return activeCategory === "all" ? books.filter((b) => b.id !== "sirah-prophet-001") : books;
   }, [activeCategory]);
 
   // Active category label for section heading
@@ -391,18 +294,21 @@ export function LibraryHome({ onBookOpen, onSearch, onSupport, onContinueReading
   }, [activeCategory]);
 
   return (
-    <main className="library-home" id="main-content">
+    <main className="library-home" id="main-content" ref={surfaceRef}>
       {/* Skip to content */}
       <a href="#library-books" className="skip-link">Skip to book list</a>
 
       {/* ARIA live region */}
       <div aria-live="polite" aria-atomic="true" className="sr-only" id="library-announce" />
 
-      <LibraryBrand />
-      <WhyOurLegacy />
+      <header className="legacy-catalogue-header">
+        <button type="button" onClick={onWelcome}>About Our Legacy</button>
+        <h1>The Library</h1>
+        <p>Explore the lives that shaped history.</p>
+      </header>
 
       {/* Featured Book Hero */}
-      {sirahBook && (
+      {sirahBook && activeCategory === "all" && (
         <FeaturedHero onOpen={() => onBookOpen(sirahBook)} />
       )}
 
@@ -420,7 +326,7 @@ export function LibraryHome({ onBookOpen, onSearch, onSupport, onContinueReading
       </div>
 
       {/* Continue Reading */}
-      {continueBook && (
+      {continueBook && matchesCategory(continueBook, activeCategory) && (
         <ContinueReadingCard
           book={continueBook}
           onContinue={() => onContinueReading(continueBook)}
@@ -428,7 +334,7 @@ export function LibraryHome({ onBookOpen, onSearch, onSupport, onContinueReading
       )}
 
       {/* Category pills */}
-      <CategoryPills active={activeCategory} onSelect={setActiveCategory} />
+      <CategoryPills active={activeCategory} onSelect={onCategorySelect} />
 
       {/* Book grid */}
       <section

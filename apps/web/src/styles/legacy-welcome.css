@@ -1,0 +1,148 @@
+/* Homepage-only editorial styling. Shared catalogue declarations remain below. */
+.legacy-welcome {
+  --font-serif: "Times New Roman", Times, serif;
+  --legacy-green: #022713;
+  --legacy-gold: #ae741d;
+  --legacy-paper: #fff1dc;
+  max-width: 1600px;
+  margin-inline: auto;
+  color: #171c17;
+  background: var(--legacy-paper) url('/images/legacy/paper-refined.jpg') center / cover;
+}
+.legacy-hero { position: relative; min-height: 300px; height: min(40vw, 640px); }
+.legacy-hero-art { position: absolute; inset: 0; display: block; mask-image: linear-gradient(to bottom, #000 calc(100% - 24px), transparent); }
+.legacy-hero-art img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.legacy-welcome .library-brand { position: relative; z-index: 1; padding: clamp(24px, 3.2vw, 52px) 0 0; margin-left: 24%; margin-right: 19%; }
+.legacy-welcome .library-bismillah-quiet { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.legacy-rule { display: flex; align-items: center; justify-content: center; gap: 9px; color: var(--legacy-gold); }
+.legacy-rule span { position: relative; height: 1px; flex: 1; background: linear-gradient(to right, transparent, #c49236 40%, #9c6313); }
+.legacy-rule span:last-child { transform: scaleX(-1); }
+.legacy-rule span::before { content: ''; position: absolute; inset: -2px 0 auto 20%; height: 1px; background: linear-gradient(to right, transparent, #c4923645); }
+.legacy-rule span::after { content: ''; position: absolute; right: -1px; top: -2px; width: 5px; height: 5px; border: 1px solid #af741c; background: #f9e6bd; transform: rotate(45deg); }
+.legacy-rule svg { width: 42px; height: 42px; flex: 0 0 42px; }
+.legacy-welcome .library-brand > .legacy-rule { width: 58%; margin: 0 auto 16px; }
+.legacy-welcome .library-title { font-family: var(--font-serif); font-size: clamp(54px, 8.5vw, 136px); color: var(--legacy-green); font-weight: 400; line-height: 1.04; white-space: nowrap; letter-spacing: -.015em; margin: 0 -10% 10px; }
+.legacy-welcome .library-tagline { font-size: clamp(24px, 3.5vw, 53px); color: #291c12; line-height: 1.2; max-width: none; white-space: nowrap; margin: 0 -15% 20px; font-weight: 400; letter-spacing: -.012em; }
+.legacy-welcome .library-presented { color: #29251d; font-family: var(--font-serif); font-size: clamp(16px, 1.95vw, 28px); letter-spacing: .005em; }
+.legacy-introduction { position: relative; background: none; }
+.legacy-welcome .why-our-legacy { padding: 0 7%; }
+.legacy-welcome .why-our-legacy::before { display: none; }
+.legacy-welcome .wol-inner { max-width: 1320px; }
+.legacy-welcome .wol-header { text-align: center; margin-bottom: 22px; }
+.legacy-label-rule { display: flex; align-items: center; justify-content: center; gap: 15px; margin: 0 auto 12px; max-width: 620px; }
+.legacy-label-rule::before, .legacy-label-rule::after { content: ''; height: 1px; flex: 1; background: #bb872e; }
+.legacy-welcome .wol-eyebrow { --plaque-shape: polygon(0 50%, 4% 33%, 7% 3%, 93% 3%, 96% 33%, 100% 50%, 96% 67%, 93% 97%, 7% 97%, 4% 67%); position: relative; display: inline-block; flex: 0 1 auto; color: #f3d38d; background: #bd872c; clip-path: var(--plaque-shape); padding: 9px 34px; margin: 0; border: 0; outline: 0; border-radius: 0; font-family: var(--font-serif); font-size: clamp(15px, 1.7vw, 24px); font-weight: 600; line-height: 1.1; letter-spacing: .13em; text-transform: uppercase; white-space: nowrap; }
+.legacy-welcome .wol-eyebrow::before { content: ''; position: absolute; inset: 2px; clip-path: var(--plaque-shape); background: #073322; }
+.legacy-welcome .wol-eyebrow span { position: relative; }
+.legacy-welcome .wol-title { color: var(--legacy-green); font-size: clamp(42px, 6.1vw, 94px); font-weight: 600; letter-spacing: -.025em; line-height: 1.08; margin: 0; }
+.legacy-welcome .wol-intro { margin-bottom: 12px; text-align: center; }
+.legacy-welcome .wol-lead { position: relative; font-size: clamp(22px, 2.85vw, 42px); line-height: 1.28; color: #172317; opacity: 1; padding: 6px 10px; margin: 0 7% 20px; border: solid transparent; border-width: 8px 28px; border-image: url('/images/legacy/quotation-frame.svg') 20 42 fill / 8px 28px / 0 stretch; outline: 0; border-radius: 0; background: none; font-weight: 400; }
+.legacy-welcome .wol-body { font-family: var(--font-serif); font-size: clamp(19px, 2.05vw, 29px); max-width: none; color: #25251f; line-height: 1.42; margin: 0; }
+.legacy-mission-action { margin: 20px auto 0; text-align: center; }
+.legacy-mission-button { position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; max-width: 100%; padding: 9px 20px; border: 1px solid #b58a45; border-radius: 3px; background: #123b2b; color: #fff3d7; font-family: var(--font-serif); font-size: 1.075rem; line-height: 1.25; letter-spacing: .01em; box-shadow: inset 0 1px 0 #e7c47b24, 0 2px 7px #85602324; transition: transform 220ms ease, border-color 250ms ease, box-shadow 250ms ease, background-color 200ms ease; }
+.legacy-mission-button::before, .legacy-mission-button::after { content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: -1; opacity: 0; transition: opacity 250ms ease; }
+.legacy-mission-button::before { background: radial-gradient(ellipse at var(--surface-x, 50%) var(--surface-y, 0%), #f0d38a30, transparent 70%); }
+.legacy-mission-button::after { inset: -1px; border: 1px solid #f0cf88; box-shadow: 0 0 8px #c59a4b26; }
+.legacy-mission-button span { color: #e3bd71; font-size: 1.35rem; line-height: 1; transition: transform 220ms ease, color 220ms ease; }
+.legacy-mission-button:focus-visible { outline: 2px solid #98631c; outline-offset: 4px; border-color: #e3bd71; }
+.legacy-mission-button:focus-visible::before, .legacy-mission-button:focus-visible::after { opacity: 1; }
+.legacy-mission-button:active { background: #082d20; box-shadow: inset 0 2px 5px #001a1655; transform: translateY(1px); }
+/* The invitation occupies the former divider's footprint: button and columns stay put. */
+.legacy-mission-context { position: relative; height: 42px; width: 80%; margin: 14px auto 7px; }
+.legacy-mission-context p { position: absolute; top: 50%; left: 0; width: 100%; transform: translateY(-50%); margin: 0; color: #5e4928; font-family: var(--font-serif); font-size: 16px; font-style: italic; line-height: 1.2; text-align: center; text-wrap: balance; }
+@media (hover: hover) and (pointer: fine) {
+  .legacy-mission-button:hover { background-color: #174b36; border-color: #e3bd71; box-shadow: inset 0 1px 0 #e7c47b38, 0 3px 10px #85602333; transform: translate(var(--surface-drift, 0px), -1px); }
+  .legacy-mission-button:hover::before { opacity: 1; }
+  .legacy-mission-button:hover::after { opacity: 1; animation: mission-border-light 900ms ease-out 1; }
+  .legacy-mission-button:hover span { color: #f3d69b; transform: scale(1.06); }
+  .legacy-mission-button:hover:active { transform: translateY(1px); }
+}
+@keyframes mission-border-light { from { opacity: .2; } to { opacity: 1; } }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .legacy-mission-button[data-mission-attention]:not(:hover):not(:focus-visible):not(:active)::after {
+    animation: mission-invitation 24s ease-in-out infinite;
+  }
+}
+/* A quiet rise and fall, followed by a long rest; never a size or brightness pulse. */
+@keyframes mission-invitation { 0%, 15%, 30%, 100% { opacity: 0; } 22% { opacity: .42; } }
+@media (prefers-reduced-motion: reduce) {
+  .legacy-mission-button, .legacy-mission-button span, .legacy-mission-button::before, .legacy-mission-button::after { transition: none; animation: none !important; }
+  .legacy-mission-button:hover, .legacy-mission-button:active, .legacy-mission-button:hover:active, .legacy-mission-button:hover span { transform: none; }
+}
+.legacy-mission-notice { max-width: 38ch; margin: 10px auto 0; color: #40513d; font-family: var(--font-ui); font-size: .875rem; line-height: 1.5; }
+.legacy-welcome .wol-inner > .legacy-rule { width: 80%; margin: 14px auto 7px; }
+.legacy-welcome .wol-pillars { border: 0; padding-top: 0; gap: 0; }
+.legacy-welcome .wol-pillar { padding: 0 30px 0 0; }
+.legacy-welcome .wol-pillar + .wol-pillar { padding: 0 30px; border-left: 1px solid #bd8d3b80; }
+.legacy-welcome .wol-pillar:last-child { padding-right: 0; }
+.legacy-welcome .wol-pillar-num { color: #8f5d13; font-size: clamp(34px, 3.8vw, 56px); opacity: 1; margin: 0 0 6px; font-weight: 600; line-height: 1; }
+.legacy-welcome .wol-pillar-title { font-family: var(--font-serif); color: var(--legacy-green); font-size: clamp(21px, 2.3vw, 33px); font-weight: 600; letter-spacing: -.018em; line-height: 1.1; margin: 0 0 14px; max-width: none; }
+.legacy-welcome .wol-pillar-title::after { content: ''; display: block; width: 64px; height: 1px; background: #ae741d; margin-top: 10px; }
+.legacy-welcome .wol-pillar-text { color: #252820; font-size: clamp(16px, 1.6vw, 21px); line-height: 1.5; letter-spacing: -.015em; margin: 0; }
+.legacy-enter { display: flex; justify-content: center; padding: 24px 20px 6px; }
+.legacy-browse-button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 13px 27px; min-height: 48px; background: #073a29; color: #fff3d7; border: 1px solid #b48127; border-radius: 3px; font-family: var(--font-ui); font-size: 16px; }
+.legacy-browse-button:hover { background: #14513c; }
+.legacy-browse-button:focus-visible { outline: 3px solid #93611b; outline-offset: 4px; }
+.legacy-landscape { display: block; mask-image: linear-gradient(to bottom, transparent, #000 16px); }
+.legacy-landscape img { display: block; width: 100%; height: auto; }
+.app-shell:has(.legacy-welcome) .app-nav { background: #fffaf0; border-top-color: #c3954266; box-shadow: 0 -1px 0 #fffdf8; }
+.screen-loading { min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem; text-align: center; color: var(--forest); background: var(--paper); }
+.screen-loading h1 { font: 500 2rem/1.2 var(--font-serif); }
+.screen-loading button { padding: .8rem 1.2rem; color: var(--forest); border: 1px solid var(--gold); background: var(--paper); border-radius: 3px; }
+
+.legacy-catalogue-header { max-width: 1100px; margin: auto; padding: 28px 24px; text-align: center; }
+.legacy-catalogue-header h1 { font: 500 clamp(36px, 6vw, 64px)/1.15 var(--font-serif); color: var(--forest); margin: 16px 0 6px; }
+.legacy-catalogue-header p { color: var(--muted); margin: 0; }
+.legacy-catalogue-header button { background: transparent; border: 0; text-decoration: underline; text-underline-offset: 4px; color: var(--forest); padding: 10px; font-size: 14px; }
+.app-nav-label { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+
+
+@media (min-width: 701px) and (max-width: 1000px) {
+  .legacy-welcome .library-brand > .legacy-rule { margin-bottom: 8px; }
+  .legacy-welcome .library-tagline { margin-bottom: 12px; }
+  .legacy-welcome .wol-pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 0; }
+  .legacy-welcome .wol-pillar, .legacy-welcome .wol-pillar + .wol-pillar { border: 0; padding: 0 24px 0 0; }
+  .legacy-welcome .wol-pillar:nth-child(even) { padding: 0 0 0 24px; border-left: 1px solid #bd8d3b80; }
+}
+@media (max-width: 900px) {
+  .legacy-welcome .wol-lead { margin-inline: 2%; }
+}
+@media (max-width: 700px) {
+  .legacy-hero { height: auto; min-height: 0; }
+  .legacy-hero-art { position: relative; inset: auto; mask-image: linear-gradient(to bottom, #000 calc(100% - 15px), transparent); }
+  .legacy-hero-art img { width: 100%; height: auto; aspect-ratio: 750 / 480; object-fit: cover; object-position: left top; }
+  .legacy-welcome .library-brand { margin: -3px 0 0; padding: 0 20px 24px; background: none; }
+  .legacy-welcome .library-brand > .legacy-rule { width: 68%; margin-bottom: 8px; }
+  .legacy-rule svg { width: 32px; height: 32px; flex-basis: 32px; }
+  .legacy-welcome .library-title { margin: 0 0 10px; font-size: clamp(34px, 11.1vw, 68px); letter-spacing: -.01em; }
+  .legacy-welcome .library-tagline { font-size: clamp(20px, 5.6vw, 30px); margin: 0 0 12px; white-space: normal; line-height: 1.25; }
+  .legacy-welcome .library-presented { font-size: 16px; line-height: 1.4; margin: 0; }
+  .legacy-welcome .why-our-legacy { padding: 0 24px; }
+  .legacy-welcome .wol-header { margin-bottom: 18px; }
+  .legacy-welcome .wol-title { font-size: clamp(32px, 8.8vw, 44px); line-height: 1.12; }
+  .legacy-label-rule { gap: 10px; margin-bottom: 12px; }
+  .legacy-label-rule::before, .legacy-label-rule::after { display: none; }
+  .legacy-welcome .wol-eyebrow { padding: 9px 28px; font-size: 14px; letter-spacing: .1em; }
+  .legacy-welcome .wol-lead { margin: 0 0 20px; padding: 8px 2px; border-width: 8px 20px; border-image-width: 8px 20px; font-size: 23px; line-height: 1.3; }
+  .legacy-welcome .wol-body { font-size: 19px; line-height: 1.5; }
+  .legacy-welcome .wol-inner > .legacy-rule { margin: 18px auto 16px; }
+  .legacy-mission-context { height: 32px; margin: 18px auto 16px; }
+  .legacy-mission-context p { font-size: 14px; }
+  .legacy-welcome .wol-pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 0; }
+  .legacy-welcome .wol-pillar, .legacy-welcome .wol-pillar + .wol-pillar { padding: 0 16px 0 0; border-left: 0; }
+  .legacy-welcome .wol-pillar:nth-child(even) { padding: 0 0 0 16px; border-left: 1px solid #bd8d3b80; }
+  .legacy-welcome .wol-pillar-num { font-size: 36px; }
+  .legacy-welcome .wol-pillar-title { font-size: 22px; line-height: 1.12; }
+  .legacy-welcome .wol-pillar-text { font-size: 16px; line-height: 1.55; letter-spacing: -.01em; }
+  .legacy-enter { padding: 24px 20px 8px; }
+  .legacy-landscape img { min-height: 120px; object-fit: cover; object-position: 40% center; }
+}
+@media (max-width: 480px) {
+  .legacy-welcome .wol-pillars { grid-template-columns: 1fr; gap: 20px; }
+  .legacy-welcome .wol-pillar, .legacy-welcome .wol-pillar + .wol-pillar { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 8px 12px; padding: 16px 0 0; border: 0; border-top: 1px solid #bc8d3540; }
+  .legacy-welcome .wol-pillar:first-child { padding-top: 0; border-top: 0; }
+  .legacy-welcome .wol-pillar-num { grid-column: 1; grid-row: 1 / 3; font-size: 31px; padding-top: 1px; }
+  .legacy-welcome .wol-pillar-title, .legacy-welcome .wol-pillar-text { grid-column: 2; margin: 0; }
+  .legacy-welcome .wol-pillar-title { font-size: 21px; }
+  .legacy-welcome .wol-pillar-title::after { width: 38px; margin-top: 9px; }
+}

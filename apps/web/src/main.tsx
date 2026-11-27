@@ -19,10 +19,14 @@ import "./styles/splash.css";
 import "./styles/design-tokens.css";
 import "./styles/global.css";
 import "./styles/library.css";
+import "./styles/legacy-welcome.css";
 import "./styles/reader-enhanced.css";
 import "./styles/book-detail.css";
 import "./styles/lesson-guide.css";
 import "./styles/milestone-cards.css";
+import "./styles/contribution.css";
+import "./styles/branding.css";
+import "./styles/reading-learning.css";
 
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>

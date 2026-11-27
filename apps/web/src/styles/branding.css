@@ -1,0 +1,59 @@
+/* Shared identity and proportion corrections; historical artwork and motion stay intact. */
+:root {
+  --brand-emerald: #12332f;
+  --brand-antique-gold: #b88a32;
+  --brand-ivory: #f7f3ec;
+  --brand-serif: "EB Garamond", Georgia, "Times New Roman", serif;
+  --brand-title-size: clamp(46px, 6.5vw, 104px);
+  --brand-subtitle-size: clamp(22px, 2.6vw, 38px);
+  --brand-section-size: clamp(34px, 4.5vw, 64px);
+  --brand-section-gap: clamp(16px, 2vw, 28px);
+}
+.legacy-brand-mark { display: block; width: 100%; height: 100%; object-fit: contain; }
+.legacy-rule > .legacy-brand-mark { width: 42px; height: 42px; flex: 0 0 42px; }
+.legacy-welcome { padding-top: env(safe-area-inset-top, 0px); }
+.legacy-welcome .library-brand { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 0 clamp(24px, 4vw, 64px); }
+.legacy-welcome .library-title { font-family: var(--brand-serif); font-size: var(--brand-title-size); letter-spacing: .015em; line-height: 1.08; margin: 0 -16% 10px; }
+.legacy-welcome .library-tagline { font-family: var(--brand-serif); font-size: var(--brand-subtitle-size); line-height: 1.24; letter-spacing: 0; margin: 0 -16% 14px; }
+.legacy-welcome .library-presented { font-family: var(--brand-serif); font-size: clamp(16px, 1.6vw, 22px); line-height: 1.4; margin: 0; }
+.legacy-welcome .library-brand > .legacy-rule { margin-bottom: 12px; }
+.legacy-welcome .wol-header { margin-bottom: var(--brand-section-gap); }
+.legacy-welcome .wol-title { font-size: var(--brand-section-size); line-height: 1.12; font-weight: 500; }
+.legacy-welcome .wol-eyebrow { font-size: clamp(14px, 1.35vw, 18px); letter-spacing: .11em; padding: 9px 30px; }
+.legacy-welcome .wol-lead { font-size: clamp(21px, 2.25vw, 31px); line-height: 1.3; margin-bottom: 18px; }
+.legacy-welcome .wol-body { font-size: clamp(17px, 1.7vw, 22px); line-height: 1.55; max-width: 76ch; margin-inline: auto; }
+.legacy-welcome .wol-pillar-num { font-size: clamp(32px, 3vw, 44px); }
+.legacy-welcome .wol-pillar-title { font-size: clamp(20px, 1.85vw, 27px); line-height: 1.16; min-height: 2.32em; }
+.legacy-welcome .wol-pillar-text { font-size: clamp(16px, 1.3vw, 18px); line-height: 1.55; letter-spacing: 0; }
+.legacy-mission-button { width: 214.1px; height: 44px; min-height: 44px; white-space: nowrap; }
+.more-developer-credit { padding-top: 8px; color: var(--muted); }
+
+/* Override the older global splash declarations in one scoped place. */
+.splash-screen { position: fixed; display: flex; inset: 0; min-height: 100svh; padding: max(24px, env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) max(24px, env(safe-area-inset-bottom, 0px)) max(20px, env(safe-area-inset-left, 0px)); background: var(--brand-emerald); color: var(--brand-ivory); transition: opacity 300ms ease; }
+.splash-screen .splash-body { width: 100%; text-align: center; }
+.splash-screen .splash-mark { width: 72px; height: 72px; opacity: 1; animation: none; margin-bottom: 14px; }
+.splash-screen .splash-title { font-family: var(--brand-serif); font-size: clamp(32px, 7.2vw, 54px); letter-spacing: .075em; line-height: 1.12; opacity: 1; transform: none; animation: none; }
+.splash-screen .splash-rule { width: 44px; margin: 14px 0; animation: none; }
+.splash-screen .splash-subtitle { font-family: var(--brand-serif); font-size: clamp(20px, 4.7vw, 25px); line-height: 1.3; letter-spacing: 0; color: #e4dbc7; opacity: 1; transform: none; animation: none; }
+.splash-screen .splash-presenter { font-family: var(--brand-serif); font-size: clamp(15px, 3.6vw, 18px); line-height: 1.45; letter-spacing: 0; color: #cfc6b1; opacity: 1; animation: none; }
+.splash-screen .splash-loader { width: auto; height: auto; overflow: visible; border-radius: 0; background: none; margin-top: 24px; gap: 6px; }
+.splash-screen .splash-loader span { width: 4px; height: 4px; background: var(--brand-antique-gold); opacity: .65; animation: none; }
+
+@media (max-width: 700px) {
+  .legacy-welcome .library-brand { height: auto; display: block; margin: -3px 0 0; padding: 0 20px 20px; }
+  .legacy-rule > .legacy-brand-mark { width: 32px; height: 32px; flex-basis: 32px; }
+  .legacy-welcome .library-title { font-size: clamp(32px, 9.7vw, 54px); letter-spacing: .02em; margin: 0 0 8px; }
+  .legacy-welcome .library-tagline { font-size: clamp(20px, 5vw, 27px); white-space: normal; margin: 0 0 10px; }
+  .legacy-welcome .library-presented { font-size: 16px; }
+  .legacy-welcome .library-brand > .legacy-rule { margin-bottom: 8px; }
+  .legacy-welcome .wol-title { font-size: clamp(30px, 7.6vw, 40px); }
+  .legacy-welcome .wol-eyebrow { font-size: 14px; }
+  .legacy-welcome .wol-lead { font-size: 21px; line-height: 1.3; margin-bottom: 16px; }
+  .legacy-welcome .wol-body { font-size: 17px; line-height: 1.55; }
+  .legacy-welcome .wol-pillar-num { font-size: 30px; }
+  .legacy-welcome .wol-pillar-title { font-size: 20px; min-height: 0; }
+  .legacy-welcome .wol-pillar-text { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .splash-screen { transition: none; }
+}

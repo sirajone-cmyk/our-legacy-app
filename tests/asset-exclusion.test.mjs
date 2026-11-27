@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';
+const forbidden=new Set(JSON.parse(fs.readFileSync(new URL('./restricted-media-sha256.json',import.meta.url),'utf8')));
+test('public assets and compiled output never contain held project media bytes',()=>{let checked=0;function walk(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(entry.isDirectory())walk(file);else{assert(!forbidden.has(crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex')),file);checked++}}}walk('apps/web/public');if(fs.existsSync('apps/web/dist'))walk('apps/web/dist');assert(checked>10)});

@@ -15,12 +15,13 @@ import {
   BookMarked,
   BookOpen,
   HeartHandshake,
+  GraduationCap,
   Library,
   MoreHorizontal,
   Search,
   Users,
 } from "lucide-react";
-import type { ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 
 export type AppRoute =
   | "library"
@@ -29,6 +30,8 @@ export type AppRoute =
   | "family"
   | "more"
   | "support"
+  | "contribution"
+  | "support-madrasa"
   | "sources";
 
 type NavItem = {
@@ -66,7 +69,7 @@ export function AppShell({
   return (
     <div className="app-shell">
       {/* Skip to main content */}
-      <a href="#main-content" className="skip-link">
+      <a href="#app-main-content" className="skip-link">
         Skip to main content
       </a>
 
@@ -83,7 +86,8 @@ export function AppShell({
       {/* Main content area */}
       <div
         className={`app-content ${hideNav ? "app-content--fullscreen" : ""}`}
-        id="main-content"
+        id="app-main-content"
+        tabIndex={-1}
       >
         {children}
       </div>
@@ -134,12 +138,34 @@ type MoreMenuProps = {
 };
 
 const MORE_ITEMS = [
-  { id: "support" as AppRoute, label: "Support This Work", icon: HeartHandshake },
+  { id: "support" as AppRoute, label: "Support Our Mission", icon: HeartHandshake },
+  { id: "support-madrasa" as AppRoute, label: "Support the Madrasa", icon: GraduationCap },
   { id: "sources" as AppRoute, label: "Sources & Methodology", icon: BookMarked },
   { id: "family" as AppRoute, label: "Family Mode", icon: Users },
 ];
 
 export function MoreMenu({ isOpen, onClose, onNavigate }: MoreMenuProps) {
+  const panelRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!isOpen) return;
+    const trigger = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    const panel = panelRef.current;
+    const buttons = () => Array.from(panel?.querySelectorAll<HTMLButtonElement>("button:not(:disabled)") ?? []);
+    buttons()[0]?.focus({ preventScroll: true });
+    const handleKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") { event.preventDefault(); onClose(); return; }
+      if (event.key !== "Tab") return;
+      const items = buttons();
+      const first = items[0], last = items[items.length - 1];
+      if (event.shiftKey && (document.activeElement === first || !panel?.contains(document.activeElement))) {
+        event.preventDefault(); last?.focus();
+      } else if (!event.shiftKey && (document.activeElement === last || !panel?.contains(document.activeElement))) {
+        event.preventDefault(); first?.focus();
+      }
+    };
+    document.addEventListener("keydown", handleKey);
+    return () => { document.removeEventListener("keydown", handleKey); if (trigger?.isConnected) trigger.focus({ preventScroll: true }); };
+  }, [isOpen, onClose]);
   return (
     <>
       {isOpen && (
@@ -150,11 +176,13 @@ export function MoreMenu({ isOpen, onClose, onNavigate }: MoreMenuProps) {
         />
       )}
       <div
+        ref={panelRef}
         className={`more-menu ${isOpen ? "more-menu--open" : ""}`}
         role="dialog"
         aria-modal="true"
         aria-label="More options"
         aria-hidden={!isOpen}
+        inert={!isOpen}
       >
         <div className="more-handle" aria-hidden="true" />
         <p className="more-heading">OUR LEGACY</p>
@@ -177,6 +205,7 @@ export function MoreMenu({ isOpen, onClose, onNavigate }: MoreMenuProps) {
         <div className="more-footer">
           <p>© 2026 OUR LEGACY · SirajOne</p>
           <p>SirajOne · Durban, South Africa</p>
+          <p className="more-developer-credit">Developed by SirajOne</p>
         </div>
       </div>
     </>

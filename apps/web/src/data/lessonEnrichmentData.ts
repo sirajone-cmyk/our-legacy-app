@@ -79,14 +79,9 @@ const lesson0: LessonEnrichment = {
         "ʿAmr ibn al-ʿĀṣ was once driven by a burning desire to destroy Rasulūllāh ﷺ. After accepting Islam, his love became so overwhelming that he could not look at the Prophet's full face directly — not to avoid him, but because his reverence and love were so great. On his deathbed he said: 'If you asked me to describe him I could not — I never allowed myself to stare.' This is what the Sīrah does to a person.",
     },
     {
-      event: "Suhayl ibn ʿAmr's testimony after Ḥudaybiyyah",
+      event: "ʿUrwa ibn Masʿūd al-Thaqafī's testimony after Ḥudaybiyyah",
       lesson:
         "A seasoned diplomat who had visited the Persian Emperor, the Roman Emperor, and the Najāshī returned to Makkah and told Quraysh: 'I have never in my life seen a leader so loved, so deeply revered, by his followers as Muḥammad ﷺ is loved by his Companions.' He described them competing to catch the drops of wuḍūʾ water as they fell from his blessed body. He warned: 'These are not people you can negotiate away from their leader.'",
-    },
-    {
-      event: "The Muslim identity crisis — Solzhenitsyn on severing roots",
-      lesson:
-        "Alexander Solzhenitsyn said: 'To destroy a people, you must first sever their roots.' The Sīrah series is our answer to that crisis. Every time we sit together and study the life of Rasulūllāh ﷺ, we are telling our children: you come from something great. You belong to someone extraordinary. You have a legacy — and it is your responsibility to know it, honour it, and pass it on.",
     },
   ],
 
@@ -223,9 +218,9 @@ const lesson0: LessonEnrichment = {
     },
     {
       audience: "classroom",
-      heading: "Suhayl's testimony — the power of external witness",
+      heading: "ʿUrwa’s testimony — the power of external witness",
       body:
-        "Suhayl ibn ʿAmr was not a Muslim when he reported on Companion love. An experienced diplomat who had visited empires observed the Companions and declared he had never seen anything like it. Use this when students challenge whether the Companions' love was real or culturally exaggerated. An outsider with no reason to flatter confirmed it.",
+        "ʿUrwa ibn Masʿūd al-Thaqafī was not a Muslim when he reported on Companion love. An experienced diplomat who had visited empires observed the Companions and declared he had never seen anything like it. Use this when students challenge whether the Companions' love was real or culturally exaggerated. An outsider with no reason to flatter confirmed it.",
     },
   ],
 
@@ -254,11 +249,11 @@ const lesson0: LessonEnrichment = {
         "Source classification: Ṣaḥīḥ Ḥadīth. Narrated in Ṣaḥīḥ Muslim. The specific detail about his inability to look at the Prophet ﷺ's face out of love is preserved in this authenticated narration.",
     },
     {
-      claim: "Suhayl ibn ʿAmr's testimony about Companion love at the Treaty of Ḥudaybiyyah",
+      claim: "ʿUrwa ibn Masʿūd al-Thaqafī’s testimony about Companion love at the Treaty of Ḥudaybiyyah",
       grade: "Widely Accepted",
       sources: ["Ṣaḥīḥ al-Bukhārī — Kitāb al-Shurūṭ", "Sīrat Ibn Hishām"],
       explanation:
-        "Source classification: Ṣaḥīḥ Ḥadīth / Sīrah Narrative. The Ḥudaybiyyah account is in Bukhārī. Suhayl's exact words vary across narrations but the substance of his testimony is well established in Sīrah literature.",
+        "Source classification: Ṣaḥīḥ Ḥadīth / Sīrah Narrative. The Ḥudaybiyyah account is in Bukhārī. ʿUrwa's exact words vary across narrations but the substance of his testimony is well established in Sīrah literature.",
     },
     {
       claim: "Ibn Ḥazm's statement about following Muḥammad ﷺ being the path to preeminence",
@@ -274,7 +269,7 @@ const lesson0: LessonEnrichment = {
   lessonReliabilitySummary: {
     overallGrade: "Established",
     summary:
-      "The core of this lesson — the hadīths on love of the Prophet ﷺ, ʿUmar's conversation, ʿAmr ibn al-ʿĀṣ's transformation, and the Qurʾānic verses — comes from Ṣaḥīḥ al-Bukhārī, Ṣaḥīḥ Muslim, and the Qurʾān itself. The Suhayl testimony at Ḥudaybiyyah is grounded in Bukhārī's account of the treaty. Scholarly statements such as Ibn Ḥazm's quotation are well-sourced classical scholarship. This introductory lesson rests on the most reliable foundations in the Islamic knowledge tradition.",
+      "The core of this lesson — the hadīths on love of the Prophet ﷺ, ʿUmar's conversation, ʿAmr ibn al-ʿĀṣ's transformation, and the Qurʾānic verses — comes from Ṣaḥīḥ al-Bukhārī, Ṣaḥīḥ Muslim, and the Qurʾān itself. The ʿUrwa ibn Masʿūd al-Thaqafī testimony at Ḥudaybiyyah is grounded in Bukhārī's account of the treaty. Scholarly statements such as Ibn Ḥazm's quotation are well-sourced classical scholarship. This introductory lesson rests on the most reliable foundations in the Islamic knowledge tradition.",
   },
 
   // ── Lesson Timeline ───────────────────────────────────────────────────────
@@ -316,7 +311,7 @@ const lesson0: LessonEnrichment = {
       "Muḥammad ibn ʿAbdullāh ﷺ",
       "ʿUmar ibn al-Khaṭṭāb raḍiyāllāhu ʿanh",
       "ʿAmr ibn al-ʿĀṣ raḍiyāllāhu ʿanh",
-      "Suhayl ibn ʿAmr",
+      "ʿUrwa ibn Masʿūd al-Thaqafī",
       "ʿAlī ibn al-Ḥusayn ibn ʿAlī ibn Abī Ṭālib",
       "Muḥammad ibn Saʿd ibn Abī Waqqāṣ",
     ],
@@ -3959,7 +3954,7 @@ const lesson10: LessonEnrichment = {
     "She believed in me when people disbelieved me. She assisted me with her wealth when people deprived me. And Allah blessed me with children through her. -- The Prophet ﷺ about Khadijah bint Khuwaylid ؓ, Musnad Ahmad, Hadith 24864",
 
   oneMinuteSummary:
-    "At twenty-five years old, Muhammad was hired by the wealthy merchant Khadijah bint Khuwaylid to lead her trade caravan to Syria. She sent her trusted employee Maysarah to accompany the journey and report back. What Maysarah witnessed -- the Prophet's scrupulous honesty in trade, his dignified character, and signs of divine protection -- moved Khadijah to take an extraordinary step: she sent a proposal through an intermediary named Nafisah bint Munyah. The Prophet consulted his uncles, and the nikah was performed. She was approximately forty years old; he was twenty-five. They were married for twenty-five years, and the Prophet never took another wife while she lived. He continued to grieve her and honour her memory for the rest of his life, as preserved in Sahih al-Bukhari (3816). In Sahih Muslim (2430), he named her among the four greatest women who ever lived. In the years following the marriage, the Prophet began spending long periods in spiritual retreat in the cave of Hira above Makkah -- seeking something that the idols of Makkah could not provide. It was Khadijah who prepared his provisions and held the home while he sought. She supported his retreats without demanding explanation, trusting what she had observed of his character across fifteen years of shared life. This lesson ends at the threshold of revelation -- with a home held steady by a woman of extraordinary loyalty, and a world that did not yet know what was forming in the cave above it.",
+    "At twenty-five years old, Muhammad was hired by the wealthy merchant Khadijah bint Khuwaylid to lead her trade caravan to Syria. She sent her trusted employee Maysarah to accompany the journey and report back. What Maysarah witnessed -- the Prophet's scrupulous honesty in trade, his dignified character, and signs of divine protection -- moved Khadijah to take an extraordinary step: she sent a proposal through an intermediary named Nafisah bint Munyah. The Prophet consulted his uncles, and the nikah was performed. She was approximately forty years old; he was twenty-five. They were married for twenty-five years, and the Prophet never took another wife while she lived. He continued to grieve her and honour her memory for the rest of his life, as preserved in Sahih al-Bukhari (3816). In Ṣaḥīḥ Muslim (Ḥadīth 2430) he said: 'The best of its women was Maryam bint ʿImān, and the best of its women was Khadījah bint Khuwaylid.' In a separate authenticated narration (Sunan al-Nasāʾī 8297, authenticated by Ibn Ḥibbān and al-Ḥākim), he named four: Maryam bint ʿImān, Khadījah bint Khuwaylid, Fāṭimah bint Muḥammad, and Āsiyah the wife of Firʿawn. In the years following the marriage, the Prophet began spending long periods in spiritual retreat in the cave of Hira above Makkah -- seeking something that the idols of Makkah could not provide. It was Khadijah who prepared his provisions and held the home while he sought. She supported his retreats without demanding explanation, trusting what she had observed of his character across fifteen years of shared life. This lesson ends at the threshold of revelation -- with a home held steady by a woman of extraordinary loyalty, and a world that did not yet know what was forming in the cave above it.",
 
   // -- Content ---------------------------------------------------------------
 
@@ -4097,7 +4092,7 @@ const lesson10: LessonEnrichment = {
     {
       question: "What hadith names Khadijah among the greatest women who ever lived, and what does it say?",
       answer:
-        "Sahih Muslim, Hadith 2430. The Prophet named the four greatest women of the world: Maryam bint Imran, Khadijah bint Khuwaylid, Fatimah bint Muhammad, and Asiyah the wife of Firawn.",
+        "Ṣaḥīḥ Muslim (Ḥadīth 2430) records: 'The best of its women was Maryam bint ʿImān, and the best of its women was Khadījah bint Khuwaylid.' This Ḥadīth names two women. In a separate authenticated narration in Sunan al-Nasāʾī (8297), authenticated by Ibn Ḥibbān and al-Ḥākim, the Prophet ﷺ named four: Maryam bint ʿImān, Khadījah bint Khuwaylid, Fāṭimah bint Muḥammad, and Āsiyah the wife of Firʿawn.",
     },
   ],
 
@@ -4112,11 +4107,11 @@ const lesson10: LessonEnrichment = {
         "The primary authenticated account of the first revelation -- narrated by A'ishah from the Prophet. Contains Khadijah's exact words and is Tier One evidence for her response and her status as the first Muslim.",
     },
     {
-      title: "Sahih Muslim, Hadith 2430",
+      title: "Ṣaḥīḥ Muslim (Ḥadīth 2430) and Sunan al-Nasāʾī (8297)",
       author: "Imam Muslim",
       type: "book",
       note:
-        "The hadith naming the four greatest women of the world. A Tier One source. Essential for establishing Khadijah's rank in Islam.",
+        "Ṣaḥīḥ Muslim 2430 names two women: Maryam bint ʿImān and Khadījah bint Khuwaylid. Sunan al-Nasāʾī 8297, authenticated by Ibn Ḥibbān (Ṣaḥīḥ 7010) and al-Ḥākim (Mustadrak, vol. 3 p. 185), names four. Together these two narrations establish Khadījah's rank among the greatest women. Essential for understanding the full picture.",
     },
     {
       title: "Sirat Ibn Hisham",

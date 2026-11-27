@@ -2,41 +2,39 @@
  * OUR LEGACY — App Router
  */
 
-import { useCallback, useEffect, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useState } from "react";
 import { trackPageView } from "./lib/analytics";
 import { AppShell, MoreMenu } from "./components/AppShell";
-import { FamilyModePlaceholder } from "./components/family/FamilyModePlaceholder";
-import { BookDetail } from "./components/library/BookDetail";
-import { LibraryHome } from "./components/library/LibraryHome";
+
+
+import { LibraryWelcome } from "./components/library/LibraryWelcome";
+import { BrandMark } from "./components/BrandMark";
+import { ScreenBoundary, ScreenLoading } from "./components/ScreenBoundary";
 import { SearchModal } from "./components/search/SearchModal";
-import { EbookReader } from "./components/EbookReader";
-import { LessonGuide } from "./components/LessonGuide";
+
 import { SourcesPage, SupportPage } from "./components/HomePage";
 import type { ChapterEntry } from "./components/library/BookDetail";
 import type { AppRoute } from "./components/AppShell";
 import type { BookEntry, CategoryId } from "./data/libraryData";
-import {
-  getFeaturedReaderLesson,
-  getLessonCover,
-  getReaderLessonById,
-} from "./data/readerContent";
-import { getLessonEnrichment } from "./data/lessonEnrichmentData";
+
 import { LIBRARY_BOOKS } from "./data/libraryData";
+import { useAppNavigation } from "./lib/navigation";
+
+const LibraryHome = lazy(() => import("./components/library/LibraryHome").then(module => ({ default: module.LibraryHome })));
+const BookDetail = lazy(() => import("./components/library/BookDetail").then(module => ({ default: module.BookDetail })));
+const FamilyMode = lazy(() => import("./components/family/FamilyMode"));
+const ReaderScreen = lazy(() => import("./components/ReaderScreen"));
+const GuideScreen = lazy(() => import("./components/GuideScreen"));
+const ContributionPage = lazy(() => import("./components/ContributionPage").then(module => ({ default: module.ContributionPage })));
+
+function getFeaturedLessonKey() {
+  return LIBRARY_BOOKS.find(book => book.id === "sirah-prophet-001" && book.status === "available")?.lessonKey;
+}
 
 /** Find the BookEntry whose lessonKey matches the reader's lessonId. */
 function getBookByLessonKey(lessonKey: string): BookEntry | undefined {
   return LIBRARY_BOOKS.find((b) => b.lessonKey === lessonKey);
 }
-
-type AppView =
-  | { screen: "splash" }
-  | { screen: "library" }
-  | { screen: "book-detail"; book: BookEntry }
-  | { screen: "reader"; lessonId: string }
-  | { screen: "lesson-guide"; lessonId: string; partNumber: number }
-  | { screen: "family" }
-  | { screen: "support" }
-  | { screen: "sources" };
 
 function SplashScreen({ exiting }: { exiting: boolean }) {
   return (
@@ -49,22 +47,7 @@ function SplashScreen({ exiting }: { exiting: boolean }) {
       <div className="splash-body">
         {/* Geometric mark */}
         <div className="splash-mark" aria-hidden="true">
-          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
-            {/* Outer hexagon — flat-top, R=46 */}
-            <path
-              className="splash-hex-outer"
-              d="M106,60 L83,20 L37,20 L14,60 L37,100 L83,100 Z"
-            />
-            {/* Inner hexagon — R=30, rotated 30° */}
-            <path
-              className="splash-hex-inner"
-              d="M86,45 L60,30 L34,45 L34,75 L60,90 L86,75 Z"
-            />
-            {/* Centre circle — r=8 */}
-            <circle className="splash-circle" cx="60" cy="60" r="8" />
-            {/* Centre dot */}
-            <circle className="splash-dot-center" cx="60" cy="60" r="2.5" />
-          </svg>
+          <BrandMark />
         </div>
 
         {/* Text */}
@@ -72,7 +55,7 @@ function SplashScreen({ exiting }: { exiting: boolean }) {
           <h1 className="splash-title">OUR LEGACY</h1>
           <div className="splash-rule" aria-hidden="true" />
           <p className="splash-subtitle">The Lives That Shaped History</p>
-          <p className="splash-presenter">Presented by Ustāḏh Hāshim · SirājOne</p>
+          <p className="splash-presenter">Presented by Ustādh Hāshim · SirajOne</p>
         </div>
       </div>
 
@@ -84,40 +67,53 @@ function SplashScreen({ exiting }: { exiting: boolean }) {
   );
 }
 
-export function App() {
-  const [view, setView] = useState<AppView>({ screen: "splash" });
+function AppScreens() {
+  const [view, setView, goBack] = useAppNavigation();
   const [splashExiting, setSplashExiting] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const searchCategory = view.screen === "library" ? view.category ?? "all" : "all";
   const [moreOpen, setMoreOpen] = useState(false);
   const [activeNav, setActiveNav] = useState<AppRoute>("library");
 
   useEffect(() => {
-    // Start exit animation at 6000ms, unmount at 6600ms
-    const exitTimer  = window.setTimeout(() => setSplashExiting(true),              6000);
-    const leaveTimer = window.setTimeout(() => setView({ screen: "library" }),      6600);
+    if (view.screen !== "splash") return;
+    // Keep branding brief; the application does not wait on decorative animation.
+    const exitTimer  = window.setTimeout(() => setSplashExiting(true), 650);
+    const leaveTimer = window.setTimeout(() => setView({ screen: "welcome" }), 950);
     return () => { window.clearTimeout(exitTimer); window.clearTimeout(leaveTimer); };
-  }, []);
+  }, [view.screen, setView]);
+
+  useEffect(() => {
+    setSearchOpen(false);
+    setMoreOpen(false);
+    setActiveNav(view.screen === "reader" || view.screen === "lesson-guide" ? "reader"
+      : view.screen === "family" ? "family"
+      : view.screen === "support" || view.screen === "support-madrasa" || view.screen === "contribution" || view.screen === "sources" ? "more" : "library");
+  }, [view]);
 
   // Track a virtual page view on every screen change (SPA analytics)
   useEffect(() => {
     if (view.screen === "splash") return;
     const bookTitle = view.screen === "book-detail" && "book" in view ? view.book.title : "";
     const pageTitle =
+      view.screen === "welcome"      ? "OUR LEGACY - The Lives That Shaped History" :
       view.screen === "library"      ? "OUR LEGACY - Library"          :
       view.screen === "book-detail"  ? "Book - " + bookTitle            :
       view.screen === "reader"       ? "OUR LEGACY - Reader"            :
       view.screen === "lesson-guide" ? "OUR LEGACY - Lesson Companion"  :
       view.screen === "family"       ? "OUR LEGACY - Family Mode"       :
-      view.screen === "support"      ? "OUR LEGACY - Support"           :
+      view.screen === "contribution" ? "OUR LEGACY - Support Our Mission" :
+      view.screen === "support-madrasa" ? "OUR LEGACY - Support the Madrasa" :
+      view.screen === "support"      ? "OUR LEGACY - Support the Madrasa"           :
       view.screen === "sources"      ? "OUR LEGACY - Sources"           :
       "OUR LEGACY";
     trackPageView("/" + view.screen, pageTitle);
   }, [view]);
 
-  const dismissSplash = useCallback(() => {
-    setSplashExiting(true);
-    window.setTimeout(() => setView({ screen: "library" }), 400);
-  }, []);
+  const openFeaturedReading = useCallback(() => {
+    const lessonId = getFeaturedLessonKey();
+    if (lessonId) { setView({ screen: "reader", lessonId }); setActiveNav("reader"); }
+  }, [setView]);
 
   const handleNavSelect = useCallback((route: AppRoute) => {
     if (route === "search") { setSearchOpen(true); return; }
@@ -125,8 +121,7 @@ export function App() {
     if (route === "family") { setView({ screen: "family" }); setActiveNav("family"); return; }
     if (route === "library") { setView({ screen: "library" }); setActiveNav("library"); return; }
     if (route === "reader") {
-      const lesson = getFeaturedReaderLesson();
-      if (lesson) { setView({ screen: "reader", lessonId: lesson.id }); setActiveNav("reader"); }
+      openFeaturedReading();
       return;
     }
   }, []);
@@ -137,11 +132,12 @@ export function App() {
     window.scrollTo(0, 0);
   }, []);
 
-  const handleChapterOpen = useCallback((chapter: ChapterEntry, book: BookEntry) => {
+  const handleChapterOpen = useCallback(async (chapter: ChapterEntry, book: BookEntry) => {
     // Only open the reader if this book has a specific lessonKey with actual content
     if (chapter.pageIndex !== undefined && book.lessonKey) {
+      const { getReaderLessonById } = await import("./data/readerContent");
       const lesson = getReaderLessonById(book.lessonKey);
-      if (lesson) {
+      if (lesson?.pages[chapter.pageIndex]) {
         localStorage.setItem(`our_legacy_reader_page:${book.lessonKey}`, String(chapter.pageIndex));
         setView({ screen: "reader", lessonId: book.lessonKey });
         setActiveNav("reader");
@@ -152,9 +148,10 @@ export function App() {
     // This prevents accidentally showing another book's reader content
   }, []);
 
-  const handleContinueReading = useCallback((book: BookEntry) => {
+  const handleContinueReading = useCallback(async (book: BookEntry) => {
     // Navigate directly to reader — EbookReader reads saved page from localStorage on init
     if (book.lessonKey) {
+      const { getReaderLessonById } = await import("./data/readerContent");
       const lesson = getReaderLessonById(book.lessonKey);
       if (lesson) {
         setView({ screen: "reader", lessonId: book.lessonKey });
@@ -175,34 +172,39 @@ export function App() {
     window.scrollTo(0, 0);
   }, []);
 
-  const handleCategorySelect = useCallback((_id: CategoryId) => {
+  const handleCategorySelect = useCallback((id: CategoryId | "all") => {
     setSearchOpen(false);
-    setView({ screen: "library" });
+    setView({ screen: "library", category: id });
     setActiveNav("library");
   }, []);
 
   const handleMoreNav = useCallback((route: AppRoute) => {
     setMoreOpen(false);
-    if (route === "support") setView({ screen: "support" });
+    if (route === "support" || route === "contribution") setView({ screen: "contribution" });
+    else if (route === "support-madrasa") setView({ screen: "support-madrasa" });
     else if (route === "sources") setView({ screen: "sources" });
     else if (route === "family") { setView({ screen: "family" }); setActiveNav("family"); }
   }, []);
 
   if (view.screen === "splash") return <SplashScreen exiting={splashExiting} />;
 
+  const overlays = <>
+    <SearchModal activeCategory={searchCategory} isOpen={searchOpen} onClose={() => setSearchOpen(false)} onBookOpen={handleSearchBookOpen} onCategorySelect={handleCategorySelect} />
+    <MoreMenu isOpen={moreOpen} onClose={() => setMoreOpen(false)} onNavigate={handleMoreNav} />
+  </>;
+
+  if (view.screen === "not-found") return (
+    <AppShell currentRoute="library" onNavigate={handleNavSelect}>
+      <main className="legacy-catalogue-header"><h1>Page not found</h1><p>This link does not identify an available screen or book.</p>
+        <button type="button" onClick={() => setView({ screen: "library" })}>Open the library</button>
+      </main>{overlays}
+    </AppShell>
+  );
+
   if (view.screen === "reader") {
-    const lesson = getReaderLessonById(view.lessonId) ?? getFeaturedReaderLesson();
-    if (!lesson) {
-      return (
-        <main style={{ padding: "2rem", textAlign: "center" }}>
-          <p>No lesson found.</p>
-          <button onClick={() => setView({ screen: "library" })} type="button">Back</button>
-        </main>
-      );
-    }
     return (
-      <EbookReader
-        lesson={lesson}
+      <ReaderScreen
+        lessonId={view.lessonId}
         onBack={() => {
           const book = getBookByLessonKey(view.lessonId);
           if (book) {
@@ -214,7 +216,7 @@ export function App() {
           }
         }}
         onViewGuide={(partNumber) => {
-          setView({ screen: "lesson-guide", lessonId: lesson.id, partNumber });
+          setView({ screen: "lesson-guide", lessonId: view.lessonId, partNumber });
         }}
         onComplete={() => {
           localStorage.setItem(`our_legacy_completed:${view.lessonId}`, "true");
@@ -224,37 +226,33 @@ export function App() {
   }
 
   if (view.screen === "lesson-guide") {
-    // view.lessonId === book.lessonKey (e.g. "sirah_journey")
-    // getLessonEnrichment("sirah_journey", 6) → looks up "sirah_journey:6"
-    const enrichment = getLessonEnrichment(view.lessonId, view.partNumber);
-    if (!enrichment) {
-      return (
-        <main style={{ padding: "2rem", textAlign: "center" }}>
-          <p>No companion found for this lesson.</p>
-          <button
-            onClick={() => setView({ screen: "reader", lessonId: view.lessonId })}
-            type="button"
-          >
-            Back to Lesson
-          </button>
-        </main>
-      );
-    }
+    return <GuideScreen lessonId={view.lessonId} partNumber={view.partNumber}
+      onBack={() => setView({ screen: "reader", lessonId: view.lessonId })} />;
+  }
+
+  if (view.screen === "contribution") {
     return (
-      <LessonGuide
-        enrichment={enrichment}
-        onBack={() => setView({ screen: "reader", lessonId: view.lessonId })}
-      />
+      <AppShell currentRoute="more" onNavigate={handleNavSelect}>
+        <ContributionPage
+          causeId={view.causeId} stage={view.stage}
+          onViewChange={(causeId, stage) => setView({ screen: "contribution", causeId, stage })}
+          onStepBack={(causeId, stage) => goBack({ screen: "contribution", causeId, stage })}
+          onBack={() => goBack({ screen: "library" })}
+        />
+        {overlays}
+      </AppShell>
     );
   }
 
-  if (view.screen === "support") {
+  // Preserve existing /support URLs as Madrasa support.
+  if (view.screen === "support" || view.screen === "support-madrasa") {
     return (
       <AppShell currentRoute="more" onNavigate={handleNavSelect}>
         <SupportPage
-          onBeginReading={() => { const l = getFeaturedReaderLesson(); if (l) setView({ screen: "reader", lessonId: l.id }); }}
+          onBeginReading={openFeaturedReading}
           onSources={() => setView({ screen: "sources" })}
         />
+        {overlays}
       </AppShell>
     );
   }
@@ -263,9 +261,10 @@ export function App() {
     return (
       <AppShell currentRoute="more" onNavigate={handleNavSelect}>
         <SourcesPage
-          onBeginReading={() => { const l = getFeaturedReaderLesson(); if (l) setView({ screen: "reader", lessonId: l.id }); }}
-          onSupport={() => setView({ screen: "support" })}
+          onBeginReading={openFeaturedReading}
+          onSupport={() => setView({ screen: "contribution" })}
         />
+        {overlays}
       </AppShell>
     );
   }
@@ -273,8 +272,8 @@ export function App() {
   if (view.screen === "family") {
     return (
       <AppShell currentRoute="family" onNavigate={handleNavSelect}>
-        <FamilyModePlaceholder onStartReading={() => { const l = getFeaturedReaderLesson(); if (l) setView({ screen: "reader", lessonId: l.id }); }} />
-        <SearchModal isOpen={searchOpen} onClose={() => setSearchOpen(false)} onBookOpen={handleSearchBookOpen} onCategorySelect={handleCategorySelect} />
+        <FamilyMode onOpenReader={(lessonId, index) => { localStorage.setItem(`our_legacy_reader_page:${lessonId}`, String(index)); setView({ screen: "reader", lessonId }); }} />
+        <SearchModal activeCategory={searchCategory} isOpen={searchOpen} onClose={() => setSearchOpen(false)} onBookOpen={handleSearchBookOpen} onCategorySelect={handleCategorySelect} />
         <MoreMenu isOpen={moreOpen} onClose={() => setMoreOpen(false)} onNavigate={handleMoreNav} />
       </AppShell>
 
@@ -292,7 +291,7 @@ export function App() {
           onOpenMap={(_mapId) => { /* Future: open IslamicMap panel */ }}
 
         />
-        <SearchModal isOpen={searchOpen} onClose={() => setSearchOpen(false)} onBookOpen={handleSearchBookOpen} onCategorySelect={handleCategorySelect} />
+        <SearchModal activeCategory={searchCategory} isOpen={searchOpen} onClose={() => setSearchOpen(false)} onBookOpen={handleSearchBookOpen} onCategorySelect={handleCategorySelect} />
         <MoreMenu isOpen={moreOpen} onClose={() => setMoreOpen(false)} onNavigate={handleMoreNav} />
       </AppShell>
     );
@@ -300,9 +299,17 @@ export function App() {
 
   return (
     <AppShell currentRoute={activeNav} onNavigate={handleNavSelect}>
-      <LibraryHome onBookOpen={handleBookOpen} onSearch={() => setSearchOpen(true)} onSupport={() => setView({ screen: "support" })} onContinueReading={handleContinueReading} />
-      <SearchModal isOpen={searchOpen} onClose={() => setSearchOpen(false)} onBookOpen={handleSearchBookOpen} onCategorySelect={handleCategorySelect} />
+      {view.screen === "welcome" ? (
+        <LibraryWelcome onBrowse={() => { setView({ screen: "library" }); window.scrollTo(0, 0); }} onSupport={() => setView({ screen: "contribution" })} />
+      ) : (
+        <LibraryHome activeCategory={view.screen === "library" ? view.category ?? "all" : "all"} onCategorySelect={handleCategorySelect} onWelcome={() => { setView({ screen: "welcome" }); window.scrollTo(0, 0); }} onBookOpen={handleBookOpen} onSearch={() => setSearchOpen(true)} onSupport={() => setView({ screen: "contribution" })} onContinueReading={handleContinueReading} />
+      )}
+      <SearchModal activeCategory={searchCategory} isOpen={searchOpen} onClose={() => setSearchOpen(false)} onBookOpen={handleSearchBookOpen} onCategorySelect={handleCategorySelect} />
       <MoreMenu isOpen={moreOpen} onClose={() => setMoreOpen(false)} onNavigate={handleMoreNav} />
     </AppShell>
   );
+}
+
+export function App() {
+  return <ScreenBoundary><Suspense fallback={<ScreenLoading />}><AppScreens /></Suspense></ScreenBoundary>;
 }

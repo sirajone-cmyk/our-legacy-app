@@ -1,3 +1,6 @@
+import { resolveChapterPage } from "../../lib/chapterLocations";
+import { getBookById } from "../../data/libraryData";
+import { canReadChapter } from "../../lib/readingAccess";
 /**
  * BookDetail — Full book landing page.
  *
@@ -27,7 +30,7 @@ import {
 } from "lucide-react";
 import React, { useMemo, useState } from "react";
 import type { BookEntry } from "../../data/libraryData";
-import { getBookProgress } from "../../data/libraryData";
+import { getBookProgress } from "../../lib/readingProgress";
 import {
   getBookEnrichment,
   type AuthNote,
@@ -359,11 +362,11 @@ export const ABU_BAKR_CHAPTERS: ChapterEntry[] = [
 
 const BOOK_CHAPTERS: Record<string, ChapterEntry[]> = {
   "sirah-prophet-001": SIRAH_CHAPTERS,
-  "sahabah-abu-bakr": ABU_BAKR_CHAPTERS,
+  "ash-abu-bakr": ABU_BAKR_CHAPTERS,
 };
 
 function getChaptersForBook(bookId: string): ChapterEntry[] {
-  return BOOK_CHAPTERS[bookId] ?? [];
+  return (BOOK_CHAPTERS[bookId] ?? []).map(chapter => ({ ...chapter, pageIndex: resolveChapterPage(getBookById(bookId)?.lessonKey, chapter) }));
 }
 
 function getChapterProgress(
@@ -753,7 +756,7 @@ function ChapterCard({
   onClick: () => void;
 }) {
   const status = getChapterProgress(bookId, chapter, lessonKey);
-  const isLocked = chapter.pageIndex === undefined;
+  const isLocked = !canReadChapter(lessonKey, chapter.pageIndex);
 
   return (
     <button
@@ -1701,6 +1704,7 @@ export function BookDetail({ book, onBack, onOpenChapter, onOpenMap: _onOpenMap 
   const [activeTab, setActiveTab] = useState<DetailTab>("chapters");
   const chapters = useMemo(() => getChaptersForBook(book.id), [book.id]);
   const hasChapters = chapters.length > 0;
+  const readableCount = chapters.filter(chapter => canReadChapter(book.lessonKey, chapter.pageIndex)).length;
 
   return (
     <div className="book-detail">
@@ -1713,6 +1717,7 @@ export function BookDetail({ book, onBack, onOpenChapter, onOpenMap: _onOpenMap 
 
       <div className="bd-description">
         <p>{book.description}</p>
+        {hasChapters && <p className="bd-availability-note">{readableCount ? `${readableCount} lessons are available to read. Later chapters remain in preparation.` : "Chapter outline only. Reading content is not yet available for this title."}</p>}
             {!hasChapters && book.status !== "available" && (
           <div className="bd-coming-soon-note">
             <p className="bd-coming-soon-intro">

@@ -27,7 +27,7 @@
 
 body {
   margin: 0;
-  min-width: 320px;
+  min-width: 0;
   min-height: 100vh;
   background:
     linear-gradient(120deg, rgba(217, 233, 239, 0.55), transparent 38%),
@@ -3327,4 +3327,194 @@ body:has(.book-reader-app) {
   background: var(--forest);
   color: var(--parchment);
   opacity: 1;
+}
+
+
+/* ════════════════════════════════════════════════════════════════════════
+   MADRASA SUPPORT PAGE — two-panel contribution selector
+   ════════════════════════════════════════════════════════════════════════ */
+
+/* Tab selector */
+.madrasa-panel-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 28px 0 0;
+}
+
+.madrasa-tab {
+  flex: 1;
+  padding: 14px 18px;
+  border: 2px solid rgba(193, 135, 56, 0.35);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--color-text);
+  font-family: var(--font-ui, Inter, ui-sans-serif, system-ui, sans-serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, border-color 0.18s, color 0.18s;
+  letter-spacing: 0.01em;
+}
+
+.madrasa-tab:hover {
+  border-color: var(--gold, #b88a32);
+  background: rgba(193, 135, 56, 0.07);
+}
+
+.madrasa-tab--active {
+  border-color: #765315;
+  background: rgba(193, 135, 56, 0.13);
+  color: var(--gold, #b88a32);
+}
+
+/* Banking panel */
+.madrasa-banking-panel {
+  margin-top: 20px;
+}
+
+.madrasa-panel-note {
+  margin: 0 0 20px;
+  color: #5a4a35;
+  font-family: var(--font-ui, Inter, ui-sans-serif, system-ui, sans-serif);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.madrasa-panel-instruction {
+  margin-top: 20px;
+  color: #5a4a35;
+  font-family: var(--font-ui, Inter, ui-sans-serif, system-ui, sans-serif);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.madrasa-panel-instruction a {
+  color: var(--gold, #b88a32);
+  text-decoration: underline;
+}
+
+/* Banking row with copy button */
+.madrasa-bank-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(193, 135, 56, 0.14);
+}
+
+.madrasa-bank-row:last-child {
+  border-bottom: none;
+}
+
+.madrasa-bank-row__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+  min-width: 0;
+}
+
+.madrasa-bank-row__text dt {
+  color: #825b20;
+  font-family: var(--font-ui, Inter, ui-sans-serif, system-ui, sans-serif);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.madrasa-bank-row__text dd {
+  margin: 0;
+  color: #3f3933;
+  font-family: var(--font-ui, Inter, ui-sans-serif, system-ui, sans-serif);
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* Copy button */
+.madrasa-copy-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border: 1px solid rgba(193, 135, 56, 0.4);
+  border-radius: 6px;
+  background: transparent;
+  color: #765315;
+  font-family: var(--font-ui, Inter, ui-sans-serif, system-ui, sans-serif);
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.15s, color 0.15s;
+  white-space: nowrap;
+}
+
+.madrasa-copy-btn:hover {
+  background: rgba(193, 135, 56, 0.1);
+}
+
+.madrasa-copy-btn--copied {
+  background: rgba(45, 90, 39, 0.12);
+  border-color: #2d5a27;
+  color: #2d5a27;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .madrasa-panel-tabs {
+    flex-direction: column;
+  }
+
+  .madrasa-bank-row {
+    flex-wrap: wrap;
+  }
+
+  .madrasa-copy-btn {
+    width: 100%;
+    justify-content: center;
+    margin-top: 6px;
+  }
+}
+
+/* Night mode */
+.night .madrasa-tab {
+  border-color: rgba(193, 135, 56, 0.3);
+  color: #c8a85a;
+}
+
+.night .madrasa-tab--active {
+  background: rgba(193, 135, 56, 0.18);
+  color: var(--gold, #d4a843);
+}
+
+.night .madrasa-panel-note,
+.night .madrasa-panel-instruction {
+  color: #a89070;
+}
+
+.night .madrasa-bank-row__text dt {
+  color: #c8963a;
+}
+
+.night .madrasa-bank-row__text dd {
+  color: #d8c8a8;
+}
+
+.night .madrasa-copy-btn {
+  border-color: rgba(193, 135, 56, 0.35);
+  color: var(--gold, #d4a843);
+}
+
+.night .madrasa-copy-btn:hover {
+  background: rgba(193, 135, 56, 0.15);
+}
+
+.night .madrasa-copy-btn--copied {
+  background: rgba(45, 90, 39, 0.2);
+  border-color: #4a8a40;
+  color: #7abd6e;
 }

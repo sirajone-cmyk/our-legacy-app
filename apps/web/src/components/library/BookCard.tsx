@@ -7,7 +7,8 @@
  */
 
 import type { BookEntry, CategoryId } from "../../data/libraryData";
-import { getBookProgress, hasBookProgress } from "../../data/libraryData";
+import { hasBookProgress } from "../../data/libraryData";
+import { getBookProgress } from "../../lib/readingProgress";
 
 type BookCardProps = {
   book: BookEntry;
@@ -142,7 +143,7 @@ export function BookCard({ book, onClick, size = "md" }: BookCardProps) {
       tabIndex={0}
       aria-label={
         isLocked
-          ? `${book.title} — In Preparation`
+          ? `${book.title} — ${book.status === "in-progress" ? "Outline preview · full biography Coming Soon" : "Coming Soon"}`
           : `${book.title}${started ? `, ${progress}% read` : ""}`
       }
     >
@@ -171,7 +172,7 @@ export function BookCard({ book, onClick, size = "md" }: BookCardProps) {
         {isLocked && (
           <span className="book-card-badge book-card-badge--prep"
             style={{ borderColor: `${gold}55`, color: gold }}>
-            In Preparation
+            {book.status === "in-progress" ? "Outline preview" : "Coming Soon"}
           </span>
         )}
         {isNew && (
